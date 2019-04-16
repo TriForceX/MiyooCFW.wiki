@@ -24,6 +24,7 @@ or
 `Main/.ohboy/palettes/ (.pal files)`
 
 **Just Wanted to Say**
+
 I set up the 30 custom palette download so you can pick and choose what you like since there are preview images.
 It also is inteded to have all the palettes so it will be fun to choose from. Also included in another folder is Hi-Bans Sample Palettes,
 these were for the GCW port so I made preview images so you can choose what to include from there as well.
