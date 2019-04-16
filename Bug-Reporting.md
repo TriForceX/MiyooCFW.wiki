@@ -1,5 +1,3 @@
-# Bug Reporting
-
 This list aims to let the users and developers a complete list of bugs and issues on the console, Stock FW and CFW. If you know a bug in a game please report on our **Discord** server, we will try to keep this updated.
 
 # Console
