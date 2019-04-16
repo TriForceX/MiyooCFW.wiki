@@ -29,5 +29,5 @@ It also is inteded to have all the palettes so it will be fun to choose from. Al
 these were for the GCW port so I made preview images so you can choose what to include from there as well.
 
 **Requests**
-If you have any personal requests I can make a second pack.
-Just message **2TMAU5#9723** on Discord
+
+If you have any personal requests I can make a second pack. Just message **2TMAU5#9723** on Discord
