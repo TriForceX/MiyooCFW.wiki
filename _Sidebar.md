@@ -1,6 +1,7 @@
 **New Bittboy**
 * [[Home]]
 * [[Overview]]
+* [[Bug Reporting]]
 
 **Emulators**
 * [[GameBoy]]
