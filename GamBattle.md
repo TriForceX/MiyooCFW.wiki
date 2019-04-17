@@ -21,11 +21,11 @@ This tutorial will help you install custom palettes for the bittboy emulators **
 
 `main/.gambatte/palettes/<.pal files>`
 
-**Just Wanted to Say**
+**Developer Notes**
 
-I set up the 30 custom palette download so you can pick and choose what you like since there are preview images.
-It also is intended to have all the palettes so it will be fun to choose from. Also included in another folder is Hi-Bans Sample Palettes, these were for the GCW port so I made preview images so you can choose what to include from there as well.
+This set of 30 custom palettes was made by **2TMAU5** so you can pick and choose what you like since there are preview images.
+It also is intended to have all the palettes so it will be fun to choose from. Also included in another folder is **Hi-Ban** Sample Palettes, these were for the GCW port so I made preview images so you can choose what to include from there as well.
 
 **Requests**
 
-If you have any personal requests we can make a second pack. Just message **2TMAU5#9723** or **Finnbro#8235** on Discord.
+If you have any personal requests we can make a second pack. Just message **2TMAU5#9723** on Discord.
