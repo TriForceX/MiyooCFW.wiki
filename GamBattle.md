@@ -1,3 +1,26 @@
+# About
+
+The next list are some features _(pros/cons)_ of this emulator. Thanks for **da1writer** for it.
+
+- Better Audio (Voice Samples, etc.)
+- More Palettes (more than Ohboy)
+- Better Border Support (no conversion)
+- Can preview Borders, Filters, Palettes
+- Scales to Borders
+- Bilinear Filtering or Sharp Pixels
+- Simpler UI
+- Can easily preview Save/Load States
+- Cheats support
+- Boots Bios (authentic Gamboy boot up)
+- Now with Two different Control Schemes
+- Simulated Ghosting per device
+- Less Screen tearing/ Better Framerate
+- Mono audio only
+- Colors are off (like Color Correction baked in)
+- Missing 2 Scalers existing in ohBoy
+- No GBA Enhanced Support (can hack it in tho)
+- Only a few filters (needs conversion)
+
 # Custom Palettes
 
 This tutorial will help you install custom palettes for the bittboy emulators **GamBatte**. You can download [here](https://www.dropbox.com/s/vxkl8n6658tnkq6/2TMAU5_Custom_Palettes_for_Gambatte.zip?dl=0).
