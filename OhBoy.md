@@ -1,3 +1,27 @@
+# About
+
+The next list are some features _(pros/cons)_ of this emulator. Thanks for **da1writer** for it.
+
+- Vivid/Bright Colors
+- GBA Enhanced Mode 
+- Can change between system type
+- Highly configurable controls (quick save/load)
+- Lots of Scalers (more than Gambatte)
+- Lots of Filters (more than Gambatte)
+- Borders have to be converted to work
+- Not that many Palettes (needs conversion)
+- UI is a bit small and convoluted with settings
+- Can't preview Save/Load States
+- Can't preview Borders, Filters, Palettes
+- Stereo is supported but broken, out of sync
+- Voice Samples not supported, missing
+- No Bilinear Filtering
+- No Cheats
+- Simulated Ghosting can't be set per device
+- Unstable Framerate/Screen Tearing
+- Needs Frameskip 1 to clear up
+- Can't Boot Bios 
+
 # Custom Palettes
 
 This tutorial will help you install custom palettes for the Bittboy emulator **OhBoy**. You can download [here](https://www.dropbox.com/s/v09b7sddnx4i19s/2TMAU5_Custom_Palettes_for_Ohboy.zip?dl=0).
