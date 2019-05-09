@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Overview]]
 * [[Bug Reporting]]
+* [[Emulator Info]]
 
 **Homebrews and Emulators**
 * [[GameBoy]]
