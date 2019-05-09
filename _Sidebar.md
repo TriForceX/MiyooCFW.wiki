@@ -3,7 +3,7 @@
 * [[Overview]]
 * [[Bug Reporting]]
 
-**Emulators**
+**Homebrews and Emulators**
 * [[GameBoy]]
   * [[GamBattle]]
   * [[OhBoy]]
