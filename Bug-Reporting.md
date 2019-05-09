@@ -27,6 +27,7 @@ Game | Issue
 Quake v1.09 | Fall into the lava in front of the portal to hard (in lobby)
 Quake v1.09 | Jump the water to the fourth episode(in lobby)
 ASCII Portal | Not Loading
+Streets of Rage Remake | Crashes after the Bomberman games logo
 
 # Stock Firmware Game Compatibility
 
