@@ -15,3 +15,4 @@
 
 **Modding**
 * [[Ghost Key Fix]]
+* [[Shoulder Buttons]]
