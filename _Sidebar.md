@@ -3,6 +3,7 @@
 * [[Overview]]
 * [[Bug Reporting]]
 * [[Emulator Info]]
+* [[Homebrew Info]]
 
 **Homebrews and Emulators**
 * [[GameBoy]]
