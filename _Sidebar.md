@@ -10,7 +10,7 @@
   * [[OhBoy]]
   * [[GPSP]]
 * [[Arcade]]
-  * [[NeoGeo]]
+  * [[GnGeo]]
   * [[Mame4All]]
 
 **Modding**
