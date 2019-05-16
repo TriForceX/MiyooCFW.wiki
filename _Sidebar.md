@@ -17,3 +17,4 @@
 **Modding**
 * [[Ghost Key Fix]]
 * [[Shoulder Buttons]]
+* [[GameBoy DMG D-Pad]]
