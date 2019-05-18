@@ -1,5 +1,3 @@
-Emulator Info:
-
 Emulator Name   |Icon Name           |Rom Selector Defaults to	|Info
 -------------	|---------           |------------------------	|-----
 GameBoy         |gambatte            |/roms                     |  Current Gambatte (20190512)
