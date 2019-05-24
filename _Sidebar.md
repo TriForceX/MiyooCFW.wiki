@@ -14,6 +14,9 @@
   * [[GnGeo]]
   * [[Mame4All]]
 
+**Themes**
+* [[Fontixel]]
+
 **Modding**
 * [[Ghost Key Fix]]
 * [[Shoulder Buttons]]
