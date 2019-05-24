@@ -5,7 +5,7 @@
 * [[Homebrew Info]]
 
 **Homebrews and Emulators**
-* [[GameBoy]]
+* GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
 
