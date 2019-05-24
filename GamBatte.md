@@ -23,7 +23,7 @@ The next list are some features _(pros/cons)_ of this emulator. Thanks for **da1
 
 # Custom Palettes
 
-This tutorial will help you install custom palettes for the bittboy emulators **GamBatte**. You can download [here](https://www.dropbox.com/s/vxkl8n6658tnkq6/2TMAU5_Custom_Palettes_for_Gambatte.zip?dl=0).
+This tutorial will help you install custom palettes for the bittboy emulator **GamBatte**. You can download [here](https://www.dropbox.com/s/vxkl8n6658tnkq6/2TMAU5_Custom_Palettes_for_Gambatte.zip?dl=0).
 
 ![image](https://i.imgur.com/Y2OXdO8.png)
 
