@@ -1,6 +1,5 @@
 **New Bittboy**
 * [[Home]]
-* [[Overview]]
 * [[Bug Reporting]]
 * [[Emulator Info]]
 * [[Homebrew Info]]
@@ -9,10 +8,6 @@
 * [[GameBoy]]
   * [[GamBatte]]
   * [[OhBoy]]
-  * [[GPSP]]
-* [[Arcade]]
-  * [[GnGeo]]
-  * [[Mame4All]]
 
 **Themes**
 * [[Fontixel]]
