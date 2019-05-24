@@ -7,7 +7,7 @@
 
 **Homebrews and Emulators**
 * [[GameBoy]]
-  * [[GamBattle]]
+  * [[GamBatte]]
   * [[OhBoy]]
   * [[GPSP]]
 * [[Arcade]]
