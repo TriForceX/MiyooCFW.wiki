@@ -1,1 +1,1 @@
-Uses 0.37b5 MAME romset.
+Roms need to be the **Mame2003 (0.78) set**
