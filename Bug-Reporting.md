@@ -1,17 +1,5 @@
 This list aims to let the users and developers a complete list of bugs and issues on the console, Stock FW and CFW. If you know a bug in a game please report on our **Discord** server, we will try to keep this updated. If you want to report something make your request [here](https://github.com/TriForceX/NewBittboyCFW/issues).
 
-# Console
-
-Revision | Issue
-:------------: | :------------
-All | Roms can't save ingame. Its only possible through menu save states
-All | Console doesn't support the VRC7 sound chip
-1 | Installing CFW requires hardware modifications & soldering
-2 | Multi-Cart roms may cause issues on normal console functionallity
-All | Doing Left + Down + B make Start button pressed in emulators
-All | Doing Left + Down + A causes lag and make TA button pressed in emulators
-All | Ghost keys when press more than 3 keys
-
 # Emulators
 
 Emulator | Issue
@@ -29,7 +17,18 @@ Quake v1.09 | Jump the water to the fourth episode(in lobby)
 ASCII Portal | Not Loading
 Streets of Rage Remake | Crashes after the Bomberman games logo
 
-# Stock Firmware Game Compatibility
+# Console
+
+Revision | Issue
+:------------: | :------------
+All | Roms can't save ingame. Its only possible through menu save states
+All | Console doesn't support the VRC7 sound chip
+1 | Installing CFW requires hardware modifications & soldering
+1 - 2 | Multi-Cart roms may cause issues on normal console functionallity
+1 - 2 - 2.5 | Ghost keys (Bad key pressing) when press more than 3 keys
+
+# Stock Firmware Miyoo Game Compatibility
+The next list only applies to the 1st and 2nd revisions of the console.
 
 Playable | Type | Game | Issue
 :------------: | :------------: | :------------ | :------------
