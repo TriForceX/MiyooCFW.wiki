@@ -42,6 +42,6 @@ No | NES | Super Pang | Doesn't start
 No | NES | Battletoads | Freezes after start cutscene
 Yes | GBC | Infinity | Doesn't sound quite correct
 Yes | NES | Lagrange Point | Sound problems due inexistence of VRC7 chip
-Yes | GBC | Zelda Oracle Series | Freezes when change to lowercase in character creation
+Yes | GBC | Zelda Oracles | Freezes when use lowercase in character creation
 Yes | GBC | Pokémon Puzzle League | Graphic glitches on some sprites
 Yes | GBC | Ghost n' Goblins | Graphic glitches on some sprites
