@@ -1,4 +1,4 @@
-To improve the directional pad of the Bittboy you can take one of a **Game Boy DMG** and it will fit perfectly.
+To improve the directional pad of the Bittboy you can take one of a **Game Boy DMG** and it will fit perfectly. Thanks to **WenTao** for this tips.
 
 ![dmg-dpad](https://user-images.githubusercontent.com/16083854/58899013-e9c41100-86c9-11e9-9da4-44a81f64bfd4.jpg)
 
