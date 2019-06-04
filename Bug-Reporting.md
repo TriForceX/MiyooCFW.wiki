@@ -21,6 +21,7 @@ Streets of Rage Remake | Crashes after the Bomberman games logo
 
 Revision | Issue
 :------------: | :------------
+All | Screen tearing problem (Fast movements has lag or bad FPS)
 All | Roms can't save ingame. Its only possible through menu save states
 All | Console doesn't support the VRC7 sound chip
 1 | Installing CFW requires hardware modifications & soldering
