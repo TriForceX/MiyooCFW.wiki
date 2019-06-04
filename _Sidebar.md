@@ -8,6 +8,8 @@
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
+* Arcade
+  * [[MAME]]
 
 **Themes**
 * [[Fontixel]]
