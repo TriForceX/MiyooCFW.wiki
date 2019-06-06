@@ -1,1 +1,1 @@
-Roms need to be the **Mame2003 (0.78) set**
+Roms need to be the **Mame 2000/Mame 0.37b5**
