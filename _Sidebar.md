@@ -9,7 +9,7 @@
   * [[GamBatte]]
   * [[OhBoy]]
 * Arcade
-  * [[Mame4All]]
+  * [[MAME4All]]
   * [[GnGeo]]
 
 **Themes**
