@@ -10,8 +10,8 @@ MEGADRIVE       |picodrive           |/roms/SMD                 |  Also supports
 LYNX            |handy               |/roms/LYNX                |
 PC ENGINE       |temper              |/roms/PCE                 |
 PS1             |pcsx                |/roms/PS1                 |
-ARCADE          |mame4all            |Internal ROM selector     |  Uses Mame2003 (0.78) set
-NEOGEO          |gngeo               |/roms/NEOGEO              |  Place BIOS (NEOGEO.zip) in '/roms/NEOGEO' along with games
+ARCADE          |mame4all            |Internal ROM selector     |  Uses Mame 2000/Mame 0.37b5 set
+NEOGEO          |gngeo               |/roms/NEOGEO              |  Place BIOS (NEOGEO.zip) in '/roms/NEOGEO' along with games. Uses MAME 0.128 set
 DOS             |dosbox              |                          |
 WSWAN           |oswan               |/roms/WSWAN               |
 GB-RUMBLE       |gambatte_sdl        |/roms                     |  Older Gambatte (20190326). Rumble support
