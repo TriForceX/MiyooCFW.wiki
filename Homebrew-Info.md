@@ -23,15 +23,15 @@ sdlpal | Runs
 sdlpal2 | 
 sod| Needs Data Files
 
-# CANNONBALL (Outrun Arcade):
+## CANNONBALL (Outrun Arcade):
 - Place Outrun datafiles in '\.cannonball\roms'
 - See '.cannonball\roms\Place outrun ROM files here.txt' for information on required files
 
-# DOOM:
+## DOOM:
 - Shareware WAD file is included
 - To play other WADs, copy them to '\roms\PC\DOOM'
 
-# DOS:
+## DOS:
 - DOSBox boots to the menu system 'LaunchBox for MS-DOS SE 2.0'
 - To play the included game (Shareware Commander Keen Episode 1 "Marooned on Mars") Press 'start'
 
@@ -68,15 +68,15 @@ sod| Needs Data Files
 - Edit '\roms\PC\DOS\LAUNCHBX\LAUNCHBX.TXT' to add the new game to the LaunchBox menu
   - See example file 'LAUNCHBX - Example.TXT' in the same location
 
-# HERETIC:
+## HERETIC:
 - Shareware datafile is included
 - To play the full version, copy the retail HERTIC.WAD to 'games\hheretic\'
 
-# HEXEN:
+## HEXEN:
 - Shareware datafile is included
 - To play the full version, copy the retail HEXEN.WAD to 'games\hhexen\'
 
-# SOD:
+## SOD:
 - Shareware datafiles are included
 - To play the retail/full version of Spear of Destiny:
   - Copy the retail SOD datafiles (all .SOD files other than config.SOD) to 'games\sod\'
@@ -86,12 +86,12 @@ sod| Needs Data Files
  
 The SOD icon on the games tab of your bittboy will now load the full game instead of the shareware version.
 
-# STRIFE:
+## STRIFE:
 - Only the full version datafile (STRIFE1.WAD) is supported
 - To play strife:
   - Copy the 'STRIFE1.WAD' datafile from a full copy of the game to 'games\ccdoom'
 
-# Wolf3D:
+## Wolf3D:
 - Shareware datafiles are included
 - To play the retail/full version of Wolfenstein 3D:
   - Copy the retail Wolf3D datafiles (all .WL6 files other than config.WL6) to 'games\wolf3d\'
