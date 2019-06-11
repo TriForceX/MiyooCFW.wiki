@@ -29,7 +29,7 @@ sod| Needs Data Files
 ### Calculator (By vamastah)
 - A simple calculator made for Bittboy handheld. It supports elementary arithmetic operations.
 - You can download [here](https://github.com/szymor/bittboy-calc/releases)
-- Just place the file in a folder named 'calc' at the root of your SD card
+- Just place the file in a folder named 'calc' in the 'apps' folder on your SD card
 
 ### CANNONBALL (Outrun Arcade):
 - Place Outrun datafiles in '\.cannonball\roms'
