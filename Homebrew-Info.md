@@ -23,63 +23,80 @@ sdlpal | Runs
 sdlpal2 | 
 sod| Needs Data Files
 
+# CANNONBALL (Outrun Arcade):
+- Place Outrun datafiles in '\.cannonball\roms'
+- See '.cannonball\roms\Place outrun ROM files here.txt' for information on required files
+
+# DOOM:
+- Shareware WAD file is included
+- To play other WADs, copy them to '\roms\PC\DOOM'
+
 # DOS:
-- DOSBox now boots to the menu system 'LaunchBox for MS-DOS SE 2.0'
+- DOSBox boots to the menu system 'LaunchBox for MS-DOS SE 2.0'
 - To play the included game (Shareware Commander Keen Episode 1 "Marooned on Mars") Press 'start'
 
-Controls:
-
+**Controls:**
 - The keys to launch, quit and play are mapped
-
 - Bittboy buttons map as:
 ```
-    UP - UP 
+    UP - UP
     DOWN - DOWN
     LEFT - LEFT
     RIGHT - RIGHT
     B - SPACE
     A - LCTRL
-    TB - LSHIFT 
+    TB - LSHIFT
     TA - LALT
     SELECT - ESCAPE
     START - RETURN
     R - RCTRL
 ```
--When another key needs to be pressed (eg to quit the game) the On Screen Keyboard (OSK) must be used
--To open (or close) the OSK and input other keys, press Start+B together. They must be pressed at the exact same time
+- When another key needs to be pressed (eg to quit the game) the On Screen Keyboard (OSK) must be used
+- To open (or close) the OSK and input other keys, press Start+B together. They must be pressed at the exact same time
+ 
+ 
+**Exiting from DOSbox:**
+1. First Quit Commander Keen:
+  - Press select. Use the OSK when prompted to press a key to quit
+2. Then Exit the LaunchBox menu:
+  - Press 'TA' to select the 'File' menu, press start to accept. Use the dpad to choose 'Exit', press start to accept
+ 
+**Adding new DOS games:**
+- DOSBOX uses '\roms\PC\DOS' as 'C:\'
+- DOSBOX configuration file location: '\emus\dosbox\dosbox.conf'
+- Place the new game folder within '\roms\PC\DOS'
+- Edit '\roms\PC\DOS\LAUNCHBX\LAUNCHBX.TXT' to add the new game to the LaunchBox menu
+  - See example file 'LAUNCHBX - Example.TXT' in the same location
 
+# HERETIC:
+- Shareware datafile is included
+- To play the full version, copy the retail HERTIC.WAD to 'games\hheretic\'
 
-Exiting from DOSbox:
-1) First Quit Commander Keen:
-- Press select. Use the OSK when prompted to press a key to quit
+# HEXEN:
+- Shareware datafile is included
+- To play the full version, copy the retail HEXEN.WAD to 'games\hhexen\'
 
-2) Then Exit the LaunchBox menu: 
-- Press 'TA' to select the 'File' menu, press start to accept. Use the dpad to choose 'Exit', press start to accept
-
-
-
-Adding new DOS games:
-- Edit \roms\PC\DOS\LAUNCHBX\LAUNCHBX.TXT
-- See example file 'LAUNCHBX - Example.TXT' in the same location
-
----------------------------------------------------------------------	
 # SOD:
-To play the retail/full version of Spear of Destiny:
-
-- Copy the retail SOD data files (all .SOD files other than config.SOD) to 'games\sod\'
-- In the same folder:
-  -Delete (or rename) the file 'sod'
-  -Rename the file 'sod-Retail' to 'sod'
-
+- Shareware datafiles are included
+- To play the retail/full version of Spear of Destiny:
+  - Copy the retail SOD datafiles (all .SOD files other than config.SOD) to 'games\sod\'
+  - In the same folder:
+    - Delete (or rename) the file 'sod'
+    - Rename the file 'sod-Retail' to 'sod'
+ 
 The SOD icon on the games tab of your bittboy will now load the full game instead of the shareware version.
 
----------------------------------------------------------------------	
+# STRIFE:
+- Only the full version datafile (STRIFE1.WAD) is supported
+- To play strife:
+  - Copy the 'STRIFE1.WAD' datafile from a full copy of the game to 'games\ccdoom'
+
 # Wolf3D:
-To play the retail/full version of Wolfenstein 3D:
-
-- Copy the retail Wolf3D data files (all .WL6 files other than config.WL6) to 'games\wolf3d\'
-- In the same folder:
-  -Delete (or rename) the file 'wolf3d'
-  -Rename the file 'wolf3d-Retail' to 'wolf3d'
-
+- Shareware datafiles are included
+- To play the retail/full version of Wolfenstein 3D:
+  - Copy the retail Wolf3D datafiles (all .WL6 files other than config.WL6) to 'games\wolf3d\'
+  - In the same folder:
+    - Delete (or rename) the file 'wolf3d'
+    - Rename the file 'wolf3d-Retail' to 'wolf3d'
+ 
 The Wolf3D icon on the games tab of your bittboy will now load the full game instead of the shareware version.
