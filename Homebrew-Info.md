@@ -27,7 +27,7 @@ sod| Needs Data Files
 # Ports and Homebrews
 
 ### Calculator (By vamastah)
-- A simple calculator made for Bittboy handheld. It supports elementary arithmetic operations, nothing fancy.
+- A simple calculator made for Bittboy handheld. It supports elementary arithmetic operations.
 - You can download [here](https://github.com/szymor/bittboy-calc/releases)
 - Just place the file in a folder named 'calc' at the root of your SD card
 
