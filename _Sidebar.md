@@ -16,6 +16,7 @@
 * [[Fontixel]]
 
 **Modding**
+* [[Light Bleed Fix]]
 * [[Ghost Key Fix]]
 * [[Shoulder Buttons]]
 * [[Improve Directional Pad]]
