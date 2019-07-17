@@ -15,7 +15,7 @@
 **2) Screen timeout/sleep mode (only applies while in the main menu):**
 - The default screen timeout is 90 seconds. After this the screen will go black. Press 'R' to wake it up
 - The default power timeout is 10 minutes. After the Bittboy has been idle for 10 minutes it will perform a soft shutdown.
-- Once this has occurred, you must flick the power switch off and back on to wake the Bittboy
+  - Once this has occurred, you must flick the power switch off and back on to wake the Bittboy
  
      
 **3) Bittboy boot animation:**
