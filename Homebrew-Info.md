@@ -34,6 +34,7 @@ sod| Needs Data Files
 ### CANNONBALL (Outrun Arcade):
 - Place Outrun datafiles in '\.cannonball\roms'
 - See '.cannonball\roms\Place outrun ROM files here.txt' for information on required files
+- 'R' Button ('Reset' on pocket-go) changes gear
 
 ### DOOM:
 - Shareware WAD file is included
@@ -47,27 +48,29 @@ sod| Needs Data Files
 - The keys to launch, quit and play are mapped
 - Bittboy buttons map as:
 ```
-    UP - UP
-    DOWN - DOWN
-    LEFT - LEFT
-    RIGHT - RIGHT
-    B - SPACE
-    A - LCTRL
-    TB - LSHIFT
-    TA - LALT
-    SELECT - ESCAPE
-    START - RETURN
-    R - RCTRL
+PocketGo:       Bittboy:            Key:
+Up              Up                  Up
+Down            Down                Down
+Left            Left                Left
+Right           Right               Right
+A               TA                  LALT
+B               A                   LCTRL
+X               TB                  LSHIFT
+Y               B                   Space
+Start           Start               RETURN
+Select          Select              ESCAPE
+Reset           R                   RCTRL
 ```
 - When another key needs to be pressed (eg to quit the game) the On Screen Keyboard (OSK) must be used
-- To open (or close) the OSK and input other keys, press Start+B together. They must be pressed at the exact same time
- 
- 
+- Opening (or closing) the OSK:
+  - Bittboy: Press Start+B at the same time
+  - PocketGo: L trigger
+
 **Exiting from DOSbox:**
 1. First Quit Commander Keen:
   - Press select. Use the OSK when prompted to press a key to quit
 2. Then Exit the LaunchBox menu:
-  - Press 'TA' to select the 'File' menu, press start to accept. Use the dpad to choose 'Exit', press start to accept
+  - Press 'TA' ('A' on pocket-go) to select the 'File' menu, press start to accept. Use the dpad to choose 'Exit', press start to accept
  
 **Adding new DOS games:**
 - DOSBOX uses '\roms\PC\DOS' as 'C:\'
