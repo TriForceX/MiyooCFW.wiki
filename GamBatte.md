@@ -33,6 +33,15 @@ This tutorial will help you install custom palettes for the bittboy emulator **G
 3. If you dont have the said .ohboy or .gambatte folders you have to run the bittboy first so it creates the directory.
 4. Alternatively on Windows you can open command prompt and type [mkdir .gambatte] This will create the folder in the `C:\Users\myuser\.gambatte`
 
+**Auto Palette selection**
+- The Gambatte emulator now (since version 20190621) supports automatic loading of palettes on a per-game basis 
+  - This feature can be enabled from the gambatte settings menu (settings | mono palette | auto)
+- The Palette file (.pal) in '.gambatte\palettes' with a filename matching the loaded ROM will be automatically used
+  - EG for ROM 'gameA.gb', the palette file '.gambatte\palettes\gameA.pal' will be used
+- Palette files used by original GBC/GBA consoles (when playing monochrome GB games) can be found in '.gambatte\palettes\GBC & SGB Palettes\GBC Assigned Palettes\'.
+  - See 'GB on GBC Assigned Palette Guide.txt' in this same location for information on which games use which palette
+  - Copy the desired palette to '.gambatte\palettes' and rename to match the game ROM
+
 **How to install**
 1. Plug in your Micro SD card to your Computer with the Bittboy CFW already installed.
 2. Open the Main drive of the Micro SD card.
