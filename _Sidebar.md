@@ -3,6 +3,7 @@
 * [[Bug Reporting]]
 * [[Emulator Info]]
 * [[Homebrew Info]]
+* [[Making Games]]
 
 **Homebrews and Emulators**
 * GameBoy
@@ -16,7 +17,6 @@
 * [[Fontixel]]
 
 **Modding**
-* [[Making Games]]
 * [[Light Bleed Fix]]
 * [[Ghost Key Fix]]
 * [[Shoulder Buttons]]
