@@ -68,4 +68,4 @@ Build your software with make in the terminal and you should be good to go!
 
 Do you want to find a good example of some source code for the BittBoy? Check out pingflood's IOTester: https://github.com/pingflood/iotester
 
-If you want more support or questions join our **Discord** chat server at https://discord.me/retrogamehandhelds
+If you want more support or questions join our **Discord** chat server [here](https://discord.me/retrogamehandhelds)
