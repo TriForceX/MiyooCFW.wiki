@@ -16,6 +16,7 @@
 * [[Fontixel]]
 
 **Modding**
+* [[Code Games]]
 * [[Light Bleed Fix]]
 * [[Ghost Key Fix]]
 * [[Shoulder Buttons]]
