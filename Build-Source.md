@@ -58,7 +58,8 @@
 -  Copy daemon into kernel folder in Partition 2
   
 ## Build Rootfs
--  Download buildroot-2018.02.9 from https://buildroot.org
+-  You can use sauce's buildroot from https://github.com/bittboy/buildroot
+-  Or download buildroot-2018.02.9 from https://buildroot.org
 -  Use config_buildroot-2018.02.9 and then make it
 -  Toolchain location: /opt/miyoo
 -  Rootfs location: output/images/rootfs.tar
