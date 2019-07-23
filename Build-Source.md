@@ -1,7 +1,7 @@
 # OpenDingux for Miyoo/Bittboy/PocketGo Handheld
   
 ## Introduction
--  This guide made by **Steward** and describes how to build all of source codes that include uboot, kernel and emulators.
+-  This guide was made by **Steward** and describes how to build all of source codes that include uboot, kernel and emulators.
 -  Yes, I will also introduce how to flash images to your device but I cannot make sure it can work on new model.
 -  All resources needs to be downloaded from https://github.com/steward-fu/miyoo
   
