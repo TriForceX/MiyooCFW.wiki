@@ -3,6 +3,7 @@
 * [[Bug Reporting]]
 * [[Emulator Info]]
 * [[Homebrew Info]]
+* [[Build Source]]
 * [[Making Games]]
 
 **Homebrews and Emulators**
