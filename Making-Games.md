@@ -6,7 +6,7 @@ This is an small guide to start making games for Bittboy/PocketGo (not for begin
 Since we're working with Linux-based devices, you're going to need to run a Linux distribution.
 So, if you're on Windows, you'll need to install a Virtual Machine, Cygwin, WSL or something like that.
 
-Crait uses Virtualbox along with Xubuntu 18.04 but you can also use mostly any linux distribution as long as it's not too old and that GCC, make and bison are available on it. (I'm using Void linux on my machine myself)
+crait uses Virtualbox along with Xubuntu 18.04 but you can also use mostly any linux distribution as long as it's not too old and that GCC, make and bison are available on it. (I'm using Void linux on my machine myself)
 
 ## Step 2 
 The BittBoy uses a custom firmware based around buildroot and Linux.
