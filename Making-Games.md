@@ -9,11 +9,15 @@ So, if you're on Windows, you'll need to install a Virtual Machine, Cygwin, WSL 
 Crait uses Virtualbox along with Xubuntu 18.04 but you can also use mostly any linux distribution as long as it's not too old and that GCC, make and bison are available on it. (I'm using Void linux on my machine myself)
 
 ## Step 2 
-The BittBoy uses a custom firmware based aroun buildroot and Linux.
+The BittBoy uses a custom firmware based around buildroot and Linux.
+
 To compile programs for it, we'll need to get buildroot in order to cross-compile programs for the Bittboy/PocketGo.
+
 There are no prebuilt binaries for the toolchain so it will have to be compiled from source.
+
 Make sure you have the following dependencies :
-bison, make, gcc.
+`bison`, `make`, `gcc`.
+
 You will also need at least 10GB of free space before you can proceed.
 
 Run the following commands in a terminal :
