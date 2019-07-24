@@ -1,11 +1,12 @@
 # How to build your own games
-This is an small guide to start making games for Bittboy/PocketGo (not for beginners). Thanks to **Jonathan Holmes** _(crait#2411)_ for this guide.
+This is an small guide to start making games for Bittboy/PocketGo (not for beginners). Thanks to **Jonathan Holmes** _(crait#2411)_ and gameblabla for this guide.
 
 ## Step 1
 
-Since we're working with Linux-based devices, you're going to need to run Linux. So, if you're on Windows, you'll need to install a Virtual Machine or Cyqwin or something like that. I installed VirtualBox and Xubuntu 18.04. I am terrible with Linux, so I'm not sure how compatible this would be for other Linux
+Since we're working with Linux-based devices, you're going to need to run a Linux distribution.
+So, if you're on Windows, you'll need to install a Virtual Machine, Cygwin, WSL or something like that.
 
-
+Crait uses Virtualbox along with Xubuntu 18.04 but you can also use mostly any linux distribution as long as it's not too old and that GCC, make and bison are available on it. (I'm using Void linux on my machine myself)
 
 ## Step 2 
 The BittBoy uses a custom firmware based aroun buildroot and Linux.
@@ -30,7 +31,8 @@ Now grab the content of that folder inside and put it in /opt/bittboy-toolchain/
 Note that /opt is usually not writable by normal users so you may need to become root, create the folder and copy it inside.
 
 ## Step 4
-Create a folder for your project with your game's source code and create a makefile for it. Here's the one we used for _Midnight Wild_ game:
+Create a folder for your project with your game's source code and create a makefile for it.
+Here's the one that crait used for the Midnight Wild game:
 
 ```
 CHAINPREFIX= /opt/bittboy-toolchain/
@@ -73,7 +75,7 @@ clean:
 
 ## Step 5
 
-Build your software with make in the terminal and you should be good to go!
+Build your software with "make" in the terminal and you should be good to go!
 
 Do you want to find a good example of some source code for the BittBoy? Check out pingflood's IOTester: https://github.com/pingflood/iotester
 
