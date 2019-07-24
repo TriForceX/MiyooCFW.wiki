@@ -8,23 +8,32 @@ Since we're working with Linux-based devices, you're going to need to run Linux.
 
 
 ## Step 2 
-The BittBoy uses a custom firmware, so to build games for this firmware, we'll need to install the buildroot in your /opt/ folder as buildroot-bittboy. This does not come pre-compiled, so, install the source code, here: https://github.com/bittboy/buildroot You may also need to set permissions to allow writing to this directory and such.
+The BittBoy uses a custom firmware based aroun buildroot and Linux.
+To compile programs for it, we'll need to get buildroot in order to cross-compile programs for the Bittboy/PocketGo.
+There are no prebuilt binaries for the toolchain so it will have to be compiled from source.
+Make sure you have the following dependencies :
+bison, make, gcc.
+You will also need at least 10GB of free space before you can proceed.
+
+Run the following commands in a terminal
+`git clone https://github.com/bittboy/buildroot.git
+cd buildroot
+make sdk
+`
+Warning : this can take a long time ! (a few hours depending on your machine)
 
 ## Step 3
-Navigate to /opt/buildroot-bittboy/ in the terminal and run make menuconfig . After that, just save and exit the menuconfig.
 
+Once compiling buildroot is done, go to the "output" folder and then inside of that, go to the "host" folder.
+Now grab the content of that folder inside and put it in /opt/bittboy-toolchain/.
 
+Note that /opt is usually not writable by normal users so you may need to become root, create the folder and copy it inside.
 
 ## Step 4
-Next, run make . This will take a LONG time, so go to the movies or call your mother or do something wholesome while you wait.
-
-**Note:** If this doesn't go through, it's likely that it's halting because you don't have all the packages installed that you need. If the terminal outputs that certain commands are not found, you need to apt-get install them.
-
-## Step 5
 Create a folder for your project with your game's source code and create a makefile for it. Here's the one we used for _Midnight Wild_ game:
 
 ```
-CHAINPREFIX=/opt/buildroot-bittboy/output/host
+CHAINPREFIX= /opt/bittboy-toolchain/
 CROSS_COMPILE=$(CHAINPREFIX)/bin/arm-miyoo-linux-musleabi-
 
 CC = $(CROSS_COMPILE)gcc
@@ -62,7 +71,7 @@ clean:
 	rm -f $(OBJS) $(OUTPUTNAME)
 ```
 
-## Step 6
+## Step 5
 
 Build your software with make in the terminal and you should be good to go!
 
