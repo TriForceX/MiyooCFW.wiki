@@ -4,6 +4,7 @@
 -  This guide was made by **Steward** and describes how to build all of source codes that include uboot, kernel and emulators.
 -  Yes, I will also introduce how to flash images to your device but I cannot make sure it can work on new model.
 -  All resources needs to be downloaded from https://github.com/steward-fu/miyoo
+- **Note:** The source codes availables are only for Bittboy v3 or less. For Bittboy v3.5 or PocketGo the source code is not available.
   
 ## Prepare environment
 -  Debian 9 (x64)
