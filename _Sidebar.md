@@ -13,6 +13,7 @@
 * Arcade
   * [[MAME4All]]
   * [[GnGeo]]
+  * [[FBA]]
 
 **Themes**
 * [[Fontixel]]
