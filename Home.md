@@ -21,13 +21,13 @@
 **3) Bittboy boot animation:**
 - For now the bittboy boot animation can be disabled to speed up boot time only renaming or deleting the file 'boot-logo' from the root of the micro SD  
 
-**4) Daemon Mod for PocketGo CFW 1.2**
-Defaults are now **Select** and:
-- X: Brightness up
-- Hold X: Toggle between max/min brightness
-- A: Brightness down
-- Hold A: Quick shutdown
-- Y: Volume up
-- Hold Y: Nothing
-- B: Volume down
-- Hold B: Toggle mute/unmute
+**4) Daemon Mod for PocketGo CFW 1.2:**
+- Defaults are now **Select** and:
+  - X: Brightness up
+  - Hold X: Toggle between max/min brightness
+  - A: Brightness down
+  - Hold A: Quick shutdown
+  - Y: Volume up
+  - Hold Y: Nothing
+  - B: Volume down
+  - Hold B: Toggle mute/unmute
