@@ -1,4 +1,5 @@
-Standard keymapping:
+- This emulator uses 0.2.96.86 FBA romset
+- Standard keymapping:
 ```
 D-PAD        - D-PAD
 SELECT       - Coin1
