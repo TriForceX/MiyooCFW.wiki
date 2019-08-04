@@ -14,6 +14,8 @@
   * [[MAME4All]]
   * [[GnGeo]]
   * [[FBA-A320]]
+* PlayStation
+  * [[PSX4All]]
 
 **Themes**
 * [[Fontixel]]
