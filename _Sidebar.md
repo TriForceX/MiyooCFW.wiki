@@ -3,7 +3,7 @@
 - [[Custom Firmware Install]]
 - [[Build Source]]
 - [[Making Games]]
-- [[Bug Reporting]]
+- [Bug Reporting](https://github.com/TriForceX/NewBittboyCFW/issue)
 
 **Applications**
 - [[Emulator Info]]
