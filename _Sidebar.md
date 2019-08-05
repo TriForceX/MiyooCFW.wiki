@@ -1,13 +1,14 @@
 **New Bittboy & Pocket Go**
 * [[Home]]
 * [[Custom Firmware Install]]
-* [[Emulator Info]]
-* [[Homebrew Info]]
 * [[Build Source]]
 * [[Making Games]]
 * [[Bug Reporting]]
 
-**Homebrews and Emulators**
+**Applications**
+* [[Emulator Info]]
+* [[Homebrew Info]]
+
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
