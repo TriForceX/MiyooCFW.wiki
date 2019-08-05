@@ -21,6 +21,7 @@
 * [[Fontixel]]
 
 **Modding**
+* [[Sound Noise Fix]]
 * [[Light Bleed Fix]]
 * [[Ghost Key Fix]]
 * [[Shoulder Buttons]]
