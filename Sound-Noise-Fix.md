@@ -1,6 +1,6 @@
 ## Modifying the Pocket-Go PWM frequency
 
-Thanks to BytePorter for this guide.
+Thanks to BytePorter for this guide. _This may work also for Bittboy v3/3.5_
 
 I recently picked up a Pocket-Go portable game console. It’s a neat little device based on an Allwinner F1C100S SoC, an old chip with an ARM9 core at up to 900MHz and 32MB RAM built in. The device runs Linux off of an SD card so some more hacking might be in store for the future. One issue that seems to be common with it however is an annoying buzzing sound that comes out of the speaker. Another owner asked support about it and they said it could be mitigated by turning the brightness up (link). That immediately made it sound to me like the PWM circuit which controls the brighness of the backlight was introducing noise into the audio circuit.
 
