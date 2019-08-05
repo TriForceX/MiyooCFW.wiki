@@ -1,6 +1,6 @@
 **New Bittboy & Pocket Go**
 * [[Home]]
-* [[Install Custom Firmware]]
+* [[Custom Firmware Install]]
 * [[Emulator Info]]
 * [[Homebrew Info]]
 * [[Build Source]]
