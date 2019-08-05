@@ -1,30 +1,29 @@
 **New Bittboy & Pocket Go**
-* [[Home]]
-* [[Custom Firmware Install]]
-* [[Build Source]]
-* [[Making Games]]
-* [[Bug Reporting]]
+- [[Home]]
+- [[Custom Firmware Install]]
+- [[Build Source]]
+- [[Making Games]]
+- [[Bug Reporting]]
 
 **Applications**
-* [[Emulator Info]]
-* [[Homebrew Info]]
-
-* GameBoy
-  * [[GamBatte]]
-  * [[OhBoy]]
-* Arcade
-  * [[MAME4All]]
-  * [[GnGeo]]
-  * [[FBA-A320]]
-* PlayStation
-  * [[PSX4All]]
+- [[Emulator Info]]
+- [[Homebrew Info]]
+- GameBoy
+  - [[GamBatte]]
+  - [[OhBoy]]
+- Arcade
+  - [[MAME4All]]
+  - [[GnGeo]]
+  - [[FBA-A320]]
+- PlayStation
+  - [[PSX4All]]
 
 **Themes**
-* [[Fontixel]]
+- [[Fontixel]]
 
 **Modding**
-* [[Sound Noise Fix]]
-* [[Light Bleed Fix]]
-* [[Ghost Key Fix]]
-* [[Shoulder Buttons]]
-* [[Improve Directional Pad]]
+- [[Sound Noise Fix]]
+- [[Light Bleed Fix]]
+- [[Ghost Key Fix]]
+- [[Shoulder Buttons]]
+- [[Improve Directional Pad]]
