@@ -2,9 +2,12 @@
 
 > The custom firmware allows you to play a wide variety of consoles/computers thanks to numerous emulators available to it as well some ports of games. The next guide was made to help anyone to setup it to the console.
 
----
+<p align="center">
+<strong>Notes:</strong><br>
+The next list is about somethings you may consider to use this consoles
+</p>
 
-_The next list is about somethings you may consider to use this consoles_
+---
 
 ### Shutting down the console
 - Not shutting down safely can cause micro SD corruption
