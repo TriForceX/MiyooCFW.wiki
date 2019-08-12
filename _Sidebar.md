@@ -20,6 +20,7 @@
 
 **Themes**
 - [[Fontixel]]
+- [[NewComicBook]]
 
 **Modding**
 - [[Sound Noise Fix]]
