@@ -1,6 +1,6 @@
 **New Bittboy & Pocket Go**
 - [[Home]]
-- [[Custom Firmware Install]]
+- [[Custom Firmware Setup]]
 - [[Build Source]]
 - [[Making Games]]
 - [Bug Reporting](https://github.com/TriForceX/NewBittboyCFW/issues)
