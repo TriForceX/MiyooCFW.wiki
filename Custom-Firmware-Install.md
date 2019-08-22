@@ -1,7 +1,6 @@
 ### CFW Setup
 
-The next guides are to install custom firmware, download links are provide inside. If you want just **Update** your custom firmware you can use the [English guide](https://github.com/TriForceX/NewBittboyCFW/blob/master/Update-CFW-EN.md)
-or the [Korean guide](https://github.com/TriForceX/NewBittboyCFW/blob/master/Update-CFW-KO.md).
+The next guides are to install custom firmware, download links are provide inside. If you want just **Update** your custom firmware you can read [here](https://github.com/TriForceX/NewBittboyCFW/wiki/Update-CFW).
 
 Revision | Language
 :------------: | :------------:
