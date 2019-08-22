@@ -22,6 +22,15 @@ The next list is about somethings you may consider to use this consoles
 - The default power timeout is 10 minutes. After the Bittboy has been idle for 10 minutes it will perform a soft shutdown.
   - Once this has occurred, you must flick the power switch off and back on to wake the Bittboy
 
+### Hotkeys for PocketGo CFW 1.3 and Bittboy CFW v4.2
+- Hold Select: Quick Shutdown
+- Hold Menu button and:
+  - X + Right: Brightness Up
+  - A + Left: Brightness Down
+  - B + Down: Volume Down
+  - Y + Up: Volume Up
+  - Start: Mute
+
 ### Daemon Mod for PocketGo CFW 1.2
 - Defaults are now **Select** and:
   - X: Brightness up
