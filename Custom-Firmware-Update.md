@@ -1,5 +1,5 @@
 This guide is to update the version of an already installed Custom Firmware. 
-- For **Korean** or **Spanish** Guide click [here](https://github.com/TriForceX/NewBittboyCFW/wiki/Update-CFW#Other-Languages).
+- For **Korean** or **Spanish** Guide click [here](https://github.com/TriForceX/NewBittboyCFW/wiki/Custom-Firmware-Update#Other-Languages).
 - Before start make sure you have installed _7-Zip_ Tool. _(You can download [here](https://www.7-zip.org/download.html))_
 
 ## 1) First step (Main partition)
