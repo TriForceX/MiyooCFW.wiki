@@ -31,16 +31,5 @@ The next list is about somethings you may consider to use this consoles
   - Y + Up: Volume Up
   - Start: Mute
 
-### Daemon Mod for PocketGo CFW 1.2
-- Defaults are now **Select** and:
-  - X: Brightness up
-  - Hold X: Toggle between max/min brightness
-  - A: Brightness down
-  - Hold A: Quick shutdown
-  - Y: Volume up
-  - Hold Y: Nothing
-  - B: Volume down
-  - Hold B: Toggle mute/unmute
-
 ### Alternative to access the "main" partition on Windows 7 or 8
 ![image](https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg)
