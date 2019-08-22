@@ -1,1 +1,1 @@
-This wiki was made for **stock** & **custom firmware** usage and tools. If we missed something or if you have a question/suggestion, please send us a message in our _Discord_ server [here](https://discord.me/retrogamehandhelds)
+This wiki was made for **stock** & **custom firmware** usage and tools. If we missed something or if you have a question/suggestion, please send us a message in our _Discord_ server [here](https://discord.gznetwork.com)
