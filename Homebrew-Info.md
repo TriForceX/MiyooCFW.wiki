@@ -3,6 +3,7 @@ List of ports installed with CFW and its links. (Thanks to **dElAvA**)
 Name | Status
 :------------: | :------------:
 [Hydra Castle Labyrinth](https://github.com/szymor/hydracastlelabyrinth) | Runs
+[Homing Fever](https://github.com/szymor/HomingFever/) | Runs
 [calculator](https://github.com/szymor/bittboy-calc) | Runs
 [asciiportal](https://github.com/cymonsgames/ASCIIpOrtal) | Not Loading
 [cannonball](https://github.com/djyt/cannonball) | Works with OutRun Revision B ROMs
