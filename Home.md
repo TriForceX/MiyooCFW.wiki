@@ -23,13 +23,13 @@ The next list is about somethings you may consider to use this consoles
   - Once this has occurred, you must flick the power switch off and back on to wake the Bittboy
 
 ### Hotkeys for PocketGo CFW 1.3 and Bittboy CFW v4.2
-- Hold Select: Quick Shutdown
 - Hold Menu button and:
   - X + Right: Brightness Up
   - A + Left: Brightness Down
   - B + Down: Volume Down
   - Y + Up: Volume Up
   - Start: Mute
+  - Select (Long press): Quick Shutdown
 
 ### Alternative to access the "main" partition on Windows 7 or 8
 ![image](https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg)
