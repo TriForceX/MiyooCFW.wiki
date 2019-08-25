@@ -1,5 +1,5 @@
 # How to build your own games
-This is an small guide to start making games for Bittboy/PocketGo (not for beginners). Thanks to **Crait** for this guide and **gameblabla** for his updates.
+This is an small guide to start making games for Bittboy/PocketGo (not for beginners). Thanks to **crait** for this guide and **gameblabla** for his updates.
 
 ## Step 1
 
