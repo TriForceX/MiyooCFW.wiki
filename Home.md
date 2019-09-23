@@ -33,7 +33,7 @@ Brightness Down | R + Left | Reset + Left
 Volume Up | R + Up | Reset + Up
 Volume Down | R + Down | Reset + Down
 Screenshot | R + Start | Reset + Start 
-Quick Shutdown | R + Select (Long press) | Reset + Select (Long press, also works with L and R)
+Quick Shutdown | R + Select (Long press) | Reset + Select (Long press, also + L or R)
 
 ### Alternative to access the "main" partition on Windows 7 or 8
 ![image](https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg)
