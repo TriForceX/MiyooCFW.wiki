@@ -24,16 +24,16 @@ The next list is about somethings you may consider to use this consoles
   - Once this has occurred, you must flick the power switch off and back on to wake the Bittboy
 
 ### Console Hotkeys
-Use this for the lastest Bittboy CFW v4.2 / PocketGo CFW 1.3
+Use this for the lastest Community CFW 1.3.1
 
 Option | Bittboy | PocketGo
 :-----: | :-----: | :-----:
-Brightness Up | R + TB | Menu + X or Right
-Brightness Down | R + TA | Menu + A or Left
-Volume Up | R + B | Menu + Y or Up
-Volume Down | R + A | Menu + B or Down
-Mute | R + Start | Menu + Start
-Quick Shutdown | R + Select (Long press) | Menu + Select (Long press)
+Brightness Up | R + Right | Reset + Right
+Brightness Down | R + Left | Reset + Left
+Volume Up | R + Up | Reset + Up
+Volume Down | R + Down | Reset + Down
+Screenshot | R + Start | Reset + Start 
+Quick Shutdown | R + Select (Long press) | Reset + Select (Long press, also works with L and R)
 
 ### Alternative to access the "main" partition on Windows 7 or 8
 ![image](https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg)
