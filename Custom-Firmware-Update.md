@@ -1,5 +1,4 @@
-- This guide is to update the version of an already installed Custom Firmware. 
-- Before start make sure you have installed _7-Zip_ Tool. _(You can download [here](https://www.7-zip.org/download.html))_
+This guide is to update manually the version of an already installed Custom Firmware. Before start make sure you have installed _7-Zip_ Tool. _(You can download [here](https://www.7-zip.org/download.html))_
 
 <details><summary>English Guide</summary>
 
