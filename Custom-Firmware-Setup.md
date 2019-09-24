@@ -70,7 +70,7 @@ Before working with this, we would like to express our gratitude to **Steward-fu
 
 </details>
 
-# New BittBoy v3 & v3.5
+# New BittBoy v3 and v3.5
 
 <details><summary>English Guide</summary>
 
@@ -142,7 +142,7 @@ Before working with this, we would like to express our gratitude to **Steward-fu
 
 </details>
 
-# New BittBoy v2 & v2.5
+# New BittBoy v2 and v2.5
 
 <details><summary>English Guide</summary>
 
