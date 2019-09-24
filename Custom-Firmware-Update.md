@@ -1,6 +1,9 @@
-This guide is to update the version of an already installed Custom Firmware. 
-- For **Korean** or **Spanish** Guide click [here](https://github.com/TriForceX/NewBittboyCFW/wiki/Custom-Firmware-Update#Other-Languages).
+- This guide is to update the version of an already installed Custom Firmware. 
 - Before start make sure you have installed _7-Zip_ Tool. _(You can download [here](https://www.7-zip.org/download.html))_
+
+<details><summary>English Guide</summary>
+
+---
 
 ## 1) First step (Main partition)
 1. Download CFW image for Bittboy or Pocket Go [(here)](https://github.com/TriForceX/NewBittboyCFW#setup)
@@ -25,7 +28,9 @@ This guide is to update the version of an already installed Custom Firmware.
 - If the system ask if you want to replace, select **yes for all**.
 - Close windows then insert SD on your console.
 
-# Other Languages
+---
+
+</details>
 <details><summary>Korean Guide</summary>
 
 ---
