@@ -4,7 +4,8 @@
 
 <p align="center">
 <strong>Notes:</strong><br>
-The next list is about somethings you may consider to use this consoles
+The next list is about somethings you may consider to use this consoles<br>
+For <strong>custom firmware</strong> setup go to the sidebar menu
 </p>
 
 ---
