@@ -5,7 +5,7 @@
 <p align="center">
 <strong>Notes:</strong><br>
 The next list is about somethings you may consider to use this consoles<br>
-For <strong>custom firmware</strong> setup go to the sidebar menu
+For <strong>custom firmware</strong> setup go to the sidebar menu or click <a href="https://github.com/TriForceX/MiyooCFW/wiki/Custom-Firmware-Setup">here</a>
 </p>
 
 ---
