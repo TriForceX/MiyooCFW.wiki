@@ -15,10 +15,10 @@ Use this for the lastest Community CFW 1.3.1
 
 Option | Bittboy | PocketGo
 :-----: | :-----: | :-----:
-Brightness Up | R + Right | Reset + Right
-Brightness Down | R + Left | Reset + Left
-Volume Up | R + Up | Reset + Up
-Volume Down | R + Down | Reset + Down
+Brightness Up | R + &rarr; | Reset + &rarr;
+Brightness Down | R + &larr; | Reset + &larr;
+Volume Up | R + &uarr; | Reset + &uarr;
+Volume Down | R + &darr; | Reset + &darr;
 Screenshot | R + Start | Reset + Start 
 Quick Shutdown | R + Hold Select | Reset + Hold Select (Also + L or R)
 
