@@ -1,4 +1,4 @@
-![bittboy-pocket-go](https://user-images.githubusercontent.com/16083854/59302103-2ca15e00-8c61-11e9-94df-096dde69e481.png)
+![bittboy-pocket-go](https://user-images.githubusercontent.com/16083854/65704515-0dd2a600-e05d-11e9-9e7a-40be78ec140f.png)
 
 > The custom firmware allows you to play a wide variety of consoles/computers thanks to numerous emulators available to it as well some ports of games. The next guide was made to help anyone to setup it to the console.
 
