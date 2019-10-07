@@ -16,7 +16,7 @@ Before working with this, we would like to express our gratitude to **Steward-fu
 ## 1) Materials
 
 1. SD card of 8GB or more
-2. Lastest Community CFW v1.3.1 Image [(Download)](https://www.dropbox.com/s/ggtbre16u77mt41/PocketGo_CFW_v1.3.1_19-09-2019.img.7z?dl=1)
+2. Lastest Community CFW v1.3.2 Image [(Download)](https://www.dropbox.com/s/j2rx61z75sdyd85/PocketGo_CFW_v1.3.2_05-10-2019.img.7z?dl=1)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install Win32DiskImager [(Download)](https://sourceforge.net/projects/win32diskimager)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -49,7 +49,7 @@ Before working with this, we would like to express our gratitude to **Steward-fu
 ## 1) 준비물
 
 1. 8기가 이상의 SD카드
-2. 최신 Community CFW v1.3.1 이미지 [(다운로드)](https://www.dropbox.com/s/ggtbre16u77mt41/PocketGo_CFW_v1.3.1_19-09-2019.img.7z?dl=1)
+2. 최신 Community CFW v1.3.2 이미지 [(다운로드)](https://www.dropbox.com/s/j2rx61z75sdyd85/PocketGo_CFW_v1.3.2_05-10-2019.img.7z?dl=1)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
