@@ -22,7 +22,7 @@ The next list are some features _(pros/cons)_ of this emulator.
 - Needs Frameskip 1 to clear up
 - Can't Boot Bios 
 
-Thanks for **da1writer** for this list.
+Thanks to **da1writer** for this list.
 
 # Custom Palettes
 
