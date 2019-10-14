@@ -26,7 +26,7 @@ Thanks to **da1writer** for this list.
 
 # Custom Palettes
 
-This tutorial will help you install custom palettes for the Bittboy emulator **OhBoy**. You can download [here](https://www.dropbox.com/s/v09b7sddnx4i19s/2TMAU5_Custom_Palettes_for_Ohboy.zip?dl=0).
+This tutorial will help you install custom palettes for the Bittboy emulator **OhBoy**. You can download [here](https://www.dropbox.com/s/v09b7sddnx4i19s/2TMAU5_Custom_Palettes_for_Ohboy.zip?dl=1).
 
 ![ohboy-palletes](https://user-images.githubusercontent.com/16083854/58358039-30547880-7e4b-11e9-9157-398baa9dc466.png)
 
