@@ -1,6 +1,6 @@
 # About
 
-The next list are some features _(pros/cons)_ of this emulator. Thanks for **da1writer** for it.
+The next list are some features _(pros/cons)_ of this emulator.
 
 - Vivid/Bright Colors
 - GBA Enhanced Mode 
@@ -21,6 +21,8 @@ The next list are some features _(pros/cons)_ of this emulator. Thanks for **da1
 - Unstable Framerate/Screen Tearing
 - Needs Frameskip 1 to clear up
 - Can't Boot Bios 
+
+Thanks for **da1writer** for this list.
 
 # Custom Palettes
 
