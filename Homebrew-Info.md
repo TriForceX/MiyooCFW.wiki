@@ -67,6 +67,7 @@ Reset           R                   RCTRL
 - Opening (or closing) the OSK:
   - Bittboy: Press Start+B at the same time
   - PocketGo: L trigger
+- To hold 2 or more keys you just need to press B once on the desired key, that will hold the key (a green border will appear), then you press the other key with A. To remove the old just press B again.
 
 **Exiting from DOSbox:**
 1. First Quit Commander Keen:
