@@ -48,6 +48,8 @@ Before working with this, we would like to express our gratitude to **Steward-fu
 <a href="https://www.youtube.com/watch?v=YFdZEh4gAM8"><img width="49%" src="https://user-images.githubusercontent.com/16083854/62875006-380c1680-bcf0-11e9-9953-3f3f996926c1.png"></a>
 <a href="https://user-images.githubusercontent.com/16083854/59299539-e0ebb600-8c5a-11e9-91bb-f9386ec71d1c.png"><img width="49%" src="https://user-images.githubusercontent.com/16083854/59299539-e0ebb600-8c5a-11e9-91bb-f9386ec71d1c.png"></a>
 
+**참고:** 이것은 가장 최신 Powkiddy Q90 핸드 헬드에서 작동합니다. 다음 업데이트에서 올바른 이미지를 업로드 할 것이므로 테스트 목적으로이 이미지를 사용해 볼 수 있습니다.
+
 ## 1) 준비물
 
 1. 8기가 이상의 SD카드
