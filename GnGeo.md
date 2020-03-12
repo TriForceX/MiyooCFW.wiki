@@ -1,3 +1,3 @@
-Place BIOS **neogeo.zip** (around 820kb) in '/roms/neogeo' along with games.
+Place BIOS file **neogeo.zip** (around 820kb) in '/roms/neogeo' along with games.
 
-Roms set need to be the MAME 0.128 romset.
+Romset/games need to be the from MAME 0.128 romset.
