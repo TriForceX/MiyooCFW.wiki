@@ -1,4 +1,4 @@
-**Miyoo Custom Firmware**
+**Miyoo CFW**
 - [[Home]]
 - [[Custom Firmware Setup]]
 - [[Build Source]]
