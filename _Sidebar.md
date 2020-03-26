@@ -21,6 +21,7 @@
 **Themes**
 - [[Fontixel]]
 - [[NewComicBook]]
+- [[CoverFlow]]
 
 **Modding**
 - [[Sound Noise Fix]]
