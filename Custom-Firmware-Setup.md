@@ -4,7 +4,7 @@ If you don't know your console version you can take a look on the **console revi
 
 Before working with this, we would like to express our gratitude to **Steward-fu** and all the people mentioned on main page **special thanks** [here](https://github.com/TriForceX/MiyooCFW#special-thanks).
 
-# Pocket Go & Powkiddy Q90/V90
+# Pocket Go & Powkiddy Q90-V90
 
 <details><summary>English Guide</summary>
 
@@ -13,7 +13,7 @@ Before working with this, we would like to express our gratitude to **Steward-fu
 <a href="https://www.youtube.com/watch?v=YFdZEh4gAM8"><img width="49%" src="https://user-images.githubusercontent.com/16083854/62875006-380c1680-bcf0-11e9-9953-3f3f996926c1.png"></a>
 <a href="https://user-images.githubusercontent.com/16083854/59299539-e0ebb600-8c5a-11e9-91bb-f9386ec71d1c.png"><img width="49%" src="https://user-images.githubusercontent.com/16083854/59299539-e0ebb600-8c5a-11e9-91bb-f9386ec71d1c.png"></a>
 
-**Note:** This will work on the lastest Powkiddy Q90/V90 handheld. We will upload the proper image in the next update, for now you can try this for testing purposes.
+**Note:** This will work on the lastest Powkiddy Q90-V90 handheld. We will upload the proper image in the next update, for now you can try this for testing purposes.
 
 ## 1) Materials
 
