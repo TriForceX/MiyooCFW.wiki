@@ -22,6 +22,9 @@ Volume Down | R + &darr; | Reset + &darr;
 Screenshot | R + Start | Reset + Start 
 Quick Shutdown | R + Hold Select | Reset + Hold Select (Also + L or R)
 
+### Brightness problems
+If the console hotkeys for brightness doesn't work for some reason, you can try to edit _(with a text editor)_ and increase the number in the `.backlight.conf` file placed on the **main** partition of your SD card.
+
 ### Shutting down the console
 - Not shutting down safely can cause micro SD corruption
 - To safely shut down the console:
