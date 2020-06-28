@@ -13,7 +13,7 @@ For <strong>custom firmware</strong> setup go to the sidebar menu or click <a hr
 ### Console Hotkeys
 Use this for the lastest Community CFW
 
-Option | Bittboy | PocketGo / PowkiddyQ90
+Option | Bittboy | PocketGo / PowKiddy Q90-V90
 :-----: | :-----: | :-----:
 Brightness Up | R + &rarr; | Reset + &rarr;
 Brightness Down | R + &larr; | Reset + &larr;
