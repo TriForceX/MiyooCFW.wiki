@@ -21,7 +21,7 @@
 **Themes**
 - [[Fontixel]]
 - [[NewComicBook]]
-- [CoverFlow](https://github.com/peterthrees/Coverflow)
+- [[CoverFlow]]
 
 **Modding**
 - [[Sound Noise Fix]]
