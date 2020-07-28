@@ -25,7 +25,7 @@ You will also need at least 10GB of free space before you can proceed.
 Run the following commands in a terminal :
 
 ```
-git clone https://github.com/bittboy/buildroot.git
+git clone https://github.com/MiyooCFW/buildroot.git
 cd buildroot
 make sdk
 ```
