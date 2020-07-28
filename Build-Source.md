@@ -59,6 +59,7 @@
   
 ## Build Rootfs
 -  You can use an already configured buildroot from https://github.com/MiyooCFW/buildroot
+   - See here: https://github.com/TriForceX/MiyooCFW/wiki/Making-Games#step-2
 -  Or download buildroot-2018.02.9 from https://buildroot.org
 -  Use config_buildroot-2018.02.9 and then make it
 -  Toolchain location: /opt/miyoo
