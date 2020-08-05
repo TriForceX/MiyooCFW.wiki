@@ -29,7 +29,7 @@ If the console hotkeys for brightness doesn't work for some reason, you can try 
 - Not shutting down safely can cause micro SD corruption
 - To safely shut down the console:
   - Exit from the emulator or game you are playing to return to the main menu (gmenu)
-  - Hold the 'R' (reset) button to open the Power Menu
+  - Hold the 'R' (reset) button (or minus symbol button in Q90) to open the Power Menu
   - Press A to shut down
   - When the screen turns black, flick the power switch
  
