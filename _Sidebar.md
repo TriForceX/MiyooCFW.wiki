@@ -11,6 +11,7 @@
 - GameBoy
   - [[GamBatte]]
   - [[OhBoy]]
+  - [[GPSP]]
 - Arcade
   - [[MAME4All]]
   - [[GnGeo]]
