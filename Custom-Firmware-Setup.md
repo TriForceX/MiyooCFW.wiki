@@ -2,7 +2,7 @@ The next guides are to install custom firmware, download links are provide insid
 
 If you don't know your console version you can take a look on the **console revision differences** [here](https://github.com/TriForceX/MiyooCFW/blob/master/README.md#console-revisions-differences).
 
-# Pocket Go & PowKiddy Q90-V90
+# Pocket Go and PowKiddy Q90-V90
 
 <details><summary>English Guide</summary>
 
@@ -11,12 +11,12 @@ If you don't know your console version you can take a look on the **console revi
 <a href="https://www.youtube.com/watch?v=YFdZEh4gAM8"><img width="49%" src="https://user-images.githubusercontent.com/16083854/62875006-380c1680-bcf0-11e9-9953-3f3f996926c1.png"></a>
 <a href="https://user-images.githubusercontent.com/16083854/59299539-e0ebb600-8c5a-11e9-91bb-f9386ec71d1c.png"><img width="49%" src="https://user-images.githubusercontent.com/16083854/59299539-e0ebb600-8c5a-11e9-91bb-f9386ec71d1c.png"></a>
 
-**Note:** This will work on the lastest PowKiddy Q90-V90 handheld. We will upload the proper image in the next update, for now you can try this for testing purposes.
-
 ## 1) Materials
 
 1. SD card of 8GB or more
-2. Lastest Community CFW v1.3.2 Image [(Download)](https://www.dropbox.com/s/j2rx61z75sdyd85/PocketGo_CFW_v1.3.2_05-10-2019.img.7z?dl=1)
+2. Lastest Community CFW v1.3.3 Image
+   - PocketGo [(Download)](https://www.dropbox.com/s/o32c7umyw94ekib/PocketGo_CFW_v1.3.3_04-10-20.img.7z?dl=1)
+   - PowKiddy Q90-V90 [(Download)](https://www.dropbox.com/s/fap9jdxqpudme6f/PowKiddy_Q90_V90_Only_CFW_v1.3.3_04-10-20.img.7z?dl=1)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install Win32DiskImager [(Download)](https://sourceforge.net/projects/win32diskimager)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -46,12 +46,12 @@ If you don't know your console version you can take a look on the **console revi
 <a href="https://www.youtube.com/watch?v=YFdZEh4gAM8"><img width="49%" src="https://user-images.githubusercontent.com/16083854/62875006-380c1680-bcf0-11e9-9953-3f3f996926c1.png"></a>
 <a href="https://user-images.githubusercontent.com/16083854/59299539-e0ebb600-8c5a-11e9-91bb-f9386ec71d1c.png"><img width="49%" src="https://user-images.githubusercontent.com/16083854/59299539-e0ebb600-8c5a-11e9-91bb-f9386ec71d1c.png"></a>
 
-**참고:** 이것은 가장 최신 Powkiddy Q90 핸드 헬드에서 작동합니다. 다음 업데이트에서 올바른 이미지를 업로드 할 것이므로 테스트 목적으로이 이미지를 사용해 볼 수 있습니다.
-
 ## 1) 준비물
 
 1. 8기가 이상의 SD카드
-2. 최신 Community CFW v1.3.2 이미지 [(다운로드)](https://www.dropbox.com/s/j2rx61z75sdyd85/PocketGo_CFW_v1.3.2_05-10-2019.img.7z?dl=1)
+2. 최신 Community CFW v1.3.3 이미지
+   - PocketGo [(Download)](https://www.dropbox.com/s/o32c7umyw94ekib/PocketGo_CFW_v1.3.3_04-10-20.img.7z?dl=1)
+   - PowKiddy Q90-V90 [(Download)](https://www.dropbox.com/s/fap9jdxqpudme6f/PowKiddy_Q90_V90_Only_CFW_v1.3.3_04-10-20.img.7z?dl=1)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
@@ -86,9 +86,9 @@ If you don't know your console version you can take a look on the **console revi
 ## 1) Materials
 
 1. SD card of 8GB or more
-2. Lastest Community CFW v1.3.1 Image
-   - BittBoy rev3 [(Download)](https://www.dropbox.com/s/ek7fj3r28tzdq4z/Bittboy_v3_Only_CFW_v1.3.1_23-09-19.img.7z?dl=1)
-   - BittBoy rev3.5 [(Download)](https://www.dropbox.com/s/n5dv0wt5a066myh/Bittboy_v3.5_Only_CFW_v1.3.1_23-09-19.img.7z?dl=1)
+2. Lastest Community CFW v1.3.3 Image
+   - BittBoy rev3 [(Download)](https://www.dropbox.com/s/9qbjukmt3q6qq9p/Bittboy_v3_Only_CFW_v1.3.3_04-10-20.img.7z?dl=1)
+   - BittBoy rev3.5 [(Download)](https://www.dropbox.com/s/wjn4ow9hfh4gy5a/Bittboy_v3.5_Only_CFW_v1.3.3_04-10-20.img.7z?dl=1)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install win32diskimager [(Download)](https://sourceforge.net/projects/win32diskimager)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -121,9 +121,9 @@ If you don't know your console version you can take a look on the **console revi
 ## 1) 준비물
 
 1. 8기가 이상의 SD카드
-2. 최신 Community CFW v1.3.1 이미지
-   - BittBoy rev3 [(Download)](https://www.dropbox.com/s/ek7fj3r28tzdq4z/Bittboy_v3_Only_CFW_v1.3.1_23-09-19.img.7z?dl=1)
-   - BittBoy rev3.5 [(Download)](https://www.dropbox.com/s/n5dv0wt5a066myh/Bittboy_v3.5_Only_CFW_v1.3.1_23-09-19.img.7z?dl=1)
+2. 최신 Community CFW v1.3.3 이미지
+   - BittBoy rev3 [(Download)](https://www.dropbox.com/s/9qbjukmt3q6qq9p/Bittboy_v3_Only_CFW_v1.3.3_04-10-20.img.7z?dl=1)
+   - BittBoy rev3.5 [(Download)](https://www.dropbox.com/s/wjn4ow9hfh4gy5a/Bittboy_v3.5_Only_CFW_v1.3.3_04-10-20.img.7z?dl=1)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
@@ -158,7 +158,7 @@ If you don't know your console version you can take a look on the **console revi
 ## 1) Materials
 
 1. SD card of 8GB or more
-2. Lastest Community CFW v1.3.1 Image [(Download)](https://www.dropbox.com/s/ql99ds0h2lltoec/Bittboy_v2_v2.5_Only_CFW_v1.3.1_23-09-19.img.7z?dl=1)
+2. Lastest Community CFW v1.3.3 Image [(Download)](https://www.dropbox.com/s/hznavvpny10hzdo/Bittboy_v2_v2.5_Only_CFW_v1.3.3_04-10-20.img.7z?dl=1)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install win32diskimager [(Download)](https://sourceforge.net/projects/win32diskimager)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -191,7 +191,7 @@ If you don't know your console version you can take a look on the **console revi
 ## 1) 준비물
 
 1. 8기가 이상의 SD카드
-2. 최신 Community CFW v1.3.1 이미지 [(다운로드)](https://www.dropbox.com/s/ql99ds0h2lltoec/Bittboy_v2_v2.5_Only_CFW_v1.3.1_23-09-19.img.7z?dl=1)
+2. 최신 Community CFW v1.3.3 이미지 [(다운로드)](https://www.dropbox.com/s/hznavvpny10hzdo/Bittboy_v2_v2.5_Only_CFW_v1.3.3_04-10-20.img.7z?dl=1)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
