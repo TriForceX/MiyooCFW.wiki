@@ -4,7 +4,7 @@
 **New Comic Book** theme release v1.0
 
 How to install (update)
-- Download NewComicBook.7z [here](https://www.dropbox.com/s/q7hrzc21u0rdkml/NewComicBook.7z?dl=1)
+- Download NewComicBook.7z [here](https://drive.google.com/file/d/1ZTf9WVfEYYdbnWUdmlfsx_1X5I7hqMeq/view?usp=sharing)
   - If upgrading remove previous versions from the apps/gmenu2x/skins/ folder
 - Copy 'NewComicBook' folder from NewComicBook.7z archive must be copied to apps/gmenu2x/skins/ folder
 - Go to the 'Skin' settings and use left/right to find and select 'NewComicBook' skin
