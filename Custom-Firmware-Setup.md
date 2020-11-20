@@ -15,8 +15,8 @@ If you don't know your console version you can take a look on the **console revi
 
 1. SD card of 8GB or more
 2. Lastest Community CFW v1.3.3 Image
-   - PocketGo [(Download)](https://drive.google.com/file/d/1qhSR-l1JqDdLnwlkUx-nqVQVV3lh1Y8q/view?usp=sharing)
-   - PowKiddy Q90-V90 [(Download)](https://drive.google.com/file/d/1RXAQX3mDMqiDvxbMinGpIt1b9FjooNz8/view?usp=sharing)
+   - PocketGo [(Download)](https://drive.google.com/file/d/1hjp-XWAwQgzjefQhO49BbIR88fvjxejW/view?usp=sharing)
+   - PowKiddy Q90-V90 [(Download)](https://drive.google.com/file/d/1hcsbcWRNpICZxvLATL4VamDO09o3mbpP/view?usp=sharing)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install Win32DiskImager [(Download)](https://sourceforge.net/projects/win32diskimager)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -50,8 +50,8 @@ If you don't know your console version you can take a look on the **console revi
 
 1. 8기가 이상의 SD카드
 2. 최신 Community CFW v1.3.3 이미지
-   - PocketGo [(Download)](https://drive.google.com/file/d/1qhSR-l1JqDdLnwlkUx-nqVQVV3lh1Y8q/view?usp=sharing)
-   - PowKiddy Q90-V90 [(Download)](https://drive.google.com/file/d/1RXAQX3mDMqiDvxbMinGpIt1b9FjooNz8/view?usp=sharing)
+   - PocketGo [(Download)](https://drive.google.com/file/d/1hjp-XWAwQgzjefQhO49BbIR88fvjxejW/view?usp=sharing)
+   - PowKiddy Q90-V90 [(Download)](https://drive.google.com/file/d/1hcsbcWRNpICZxvLATL4VamDO09o3mbpP/view?usp=sharing)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
@@ -87,8 +87,8 @@ If you don't know your console version you can take a look on the **console revi
 
 1. SD card of 8GB or more
 2. Lastest Community CFW v1.3.3 Image
-   - BittBoy rev3 [(Download)](https://drive.google.com/file/d/1Unh_nUnDlvBpB4oyCoCGEV4pfvsCwcVz/view?usp=sharing)
-   - BittBoy rev3.5 [(Download)](https://drive.google.com/file/d/1hvsa0qx0kTZ3UJPidSG0HRPAot4cDZNp/view?usp=sharing)
+   - BittBoy rev3 [(Download)](https://drive.google.com/file/d/1R9rHlM7t_UZPPlGmYs_lVwkEs2FD4jZF/view?usp=sharing)
+   - BittBoy rev3.5 [(Download)](https://drive.google.com/file/d/1O5nRLVX-7I30VBj4_fIkFZ6B-62UYSv6/view?usp=sharing)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install win32diskimager [(Download)](https://sourceforge.net/projects/win32diskimager)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -122,8 +122,8 @@ If you don't know your console version you can take a look on the **console revi
 
 1. 8기가 이상의 SD카드
 2. 최신 Community CFW v1.3.3 이미지
-   - BittBoy rev3 [(Download)](https://drive.google.com/file/d/1Unh_nUnDlvBpB4oyCoCGEV4pfvsCwcVz/view?usp=sharing)
-   - BittBoy rev3.5 [(Download)](https://drive.google.com/file/d/1hvsa0qx0kTZ3UJPidSG0HRPAot4cDZNp/view?usp=sharing)
+   - BittBoy rev3 [(Download)](https://drive.google.com/file/d/1R9rHlM7t_UZPPlGmYs_lVwkEs2FD4jZF/view?usp=sharing)
+   - BittBoy rev3.5 [(Download)](https://drive.google.com/file/d/1O5nRLVX-7I30VBj4_fIkFZ6B-62UYSv6/view?usp=sharing)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
@@ -158,7 +158,7 @@ If you don't know your console version you can take a look on the **console revi
 ## 1) Materials
 
 1. SD card of 8GB or more
-2. Lastest Community CFW v1.3.3 Image [(Download)](https://drive.google.com/file/d/1SIS7LZnqpr9Jhw8If3xXVX2qRzfXW25j/view?usp=sharing)
+2. Lastest Community CFW v1.3.3 Image [(Download)](https://drive.google.com/file/d/1wUY1toEBIf7TjesFQJiDEyrj7JBzeGsC/view?usp=sharing)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install win32diskimager [(Download)](https://sourceforge.net/projects/win32diskimager)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -191,7 +191,7 @@ If you don't know your console version you can take a look on the **console revi
 ## 1) 준비물
 
 1. 8기가 이상의 SD카드
-2. 최신 Community CFW v1.3.3 이미지 [(다운로드)](https://drive.google.com/file/d/1SIS7LZnqpr9Jhw8If3xXVX2qRzfXW25j/view?usp=sharing)
+2. 최신 Community CFW v1.3.3 이미지 [(다운로드)](https://drive.google.com/file/d/1wUY1toEBIf7TjesFQJiDEyrj7JBzeGsC/view?usp=sharing)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
