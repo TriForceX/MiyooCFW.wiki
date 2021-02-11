@@ -21,6 +21,10 @@ Volume Up | R + &uarr; | Reset + &uarr;
 Volume Down | R + &darr; | Reset + &darr;
 Screenshot | R + Start | Reset + Start 
 Quick Shutdown | R + Hold Select | Reset + Hold Select (Also + L or R)
+Simulated L1 | R + B |
+Simulated R1 | R + A |
+Simulated L2 | R + TB |
+Simulated R2 | R + TA |
 
 ### Brightness workaround
 If the console hotkeys for brightness doesn't work for some reason, you can try to edit _(with a text editor)_ and increase the number in the `.backlight.conf` file placed on the **main** partition of your SD card.
