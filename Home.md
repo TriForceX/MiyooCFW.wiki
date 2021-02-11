@@ -35,6 +35,7 @@ If the console hotkeys for brightness doesn't work for some reason, you can try 
   - Exit from the emulator or game you are playing to return to the main menu (gmenu)
   - Hold the 'R' (reset) button (or minus symbol button in Q90) to open the Power Menu
   - Press A to shut down
+  - Alternatively you can go to the settings section and use the "Shutdown" icon
   - When the screen turns black, flick the power switch
  
 ### Screen timeout/sleep mode
