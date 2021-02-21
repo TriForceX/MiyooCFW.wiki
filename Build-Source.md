@@ -2,14 +2,14 @@
   
 ## Introduction
 -  This guide was made by **Steward** and describes how to build all of source codes that include uboot, kernel and emulators.
--  Most of the resources for this guide can be downloaded from https://github.com/steward-fu/miyoo/releases
-- **Note:** The source codes availables are only for Bittboy v3 or less. For Bittboy v3.5 or PocketGo the source code is not confirmed that will work yet.
+-  You may find other resources and stuff for this (and the other guides) in https://github.com/steward-fu/miyoo/releases
   
 ## Prepare environment
 -  Debian 9 (x64)
   
 ## Configure toolchain
 -  Extract toolchain.7z into /opt/miyoo
+   - Download form [here](https://github.com/MiyooCFW/toolchain/releases/download/1.0/toolchain.7z)
 -  Export command
    -  export PATH=$PATH:/opt/miyoo/bin
   
