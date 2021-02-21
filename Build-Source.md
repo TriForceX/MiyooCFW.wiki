@@ -2,7 +2,7 @@
   
 ## Introduction
 -  This guide was made by **Steward** and describes how to build all of source codes that include uboot, kernel and emulators.
--  Most of the resources for this guide needs to be downloaded from https://github.com/steward-fu/miyoo/releases
+-  Most of the resources for this guide can be downloaded from https://github.com/steward-fu/miyoo/releases
 - **Note:** The source codes availables are only for Bittboy v3 or less. For Bittboy v3.5 or PocketGo the source code is not confirmed that will work yet.
   
 ## Prepare environment
