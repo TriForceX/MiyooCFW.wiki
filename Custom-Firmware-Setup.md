@@ -260,7 +260,7 @@ If you don't know your console version you can take a look on the **console revi
    ```
 4. When the installation is complete, type in the following order:
    ```
-   git clone https://github.com/steward-fu/f1c100s_sunxi-tools
+   git clone https://github.com/MiyooCFW/f1c100s_sunxi-tools
    cd f1c100s_sunxi-tools
    make clean && make
    ```
@@ -269,7 +269,7 @@ If you don't know your console version you can take a look on the **console revi
 ## 3.3) SPI Flashing
 1. Connect New BittBoy to PC with USB.
 2. Turn on the power while holding the jumper wire as shown in the picture.
-3. Download the latest spi image from Steward-fu's github. https://github.com/steward-fu/miyoo_rel
+3. Download the latest spi image from Steward-fu's github. https://github.com/MiyooCFW/miyoo_rel
    ```
    SPI Image File Name Example > miyoo_spi_hwmod_1bit_ghostkey_20190216.bin
    ```
@@ -287,7 +287,7 @@ If you don't know your console version you can take a look on the **console revi
 ![image6](https://user-images.githubusercontent.com/16083854/65471954-9c6dda00-de47-11e9-80f1-d2d3799d8587.png)
 
 # 3.4) Burning an Image to an SD Card
-1. Download the latest MiOS image from Steward-fu's github. https://github.com/steward-fu/miyoo_rel
+1. Download the latest MiOS image from Steward-fu's github. https://github.com/MiyooCFW/miyoo_rel
    ```
    MiOS image file name example > MiOS_v1.0_20190203.zip, MiOS_v1.0_20190203.z01, MiOS_v1.0_20190203.z02 ...
    ```
@@ -349,7 +349,7 @@ If you don't know your console version you can take a look on the **console revi
    ```
 4. 설치가 완료되면 다음과 같은 순서대로 입력합니다.
    ```
-   git clone https://github.com/steward-fu/f1c100s_sunxi-tools
+   git clone https://github.com/MiyooCFW/f1c100s_sunxi-tools
    cd f1c100s_sunxi-tools
    make clean && make
    ```
@@ -358,7 +358,7 @@ If you don't know your console version you can take a look on the **console revi
 ## 3.3) SPI플레싱
 1. USB로 뉴 비트보이(New Bittboy)와 PC를 연결합니다.
 2. 사진과 같이 점퍼선을 접촉시킨 상태에서 전원을 켭니다.
-3. Steward-fu의 github에서 최신 spi이미지를 다운로드 합니다. https://github.com/steward-fu/miyoo_rel
+3. Steward-fu의 github에서 최신 spi이미지를 다운로드 합니다. https://github.com/MiyooCFW/miyoo_rel
    ```
    SPI이미지 파일명 예시 >miyoo_spi_hwmod_1bit_ghostkey_20190216.bin
    ```
@@ -376,7 +376,7 @@ If you don't know your console version you can take a look on the **console revi
 ![image6](https://user-images.githubusercontent.com/16083854/65471954-9c6dda00-de47-11e9-80f1-d2d3799d8587.png)
 
 ## 3.4) SD 카드에 이미지 굽기
-1. Steward-fu의 github에서 최신 MiOS이미지를 다운로드 합니다. https://github.com/steward-fu/miyoo_rel
+1. Steward-fu의 github에서 최신 MiOS이미지를 다운로드 합니다. https://github.com/MiyooCFW/miyoo_rel
    ```
    MiOS이미지 파일명 예시 >MiOS_v1.0_20190203.zip, MiOS_v1.0_20190203.z01, MiOS_v1.0_20190203.z02 ...
    ```
