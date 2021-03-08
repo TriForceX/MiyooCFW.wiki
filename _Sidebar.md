@@ -17,6 +17,7 @@
   - [[GnGeo]]
   - [[FBA-A320]]
 - PlayStation
+  - [[PCSX-ReARMed]]
   - [[PSX4All]]
 
 **Themes**
