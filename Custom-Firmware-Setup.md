@@ -2,6 +2,8 @@ The next guides are to install custom firmware, download links are provide insid
 
 If you don't know your console version you can take a look on the **console revision differences** [here](https://github.com/TriForceX/MiyooCFW/blob/master/README.md#console-revisions-differences).
 
+**Note:** Is highly recommended to not use the included SD card in the package due the bad quality of this causes data corruption in most of cases.
+
 # Pocket Go and PowKiddy Q90-V90
 
 <details><summary>English Guide</summary>
