@@ -46,7 +46,7 @@
 - Partition 4: FAT32 (GMenu2X, config files and emulators)
   
 ## Flash UBoot:
-- Boot from SPI Flash
+- Boot from SPI Flash (Hardware rev1 and rev2)
   - Short SPI Pin1 and Pin2
   - Connect USB to PC
   - Found device: 
