@@ -18,12 +18,12 @@
 - Boot from SDCard
   - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- licheepi_nano_defconfig && make ARCH=arm
   
-## Build Kernel (4bit sdcard)
+## Build Kernel (4bit sdcard - Hardware rev2 and later)
 - vim arch/arm/boot/dts/suniv-f1c500s-miyoo.dts +55
   - bus-width = <4>;
 - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- miyoo_defconfig && make ARCH=arm zImage
   
-## Build Kernel (1bit sdcard)
+## Build Kernel (1bit sdcard - Hardware rev1)
 - vim arch/arm/boot/dts/suniv-f1c500s-miyoo.dts +55
   - bus-width = <1>;
 - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- miyoo_defconfig && make ARCH=arm zImage
