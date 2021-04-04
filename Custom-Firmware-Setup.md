@@ -20,7 +20,7 @@ If you don't know your console version you can take a look on the **console revi
    - PocketGo [(Download)](https://drive.google.com/file/d/1hjp-XWAwQgzjefQhO49BbIR88fvjxejW/view?usp=sharing)
    - PowKiddy Q90-V90 [(Download)](https://drive.google.com/file/d/1hcsbcWRNpICZxvLATL4VamDO09o3mbpP/view?usp=sharing)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
-4. Install Win32DiskImager [(Download)](https://sourceforge.net/projects/win32diskimager)
+4. Install Win32DiskImager [(Download)](https://win32diskimager.org)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
 6. Optional Install SD Card Formatter [(Download)](https://www.sdcard.org/downloads/formatter)
 
@@ -55,7 +55,7 @@ If you don't know your console version you can take a look on the **console revi
    - PocketGo [(Download)](https://drive.google.com/file/d/1hjp-XWAwQgzjefQhO49BbIR88fvjxejW/view?usp=sharing)
    - PowKiddy Q90-V90 [(Download)](https://drive.google.com/file/d/1hcsbcWRNpICZxvLATL4VamDO09o3mbpP/view?usp=sharing)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
-4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
+4. Win32diskimager [(다운로드)](https://win32diskimager.org)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
 6. 선택적 설치 SD Card Formatter [(다운로드)](https://www.sdcard.org/downloads/formatter)
 
@@ -92,7 +92,7 @@ If you don't know your console version you can take a look on the **console revi
    - BittBoy rev3 [(Download)](https://drive.google.com/file/d/1R9rHlM7t_UZPPlGmYs_lVwkEs2FD4jZF/view?usp=sharing)
    - BittBoy rev3.5 [(Download)](https://drive.google.com/file/d/1O5nRLVX-7I30VBj4_fIkFZ6B-62UYSv6/view?usp=sharing)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
-4. Install win32diskimager [(Download)](https://sourceforge.net/projects/win32diskimager)
+4. Install win32diskimager [(Download)](https://win32diskimager.org)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
 6. Optional Install SD Card Formatter [(Download)](https://www.sdcard.org/downloads/formatter)
 
@@ -127,7 +127,7 @@ If you don't know your console version you can take a look on the **console revi
    - BittBoy rev3 [(Download)](https://drive.google.com/file/d/1R9rHlM7t_UZPPlGmYs_lVwkEs2FD4jZF/view?usp=sharing)
    - BittBoy rev3.5 [(Download)](https://drive.google.com/file/d/1O5nRLVX-7I30VBj4_fIkFZ6B-62UYSv6/view?usp=sharing)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
-4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
+4. Win32diskimager [(다운로드)](https://win32diskimager.org)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
 6. 선택적 설치 SD Card Formatter [(다운로드)](https://www.sdcard.org/downloads/formatter)
 	
@@ -162,7 +162,7 @@ If you don't know your console version you can take a look on the **console revi
 1. SD card of 8GB or more
 2. Lastest Community CFW v1.3.3 Image [(Download)](https://drive.google.com/file/d/1wUY1toEBIf7TjesFQJiDEyrj7JBzeGsC/view?usp=sharing)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
-4. Install win32diskimager [(Download)](https://sourceforge.net/projects/win32diskimager)
+4. Install win32diskimager [(Download)](https://win32diskimager.org)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
 6. Optional Install SD Card Formatter [(Download)](https://www.sdcard.org/downloads/formatter)
 
@@ -195,7 +195,7 @@ If you don't know your console version you can take a look on the **console revi
 1. 8기가 이상의 SD카드
 2. 최신 Community CFW v1.3.3 이미지 [(다운로드)](https://drive.google.com/file/d/1wUY1toEBIf7TjesFQJiDEyrj7JBzeGsC/view?usp=sharing)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
-4. Win32diskimager [(다운로드)](https://sourceforge.net/projects/win32diskimager)
+4. Win32diskimager [(다운로드)](https://win32diskimager.org)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
 6. 선택적 설치 SD Card Formatter [(다운로드)](https://www.sdcard.org/downloads/formatter)
 	
@@ -294,7 +294,7 @@ If you don't know your console version you can take a look on the **console revi
    **Note:** You can get an alternative more updated image/kernel from Christian Haitian repository [here](https://github.com/christianhaitian/BittBoyV1).
 2. Remove all partitions of SD card and format it with FAT32 etc. (I used Windows Disk Management)
 3. Download `win32diskimager` and install it.
-   https://sourceforge.net/projects/win32diskimager/
+   https://win32diskimager.org/
 4. Execute `win32diskimager`, select SD driver, load MiOS image and press **"Write"** button to proceed.\
 ![image7](https://user-images.githubusercontent.com/16083854/65471955-9c6dda00-de47-11e9-818f-3aac0e6989e2.png)
 5. Once the image is burned, insert SD into New Bittboy and turn it on. If it boots like below, it is a success.\
@@ -380,7 +380,7 @@ If you don't know your console version you can take a look on the **console revi
    ```
    **참고**: Christian Haitian 저장소에서 대체 이미지 / 커널을 업데이트 할 수 있습니다 [여기에](https://github.com/christianhaitian/BittBoyV1).
 2. SD카드의 파티션을 모두 제거하고 FAT32등으로 포맷합니다..(필자는 윈도우 디스크관리를 이용했습니다.)
-3. `win32diskimager`를 다운받고 설치합니다. https://sourceforge.net/projects/win32diskimager/
+3. `win32diskimager`를 다운받고 설치합니다. https://win32diskimager.org/
 4. `win32diskimager`를 실행하고 SD드라이버를 선택 후 MiOS이미지를 불러온 후 "Write"버튼을 눌러 진행합니다.\
 ![image7](https://user-images.githubusercontent.com/16083854/65471955-9c6dda00-de47-11e9-818f-3aac0e6989e2.png)
 5. 이미지가 다 구워지면 뉴 비트보이(New Bittboy)에 SD를 삽입하고 전원을 킵니다. 아래와 같이 부팅되면 성공입니다.\
