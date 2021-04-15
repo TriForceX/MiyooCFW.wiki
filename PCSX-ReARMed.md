@@ -1,4 +1,4 @@
-# PSX Configuration Pack
+# Configuration Pack
 
 HYJiNX187's PCSX-Rearmed Config Library v1.0
 
