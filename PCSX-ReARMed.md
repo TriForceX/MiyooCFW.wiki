@@ -118,7 +118,9 @@ until the bug is resolved.
 
 _Don't you dare ask for PBPs or BIOS files!_
 
-## Hash List
+<details><summary><b>View Hash List here</b></summary>
+
+---
 
 | Filename                                              | MD5                              | SHA1                                     | CRC32    | SHA-256                                                          | SHA-512                                                                                                                          | SHA-384                                                                                          | Full Path                                                                        | Modified Time         | Created Time        | Entry Modified Time  | File Size   | File Version  | Product Version  | Identical  | Extension  | File Attributes  |
 |-------------------------------------------------------|----------------------------------|------------------------------------------|----------|------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|-----------------------|---------------------|----------------------|-------------|---------------|------------------|------------|------------|------------------|
@@ -148,7 +150,29 @@ _Don't you dare ask for PBPs or BIOS files!_
 | Um_Jammer_Lammy_(USA).PBP                             | 8b39018b89e8af9b6893e0970927f6a8 | 8e5d1daec95a28535ebb85e755386e79a9447308 | 21d3a6e3 | 07594a3213994e1afa6ddec8aff1028e984d4187f931e1cd4fc144e3b8e6817e | c8b18cb14e0f2cf5440d54bd9d477bb3afe6326d9bb37aa8f5eb566c458e6e29843bf413e92f56a871e182d7d717d64f887f4e6cdd4a1a4797fb1b33b8cb0f68 | b18838bddf8eff656a941ed7fd2d53088a404f88613a0d9268e4bee1ccdc3623bd0736fe4651d9078028fbe2f407c8da | C:\Users\Kyle\Desktop\psx2\Um_Jammer_Lammy_(USA).PBP                             | 2/19/2017 6:47:52 AM  | 3/5/2021 9:33:24 PM | 3/6/2021 11:28:20 AM | 576,296,993 |               |                  |            | PBP        | A                |
 | Walt_Disney_World_Quest_Magical_Racing_Tour_(USA).PBP | 69b19f033ae947385bafdf73b8a38021 | 1a77a1b78e9613730aa624513b5fc938604df294 | 450e774e | e214aed91f5a35bdd4b3f1e81ffe520f1ffb25e5b790791e53fe977abdd3b4c1 | c91a06f5a9df976d22136d8c251cc9466688883602aff4fd4124c734b459848d7b59c2c161954d210f99afd65ed9c3e11eca4fc6178cf2da67e02ee0b3f3eda7 | ae38a451c1054b3f9c1a94df1615473d0169a8beddf3e3f7faf6c4438ba0d68210dbd5d57510a9aa83e7f0c97fd20d9f | C:\Users\Kyle\Desktop\psx2\Walt_Disney_World_Quest_Magical_Racing_Tour_(USA).PBP | 2/19/2017 4:55:12 AM  | 3/5/2021 9:34:13 PM | 3/6/2021 11:28:43 AM | 206,896,129 |               |                  |            | PBP        | A                |
 
+---
+
+</details>
+
 # Compatibility List
+Thanks to $Lud for this guide
+
+Warning! This compatibility list is for the optimized PCSX ReARMed version of the wiki, see more here.
+
+| Game Title                    | Region       | Compatibility          | Device    | Average FPS | Comments                                                                                                                                                     |
+|-------------------------------|--------------|------------------------|-----------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Crash Bandicoot               | Europe (PAL) | Graphical/Audio Issues | Pocket Go | 20-45       | Some FPS drop down in some parts of levels, audio can be heard, with some issues.                                                                            |
+| Driver - You Are the Wheelman | USA (NTSC-U) | Graphical/Audio Issues | Pocket Go | 28-35       | Can be played, but with lag, audio is a bit choppy, but you can understand what the narrator says.                                                           |
+| Gran Turismo                  | Europe (PAL) | Playable               | Pocket Go | 29-40       | At start and in menu selector, screen is bigger than the console screen, in-game can be playable decently, you can hear the background music in mid quality. |
+| Gran Turismo 2                | Europe (PAL) | Graphical/Audio Issues | Pocket Go | 36-44       | You can heard in-game audio in good quality very often.                                                                                                      |
+| Klonoa - Door to Phantomile   | Europe (PAL) | Graphical/Audio Issues | Pocket Go | 28-35       | Choppy audio, uncomfortable.                                                                                                                                 |
+| Rayman                        | Europe (PAL) | Playable               | Pocket Go | 50-52       | Audio can be heard in good quality (2D game).                                                                                                                |
+| Resident Evil                 | Europe (PAL) | Playable               | Pocket Go | 46-50       | Choppy audio with lag spikes sometimes, fast when playing and moving the player.                                                                             |
+| Spider-Man                    | Europe (PAL) | Graphical/Audio Issues | Pocket Go | 28-30       | Choppy audio with uncomfortable noise in the background, but can be played at mid quality. Needs a tweak with configuration for L2-R2 triggers.              |
+| Tekken 3                      | Europe (PAL) | Graphical/Audio Issues | Pocket Go | 27-33       | Very uncomfortable when playing, choppy audio.                                                                                                               |
+| Tony Hawk's Pro Skater 3      | Europe (PAL) | Graphical/Audio Issues | Pocket Go | 28-37       | Can be heard background music, in-game music is very choppy and uncomfortable.                                                                               |
+
+# Compatibility List (Old)
 Thanks to Pifen for this guide
 
 Notice all of this testing is for anyone wondering if the game they want to play works.
