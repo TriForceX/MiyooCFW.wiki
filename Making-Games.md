@@ -19,9 +19,7 @@ Anyways if you want to download a pre-compiled working toolchain you can get it 
 
 If you want to make your own, be sure you have the following dependencies:
 `bison`, `make`, `gcc`.
-
 You will also need at least 10GB of free space before you can proceed.
-
 Run the following commands in a terminal :
 
 ```
