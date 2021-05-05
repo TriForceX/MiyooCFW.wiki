@@ -8,7 +8,7 @@
   
 ## Configure toolchain
 - Extract toolchain.7z into /opt/miyoo
-  - Download form [here](https://drive.google.com/file/d/1VN6BQ5IWtNfFU0qhqWsHAuvkFjdajv0A/view?usp=sharing)
+  - Download form [here](https://drive.google.com/file/d/13ZtVYHIYjPzsOLl6OJ4-o6aOjX_X0CfZ/view?usp=sharing)
 - Export command
   - export PATH=$PATH:/opt/miyoo/bin
   
