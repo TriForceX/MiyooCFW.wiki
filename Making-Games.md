@@ -15,9 +15,11 @@ The BittBoy uses a custom firmware based around buildroot and Linux.
 
 To compile programs for it, we'll need to get buildroot in order to cross-compile programs for the Bittboy/PocketGo.
 
-There are no prebuilt binaries for the toolchain so it will have to be compiled from source.
+There are no up-to-date prebuilt binaries for the toolchain so is recommended to compile from source.
 
-Make sure you have the following dependencies :
+Anyways if you want to download a pre-compiled working toolchain you can get it from [here](https://drive.google.com/file/d/13ZtVYHIYjPzsOLl6OJ4-o6aOjX_X0CfZ/view?usp=sharing).
+
+If you want to make your own, be sure you have the following dependencies:
 `bison`, `make`, `gcc`.
 
 You will also need at least 10GB of free space before you can proceed.
@@ -45,7 +47,7 @@ Here's the one that crait used for the Midnight Wild game:
 
 ```
 CHAINPREFIX= /opt/bittboy-toolchain/
-CROSS_COMPILE=$(CHAINPREFIX)/bin/arm-miyoo-linux-musleabi-
+CROSS_COMPILE=$(CHAINPREFIX)/bin/arm-buildroot-linux-musleabi-
 
 CC = $(CROSS_COMPILE)gcc
 CXX = $(CROSS_COMPILE)g++
