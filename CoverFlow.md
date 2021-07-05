@@ -6,10 +6,6 @@ Coverflow is freeware application build for PocketGo & BitBoy, but can always be
 # Full documentation
 Full documentation/installation can be found in our document: https://github.com/peterthrees/Coverflow/blob/master/COVERFLOW.pdf
 
-# Discord
-You can find us on discord: https://discord.gznetwork.com
-In the channel #bittboy-pocketgo for questions or feedback.
-
 # Download
 https://github.com/peterthrees/Coverflow/blob/master/build/Coverflow/CoverflowV1.0.zip click on download and follow the installation steps in the documentation.
 
