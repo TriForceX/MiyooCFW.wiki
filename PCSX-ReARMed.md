@@ -2,7 +2,7 @@
 
 HYJiNX187's PCSX-Rearmed Config Library v1.0
 
-Download [here](https://drive.google.com/file/d/1H8M4MNPTFFarZpnw27tbHHf8GKYsFVGf/view?usp=sharing)
+Download [here](https://drive.google.com/file/d/1WViPMmdi6SW5ibU2OuK5E7vFeCx2fGg-/view?usp=sharing)
 
 ```
 v1.1 Release Notes
