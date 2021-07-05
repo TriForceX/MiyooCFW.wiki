@@ -26,8 +26,8 @@ Thanks to **da1writer** for this list.
 # Custom Palettes
 
 This tutorial will help you install custom palettes for the bittboy emulator **GamBatte**. You can download here:
-- Version 2 _(Lastest)_ [here](https://www.dropbox.com/s/9wnpbhjqdfuw9rj/2TMAU5_v2_Updated.zip?dl=1)
-- Version 1 _(Old)_ [here](https://www.dropbox.com/s/vxkl8n6658tnkq6/2TMAU5_Custom_Palettes_for_Gambatte.zip?dl=1).
+- Version 2 _(Lastest)_ [here](https://drive.google.com/file/d/1WViPMmdi6SW5ibU2OuK5E7vFeCx2fGg-/view?usp=sharing)
+- Version 1 _(Old)_ [here](https://drive.google.com/file/d/1iYicM0IlFj-AecYgzmPZ32vkls3GU4gi/view?usp=sharing).
 
 **Note:** If you already have the _version 1_ we highly recommend you to make a clean install and **DO NOT** copy over the old files. If you has favorites from the previous version just hold onto them to make sure it's in the new one.
 
