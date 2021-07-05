@@ -7,6 +7,6 @@ Some of the handhelds this will work on include:
 - RS97 Retrogame
 - Bittboy V2
 
-You can download the Skin Pack [here](https://drive.google.com/file/d/1l_CUYD4NzEJo0ZjNjCyQYfXg599YByiO/view?usp=sharing)
+You can download the Skin Pack [here](https://drive.google.com/file/d/1FuVmCVel9MvcO7ViNFqWUSS7DUMNkaqU/view?usp=sharing)
 
 To install simply copy the files in the same order as the **.zip** contents.
