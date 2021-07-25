@@ -4,8 +4,9 @@
 
 <p align="center">
 <strong>Notes:</strong><br>
-The next list is about somethings you may consider to use this consoles<br>
-For <strong>custom firmware</strong> setup go to the sidebar menu or click <a href="https://github.com/TriForceX/MiyooCFW/wiki/Custom-Firmware-Setup">here</a>
+The next list is about some useful things to use this consoles<br>
+For <strong>custom firmware</strong> setup go to the sidebar menu or click <a href="https://github.com/TriForceX/MiyooCFW/wiki/Custom-Firmware-Setup">here</a><br><br>
+Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in the package with the console, it can be corrupted easily without reason due its bad quality.
 </p>
 
 ---
