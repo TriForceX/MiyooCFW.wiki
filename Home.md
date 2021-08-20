@@ -2,10 +2,10 @@
 
 > The custom firmware allows you to play a wide variety of consoles/computers thanks to numerous emulators available to it as well some ports of games. The next guide was made to help anyone to setup it to the console.
 
-<p align="center">
+<div align="center">
 <strong>Notes:</strong><br>
 The next list is about some useful things to use this consoles<br>
-For <strong>custom firmware</strong> setup go to the sidebar menu or click <a href="https://github.com/TriForceX/MiyooCFW/wiki/Custom-Firmware-Setup">here</a><br><br>
+For <strong>custom firmware</strong> setup go to the sidebar menu or click <a href="https://github.com/TriForceX/MiyooCFW/wiki/Custom-Firmware-Setup">here</a><br><br></div>
 
 <table align="center"><tr><th>
 Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in the package with the console, it can be corrupted easily without reason due its bad quality.
