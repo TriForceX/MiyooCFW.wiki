@@ -5,7 +5,7 @@ If you don't know your console version you can take a look on the **console revi
 **Note:** Is highly recommended to not use the included SD card in the package due the bad quality of this causes data corruption in most of cases.
 
 <table align="center"><tr><th><strong><u>
-For Powkiddy Q20 Mini the CFW for PocketGo may work on it, but there are no guarantee at all yet due we are still testing.
+For Powkiddy Q20 Mini the CFW for PocketGo may work on it, but there are no guarantee at due we are still testing.
 </u></strong></th></tr></table>
 
 # Pocket Go and PowKiddy Q90-V90
