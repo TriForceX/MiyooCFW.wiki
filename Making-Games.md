@@ -15,7 +15,7 @@ The BittBoy uses a custom firmware based around buildroot and Linux.
 To compile programs for it, we'll need to get buildroot in order to cross-compile programs for the Bittboy/PocketGo.
 
 There are no up-to-date prebuilt binaries for the toolchain so is recommended to compile from source.
-Anyways if you want to download a pre-compiled working toolchain you can get it from [here](https://drive.google.com/file/d/13ZtVYHIYjPzsOLl6OJ4-o6aOjX_X0CfZ/view?usp=sharing).
+Anyways if you want to download a pre-compiled working toolchain you can get it from [here](https://drive.google.com/file/d/1Zp6elbB3r4Hq7G7FKXNtBZMTz0H93RiY/view?usp=sharing).
 
 If you want to make your own, be sure you have the following dependencies:
 `bison`, `make`, `gcc`.
