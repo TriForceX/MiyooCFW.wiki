@@ -18,6 +18,8 @@
   - [[FBA-A320]]
 - PlayStation
   - [[PCSX-ReARMed]]
+- RetroArch
+  - [[Setup]]
 
 **Themes**
 - [[Fontixel]]
