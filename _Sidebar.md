@@ -8,6 +8,7 @@
 **Applications**
 - [[Emulator Info]]
 - [[Homebrew Info]]
+- [[RetroArch Setup]]
 - GameBoy
   - [[GamBatte]]
   - [[OhBoy]]
@@ -18,8 +19,6 @@
   - [[FBA-A320]]
 - PlayStation
   - [[PCSX-ReARMed]]
-- RetroArch
-  - [[Setup]]
 
 **Themes**
 - [[Fontixel]]
