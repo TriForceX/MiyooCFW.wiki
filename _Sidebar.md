@@ -5,6 +5,9 @@
 - [[Making Games]]
 - [Bug Reporting](https://github.com/TriForceX/NewBittboyCFW/issues)
 
+**Miyoo Mini**
+- Work in progress...
+
 **Applications**
 - [[Emulator Info]]
 - [[Homebrew Info]]
