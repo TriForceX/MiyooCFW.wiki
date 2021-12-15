@@ -1,12 +1,12 @@
+**Miyoo Mini**
+- Work in progress...
+
 **Miyoo CFW**
 - [[Home]]
 - [[Custom Firmware Setup]]
 - [[Build Source]]
 - [[Making Games]]
 - [Bug Reporting](https://github.com/TriForceX/NewBittboyCFW/issues)
-
-**Miyoo Mini**
-- Work in progress...
 
 **Applications**
 - [[Emulator Info]]
