@@ -1,5 +1,5 @@
 **Miyoo Mini**
-- [Overview](MiyooMini)
+- [Overview](Miyoo-Mini)
 - Firmware
 - Custom SD Package
 - Build/Port Games
