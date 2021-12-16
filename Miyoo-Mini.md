@@ -23,4 +23,6 @@ Support for Miyoo is planned, but is still a Work in progress. Be patient!
 - Pending...
 
 ## Developer resources
-- Pending...
+- Miyoo Mini SDK (Pending...)
+- 2048 Demo APP (Pending...)
+- SDLPal Demo APP (Pending...)
