@@ -15,8 +15,9 @@ Support for Miyoo is planned, but is still a Work in progress. Be patient!
 - 3.7V 1900mAh 5V/1A Battery
 - USB-C Charge only
 
-## Firmware update
-- Pending...
+## Stock Firmware
+- Miyoo Factory Backup (Pending...)
+- Miyoo Update 11-12-2021 [(Download)](https://drive.google.com/file/d/1DbrNMntWxS2FxSAVx165K59fpvrjJkRm/view?usp=sharing)
 
 ## Custom SD Package
 - Pending...
