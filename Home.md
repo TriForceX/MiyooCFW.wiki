@@ -5,7 +5,7 @@
 <table align="center">
 	<tr>
 		<th align="center">Miyoo (1st Gen)</th>
-		<th align="center">Miyoo Mini</th>
+		<th align="center">Miyoo (2nd Gen)</th>
 	</tr>
 	<tr>
 		<td align="center">
@@ -24,3 +24,15 @@
 		</td>
 	</tr>
 </table>
+
+## Miyoo 1st Gen
+- New Bittboy (v1, v2, v2.5, v3, v3.5)
+- Pocket Go
+- PowKiddy Q90
+- PowKiddy V90
+- Powkiddy Q20 Mini
+
+# Miyoo 2nd Gen
+- Miyoo Mini
+- Pocket Go 2 / Miyoo Max (Not supported)
+- Pocket Go S30 (Not supported)
