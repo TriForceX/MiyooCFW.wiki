@@ -1,8 +1,12 @@
 <div align="center">
 <img src="https://user-images.githubusercontent.com/16083854/146627105-eba89507-d1f6-480b-9a4b-36e06b4c1a92.png">
 </div>
+<br>
+<table align="center"><tr><th>
+Miyoo Custom Firmware
+</th></tr></table>
 
-> **Miyoo Custom Firmware** allows you to play a wide variety of consoles/computers thanks to numerous emulators available to it as well some ports of games. The next guide was made to help anyone to setup it to the console.
+> The custom firmware allows you to play a wide variety of consoles/computers thanks to numerous emulators available to it as well some ports of games. The next guide was made to help anyone to setup it to the console.
 
 <div align="center">
 <strong>Notes:</strong><br>
