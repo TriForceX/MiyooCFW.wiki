@@ -1,5 +1,5 @@
 <div align="center">
-	<img src="https://avatars.githubusercontent.com/u/55723412?s=400&u=01d09dee7b747a8105a7a5cba2d8a24f975dd0a2&v=4">
+	<img src="https://user-images.githubusercontent.com/16083854/146627334-6ecc3d84-b569-4365-b01d-efdae21f79d7.png">
 </div>
 
 <table align="center">
