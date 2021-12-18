@@ -1,6 +1,6 @@
 ## Miyoo Mini
 - [Overview](Miyoo-Mini)
-- Firmware
+- Stock Firmware
 - Custom SD Package
 - Build/Port Apps
 
