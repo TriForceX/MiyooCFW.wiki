@@ -1,7 +1,6 @@
 <div align="center">
-<img src="https://user-images.githubusercontent.com/16083854/146627105-eba89507-d1f6-480b-9a4b-36e06b4c1a92.png">
+<p><img src="https://user-images.githubusercontent.com/16083854/146627105-eba89507-d1f6-480b-9a4b-36e06b4c1a92.png"></p>
 </div>
-<br>
 <table align="center"><tr><th>
 Miyoo Custom Firmware
 </th></tr></table>
