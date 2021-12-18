@@ -5,7 +5,7 @@
 - Build/Port Apps
 
 ## Miyoo CFW
-- [[Overview]]
+- [Overview](Miyoo-CFW)
 - [[Custom Firmware Setup]]
 - [[Build Source]]
 - [[Making Games]]
