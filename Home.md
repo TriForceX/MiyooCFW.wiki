@@ -34,7 +34,7 @@
 
 ## Miyoo 2nd Gen
 - Miyoo Mini
-- Pocket Go 2 / Miyoo Max (Not supported)
+- Miyoo Max / Pocket Go v2 (Not supported)
 - Pocket Go S30 (Not supported)
 
 ## Others
