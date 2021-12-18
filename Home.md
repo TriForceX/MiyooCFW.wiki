@@ -32,7 +32,11 @@
 - PowKiddy V90
 - Powkiddy Q20 Mini
 
-# Miyoo 2nd Gen
+## Miyoo 2nd Gen
 - Miyoo Mini
 - Pocket Go 2 / Miyoo Max (Not supported)
 - Pocket Go S30 (Not supported)
+
+## Others
+- XYC Q8 (Pending...)
+- Sup M3 (Pending...)
