@@ -1,10 +1,10 @@
-**Miyoo Mini**
+## Miyoo Mini
 - [Overview](Miyoo-Mini)
 - Firmware
 - Custom SD Package
 - Build/Port Apps
 
-**Miyoo CFW**
+## Miyoo CFW
 - [Overview](Home)
 - [[Custom Firmware Setup]]
 - [[Build Source]]
