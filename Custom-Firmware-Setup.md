@@ -21,7 +21,7 @@ For Powkiddy Q20 Mini the CFW for PocketGo may work on it, but there are no guar
 
 1. SD card of 8GB or more
 2. Lastest Community CFW v1.3.3 Image
-   - PocketGo [(Download)](https://drive.google.com/file/d/10OCtfmnWlH9Tm0oavRdDWwKF8lATII6M/view?usp=sharing)
+   - PocketGo / PowKiddy Q20 [(Download)](https://drive.google.com/file/d/10OCtfmnWlH9Tm0oavRdDWwKF8lATII6M/view?usp=sharing)
    - PowKiddy Q90-V90 [(Download)](https://drive.google.com/file/d/1OA7HOzYT0Q7xda5PwU99KkCO4HQTskPm/view?usp=sharing)
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install Win32DiskImager [(Download)](https://win32diskimager.org)
@@ -56,7 +56,7 @@ For Powkiddy Q20 Mini the CFW for PocketGo may work on it, but there are no guar
 
 1. 8기가 이상의 SD카드
 2. 최신 Community CFW v1.3.3 이미지
-   - PocketGo [(Download)](https://drive.google.com/file/d/10OCtfmnWlH9Tm0oavRdDWwKF8lATII6M/view?usp=sharing)
+   - PocketGo / PowKiddy Q20 [(Download)](https://drive.google.com/file/d/10OCtfmnWlH9Tm0oavRdDWwKF8lATII6M/view?usp=sharing)
    - PowKiddy Q90-V90 [(Download)](https://drive.google.com/file/d/1OA7HOzYT0Q7xda5PwU99KkCO4HQTskPm/view?usp=sharing)
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://win32diskimager.org)
