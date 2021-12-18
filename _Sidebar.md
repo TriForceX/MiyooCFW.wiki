@@ -10,7 +10,7 @@
 - [[Build Source]]
 - [[Making Games]]
 - [Bug Reporting](https://github.com/TriForceX/NewBittboyCFW/issues)
-- [Discussions Forum](https://github.com/TriForceX/NewBittboyCFW/discussions)
+- [Discussions Forums](https://github.com/TriForceX/NewBittboyCFW/discussions)
 
 **Applications**
 - [[Emulator Info]]
