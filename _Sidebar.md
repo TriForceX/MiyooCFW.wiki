@@ -2,7 +2,7 @@
 - [Overview](Miyoo-Mini)
 - Stock Firmware
 - Custom SD Package
-- Build/Port Apps
+- Developer Resources
 
 ## Miyoo CFW
 - [Overview](Miyoo-CFW)
