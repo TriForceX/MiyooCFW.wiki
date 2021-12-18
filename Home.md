@@ -1,51 +1,26 @@
-![bittboy-pocket-go](https://user-images.githubusercontent.com/16083854/66320756-c918fb80-e8f5-11e9-81fd-8d0577cb5b98.png)
-
-> The custom firmware allows you to play a wide variety of consoles/computers thanks to numerous emulators available to it as well some ports of games. The next guide was made to help anyone to setup it to the console.
-
 <div align="center">
-<strong>Notes:</strong><br>
-The next list is about some useful things to use this consoles<br>
-For <strong>custom firmware</strong> setup go to the sidebar menu or click <a href="https://github.com/TriForceX/MiyooCFW/wiki/Custom-Firmware-Setup">here</a><br><br></div>
+	<img src="https://avatars.githubusercontent.com/u/55723412?s=400&u=01d09dee7b747a8105a7a5cba2d8a24f975dd0a2&v=4">
+</div>
 
-<table align="center"><tr><th>
-Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in the package with the console, it can be corrupted easily without reason due its bad quality.
-</th></tr></table>
-
----
-
-### Console Hotkeys
-Use this for the lastest Community CFW
-
-Option | Bittboy | PocketGo / PowKiddy Q90-V90
-:-----: | :-----: | :-----:
-Brightness Up | R + &rarr; | Reset + &rarr;
-Brightness Down | R + &larr; | Reset + &larr;
-Volume Up | R + &uarr; | Reset + &uarr;
-Volume Down | R + &darr; | Reset + &darr;
-Screenshot | R + Start | Reset + Start 
-Quick Shutdown | R + Hold Select | Reset + Hold Select (Also + L or R)
-Simulated L1 | R + B |
-Simulated R1 | R + A |
-Simulated L2 | R + TB | Reset + L1
-Simulated R2 | R + TA | Reset + R1
-
-### Brightness workaround
-If the console hotkeys for brightness doesn't work for some reason, you can try to edit _(with a text editor)_ and increase the number in the `.backlight.conf` file placed on the **main** partition of your SD card.
-
-### Shutting down the console
-- Not shutting down safely can cause micro SD corruption
-- To safely shut down the console:
-  - Exit from the emulator or game you are playing to return to the main menu (gmenu)
-  - Hold the 'R' (reset) button (or minus symbol button in Q90) to open the Power Menu
-  - Press A to shut down
-  - Alternatively you can go to the settings section and use the "Shutdown" icon or use the *Quick Shutdown Hotkey*
-  - When the screen turns black, flick the power switch
- 
-### Screen timeout/sleep mode
-- This only applies while in the main menu.
-- The default screen timeout is 90 seconds, after this the screen will go black. Press 'R' (reset) to wake it up
-- The default power timeout is 10 minutes, after the console has been idle for 10 minutes it will perform a soft shutdown.
-  - Once this has occurred, you must flick the power switch off and back on to wake the Bittboy
-
-### Alternative to access the "main" partition on Windows 7 or 8
-<a href="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"><img src="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"></a>
+<table align="center">
+	<tr>
+		<th align="center">Miyoo (1st Gen)</th>
+		<th align="center">Miyoo Mini</th>
+	</tr>
+	<tr>
+		<td align="center">
+			<img src="https://user-images.githubusercontent.com/16083854/146627105-eba89507-d1f6-480b-9a4b-36e06b4c1a92.png">
+		</td>
+		<td align="center">
+			<img src="https://user-images.githubusercontent.com/16083854/146627025-265041b6-b63e-4156-9979-723ecd7cb2c1.png">
+		</td>
+	</tr>
+	<tr>
+		<td align="center">
+			<a href="https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-CFW">Click to access</a>
+		</td>
+		<td align="center">
+			<a href="https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-Mini">Click to access</a>
+		</td>
+	</tr>
+</table>
