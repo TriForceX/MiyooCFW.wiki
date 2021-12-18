@@ -115,7 +115,7 @@ The SOD icon on the games tab of your bittboy will now load the full game instea
  
 The Wolf3D icon on the games tab of your bittboy will now load the full game instead of the shareware version.
 
-### MPlayer
+### MPLAYER
 
 How to add videos to your Miyoo device. 
 
