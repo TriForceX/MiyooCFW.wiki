@@ -16,8 +16,8 @@ Support for Miyoo is planned, but is still a Work in progress. Be patient!
 - USB-C Charge only
 
 ## Stock Firmware
-- Miyoo Firmware Backup v1.1 [(Download)](https://drive.google.com/file/d/1ahCj1O5kQyEzvcs1xKO74J4UX4WK8uU0/view?usp=sharing)
-- Miyoo Update v1.2 11-12-2021 [(Download)](https://drive.google.com/file/d/1DbrNMntWxS2FxSAVx165K59fpvrjJkRm/view?usp=sharing)
+- Miyoo Firmware Backup v1.1 - 09-23-2021 [(Download)](https://drive.google.com/file/d/1ahCj1O5kQyEzvcs1xKO74J4UX4WK8uU0/view?usp=sharing)
+- Miyoo Update v1.2 - 12-11-2021 [(Download)](https://drive.google.com/file/d/1DbrNMntWxS2FxSAVx165K59fpvrjJkRm/view?usp=sharing)
 
 ## Custom SD Package
 - Pending...
