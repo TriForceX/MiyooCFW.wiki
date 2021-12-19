@@ -420,3 +420,10 @@ Linux (none) 4.9.84 #573 SMP PREEMPT Sat Nov 20 16:56:19 CST 2021 armv7l GNU/Lin
 ```
 
 </details>
+
+<details><summary>PCB Pictures</summary>
+
+![miyoo-pcb-back](https://user-images.githubusercontent.com/16083854/146660924-415d9776-61ef-43d5-8137-b0476ad452a4.jpg)
+![miyoo-pcb-front](https://user-images.githubusercontent.com/16083854/146660926-f6a587cd-46e7-4867-9f78-4203075395b2.jpg)
+
+</details>
