@@ -26,7 +26,7 @@ Support for Miyoo is planned, but is still a Work in progress. Be patient!
 - Miyoo Mini SDK (Pending...)
 - 2048 Demo APP (Pending...)
 - SDLPal Demo APP (Pending...)
-- GPIO Log
+- GPIO Log ↓
 ```
 / # cat /sys/kernel/debug/gpio                                                  
 gpiochip0: GPIOs 0-90, gpio:                                                    
