@@ -30,6 +30,7 @@ The next stuff is still under testing, once is ready we will update the download
 - SDLPal Demo APP (Pending...)
 
 <details><summary>GPIO Log</summary>
+
 ```
 / # cat /sys/kernel/debug/gpio                                                  
 gpiochip0: GPIOs 0-90, gpio:                                                    
@@ -53,9 +54,11 @@ gpiochip0: GPIOs 0-90, gpio:
  gpio-90  (                    |GPIO Key R          ) in  hi                    
 / #
 ```
+
 </details>
 
 <details><summary>Boot Log</summary>
+
 ```
 IPL g5da0ceb
 D-1e
@@ -415,4 +418,5 @@ SStar_CheckHWBlit
 Linux (none) 4.9.84 #573 SMP PREEMPT Sat Nov 20 16:56:19 CST 2021 armv7l GNU/Linux
 / # 
 ```
+
 </details>
