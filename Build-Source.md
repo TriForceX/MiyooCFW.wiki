@@ -9,6 +9,7 @@
 ## Configure toolchain
 - Extract toolchain.7z into /opt/miyoo
   - Download form [here](https://drive.google.com/file/d/1Zp6elbB3r4Hq7G7FKXNtBZMTz0H93RiY/view?usp=sharing)
+  - NOTE: Is recommended to build your own toolchain due it has received many updates, see [here](https://github.com/TriForceX/MiyooCFW/wiki/Making-Games#step-2)
 - Export command
   - export PATH=$PATH:/opt/miyoo/bin
   
