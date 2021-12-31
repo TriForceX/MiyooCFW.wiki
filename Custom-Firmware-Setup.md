@@ -8,6 +8,56 @@ If you don't know your console version you can take a look on the **console revi
 For Powkiddy Q20 Mini the CFW for PocketGo may work on it, but there are no guarantee at due we are still testing
 </u></strong></th></tr></table>
 
+<details><summary>Flashing on Mac</summary>
+
+---
+
+**Steps to flash an SD card:**
+
+1. Check the "/dev/disk" number of your SD card in Disk Utility.
+2. Open the Terminal app
+3. Unmount the card using this command in the Terminal: `diskutil unmountDisk "/dev/DISK"` (Where DISK is the disk# of your SD card.)
+4. To write the disk image to the card: `sudo dd if="IMAGE.img" of="/dev/DISK"` (Where IMAGE is the full file path to the Miyoo CFW disk image you've downloaded, and DISK is the assigned disk# address of your SD card in Disk Utility.) You will need to enter your administrative password to confirm, and hit the Return/Enter key on your keyboard.
+
+_**Warning:**_ Make sure that you enter the correct disk number for your SD card, or you will be overwriting a different card/disk on your computer!! Double-check the number in Disk Utility, or run the `diskutil list` command in the Terminal, and look for your card and its assigned number by the size of the disk.
+
+Note: When you hit Return/Enter on the above write command, dd/Terminal will appear to do nothing. This is normal. Wait until dd finishes its work, and it will give you a summary of the successful write. This may take quite some time, so be patient. If you hold down CTRL and press T on your keyboard, it will show you how dd is working.
+
+**Steps to back up your whole SD card into a disk image file:**
+
+1. Make sure you have enough space on your hard drive -- as much as the whole SD card is in size
+2. Open the Terminal app
+3. Unmount the card (see above)
+4. Reverse the from/input ("if") and to/output ("of") values in the previous write command: `dd if="/dev/DISK" of="IMAGE.img"` (See what IMAGE and DISK stand for above.)
+5. Wait until dd finishes and gives you the (successful) write summary
+
+**Steps to expand the size of the "main" partition on the card:**
+
+The easiest way to do this, if you have a CD/DVD drive, is to burn the GParted LiveCD ISO to an optical disc, and boot from it on your Mac by turning on the Mac and holding down the C key on your keyboard at the boot sound/chime.
+
+When successful, you'll be greeted with an old-type, Windows-like blue/system screen. Just leave all the settings as default and hit the Return/Enter until it loads up GParted.
+
+(Note: You'll likely need a wired mouse and keyboard for this, as your wireless/Bluetooth mice and keyboards will not work here! Paired, Bluetooth/wireless controllers don't work outside of the operating system.)
+
+> You can download the GParted LiveCD ISO here: https://gparted.org/download.php
+> Choose the "amd64" (64-bit) version, as all Intel Macs are 64-bit. (Only old PowerPC Macs are 32-bit.)
+
+![image](https://user-images.githubusercontent.com/4543835/147808031-d88cca11-6b97-4c2c-a588-4ea2906f9d7a.png)
+
+1. By default, GParted will load your Mac's hard drive first. Make sure you switch to your SD card using the top-right dropdown menu button!
+
+2. Right-click the partition labelled "main" on your SD card, and choose the "Resize/Move" option.
+
+3. In the resize window that pops up, drag the slider to the right, expanding the selection to the entire remaining space on the card, and hit the Resize (OK/confirm) button.
+
+4. Now double-check that everything looks right (with only the "main" partition on the SD card expanded in size), and if everything looks correct, apply your changes by clicking the green tick button in the menu bar, or Edit > "Apply All Operations". You may need to confirm your changes -- check that they are correct and what you really want to do. At this point GParted will actually operate on your changed disk volumes and make the changes you've instructed it to make.
+
+5. When done, close GParted and reboot your Mac. You've successfully resized your SD card, and your SD card is ready for use. Safely eject it from your Mac, and pop it into your Miyoo device.
+
+---
+
+</details>
+
 # Pocket Go and PowKiddy Q90-V90-Q20
 
 <details><summary>English Guide</summary>
