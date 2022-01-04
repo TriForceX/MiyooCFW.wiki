@@ -13,7 +13,7 @@
 
 ## Stock Firmware
 - Miyoo Manufacturer Updates [(ENG](https://lemiyoo-cn.translate.goog/upgrade/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US) | [CN)](https://lemiyoo.cn/upgrade)
-- Miyoo Firmware Updates Backup [(Download)](https://drive.google.com/drive/folders/1j-ayNriB6IW_1UXYmABOwm3jgOeF3eld?usp=sharing)
+- Miyoo Firmware Updates Backup [(Download)](https://drive.google.com/drive/folders/192KkgJ6rTy5gpYRyPIK4D0_apm8bwVlm?usp=sharing)
 - Miyoo Mini SDK [(Download)](https://github.com/MiyooMini)
 
 ## Resources
