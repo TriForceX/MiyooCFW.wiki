@@ -12,10 +12,9 @@
 - USB-C Charge only
 
 ## Stock Firmware
-- Miyoo Firmware Backup v1.1 - 09-23-2021 [(Download)](https://drive.google.com/file/d/1ahCj1O5kQyEzvcs1xKO74J4UX4WK8uU0/view?usp=sharing)
-- Miyoo Update v1.2 - 12-11-2021 [(Download)](https://drive.google.com/file/d/1DbrNMntWxS2FxSAVx165K59fpvrjJkRm/view?usp=sharing)
+- Miyoo Manufacturer Updates [(ENG](https://lemiyoo-cn.translate.goog/upgrade/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US) | [CN)](https://lemiyoo.cn/upgrade)
+- Miyoo Firmware Updates Backup [(Download)](https://drive.google.com/drive/folders/1j-ayNriB6IW_1UXYmABOwm3jgOeF3eld?usp=sharing)
 - Miyoo Mini SDK [(Download)](https://github.com/MiyooMini)
-- Manufacturer Updates [(ENG](https://lemiyoo-cn.translate.goog/upgrade/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US) | [CN)](https://lemiyoo.cn/upgrade)
 
 ## Resources
 
