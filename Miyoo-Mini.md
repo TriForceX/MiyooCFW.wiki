@@ -24,7 +24,59 @@ Download | Dev / Port by
 [SDL 2048](https://github.com/MiyooMini/sdl2048/releases/latest) | [miyoo](https://github.com/MiyooMini)
 [SDL Pal](https://github.com/MiyooMini/sdlpal/releases/latest) | [miyoo](https://github.com/MiyooMini)
 
-## Developer resources
+## Firmware Update Guide
+<details><summary>Firmware Update Guide</summary>
+
+Install Notes updated 28/12/2021 by Jutleys
+
+Download latest update direct from Miyoo below.
+https://drive.google.com/drive/folders/1rg9yofijRQ_A5zgnd4awk-hPg65S53aI?usp=sharing
+
+***NOTE PLEASE READ FIRST*** 
+1. use a trustworthy SD card(sandisk, toshiba, etc.)
+2. Make sure miyoo283_fw.img was downloaded correctly (file size: 15,134,744 CRC32:814ED165)& MD5 (miyoo283_fw.img) = 32ce41b44cf9d35f4ee9ceae0ba7827d
+
+Additional Tips: Please use a power plug that is not more than 5V, do not upgrade through the computers usb charging, 
+copy the firmware files to TF card immediately after upgrading the machine do not flash after playing games, otherwise its easy to lose data AND END UP WITH A brick!:)
+
+***Note: VERY IMPORTANT Remove the battery first then proceed with the upgrade!***
+Step 1 Download Miyoo283_fw. Img firmware & the A wild card zip.
+Step 2 Copying TF cards connect to a computer through a card reader then copy the downloaded Miyoo283_Fw. img firmware directly to the root directory of the TF card.
+Step 3 Upgrading Do not power off during upgrade! You can't press the power button! It turns into bricks!
+
+1. Power off remove the battery
+2. Install the TF card back
+3. Power on through Type C plug the data cable and enter charging state
+4. Do not press the power button. It will enter the firmware upgrade state automatically.
+5. The upgrade takes about 2 minutes after the update it will enter a charging state only then remove the cable very important as its still writing to internal NAND.
+
+Step 4 Please delete the Miyoo283_fw. Img firmware copied from the TF card after the upgrade!
+Step 5 Copy (first backup your card,you will loose your saved data)Copy APP, Emu, RApp, RetroArch from the wild card folder that you downloaded to the TF card and directly overwrite any files is ask to.```
+
+
+```
+Changelog. 20211226 Software updates
+1. Fix the crackling and other noises in the game.
+2. Fix the recent clearing of games and favorites
+3. Fixed the battery curve and added the low battery hint in the game
+4. Added the function of deleting game files directly from the game list
+5. Modify RA to adjust display ratio
+6. Native GBA speed and sound lag
+7. The INTERFACE of RA simulator is set as LR page flipping L/R is 2 ~ 3 lines of original scrolling L2/R2 is 10 lines of original scrolling
+8. Fix RA simulator original menu selection golden finger is invalid without Chinese display
+9. Fix the vibration problem of PS simulator
+10.Fix RA PS kernel not full frame
+```
+
+Additional Tips: Please use a power plug that is not more than 5V, do not upgrade through the computers usb charging, 
+copy the firmware files to TF card immediately after upgrading the machine do not start playing games, otherwise its easy to lose data AND END UP WITH A brick! :)
+
+Latest update direct from Miyoo: for the Miyoo Mini please read the instructions below not the ones in the zip file they have been revised by me :slight_smile:
+https://drive.google.com/drive/folders/1rg9yofijRQ_A5zgnd4awk-hPg65S53aI?usp=sharing
+
+</details>
+
+## Developer Resources
 The next stuff is some developer logs and useful info. To access the required tools to build apps click [here](https://github.com/MiyooMini)
 
 ---
