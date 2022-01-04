@@ -25,9 +25,7 @@ Support for Miyoo is planned, but is still a Work in progress. Be patient!
 ## Developer resources
 The next stuff is still under testing, once is ready we will update the download links.
 
-- Miyoo Mini SDK (Pending...)
-- 2048 Demo APP (Pending...)
-- SDLPal Demo APP (Pending...)
+- Miyoo Mini SDK [(View)](https://github.com/MiyooMini)
 
 ---
 
