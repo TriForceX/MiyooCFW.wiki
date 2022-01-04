@@ -2,10 +2,6 @@
 <img src="https://user-images.githubusercontent.com/16083854/146627768-4fc5cb75-90d6-4b52-b490-50500cd72256.png" width="400">
 </div>
 
-<table align="center"><tr><th>
-Support for Miyoo is planned, but is still a Work in progress. Be patient!
-</th></tr></table>
-
 ## Specs
 - Sigmastar SSD202D Dual Core Cortex-A7 1.2GHz [(Details)](https://github.com/linux-chenxing/linux-chenxing.org/blob/master/infinity2/SSD202D_pb_S_v01.pdf)
 - 128MB DDR3 RAM
@@ -28,7 +24,7 @@ Download | Dev / Port by
 [SDL Pal](https://github.com/MiyooMini/sdlpal/releases/latest) | [miyoo](https://github.com/MiyooMini)
 
 ## Developer resources
-The next stuff is some developer logs and useful info. To access the required tools to build apps click [(here)](https://github.com/MiyooMini)
+The next stuff is some developer logs and useful info. To access the required tools to build apps click [here](https://github.com/MiyooMini)
 
 ---
 
