@@ -25,7 +25,7 @@ Download | Dev / Port by
 [SDL Pal](https://github.com/MiyooMini/sdlpal/releases/latest) | [miyoo](https://github.com/MiyooMini)
 
 ## Firmware Update Guide
-<details><summary>Firmware Update Guide</summary>
+<details><summary>Firmware Update Guide</summary><br>
 
 Install Notes updated 28/12/2021 by Jutleys
 
