@@ -18,14 +18,17 @@ Support for Miyoo is planned, but is still a Work in progress. Be patient!
 ## Stock Firmware
 - Miyoo Firmware Backup v1.1 - 09-23-2021 [(Download)](https://drive.google.com/file/d/1ahCj1O5kQyEzvcs1xKO74J4UX4WK8uU0/view?usp=sharing)
 - Miyoo Update v1.2 - 12-11-2021 [(Download)](https://drive.google.com/file/d/1DbrNMntWxS2FxSAVx165K59fpvrjJkRm/view?usp=sharing)
+- Miyoo Mini SDK [(Download)](https://github.com/MiyooMini)
 
-## Custom SD Package
-- Pending...
+## Resources
+
+Download | Dev / Port by
+:------: | :------:
+[SDL 2048](https://github.com/MiyooMini/sdl2048/releases/latest) | [miyoo](https://github.com/MiyooMini)
+[SDL Pal](https://github.com/MiyooMini/sdlpal/releases/latest) | [miyoo](https://github.com/MiyooMini)
 
 ## Developer resources
-The next stuff is still under testing, once is ready we will update the download links.
-
-- Miyoo Mini SDK [(View)](https://github.com/MiyooMini)
+The next stuff is some developer logs and useful info. To access the required tools to build apps click [(here)](https://github.com/MiyooMini)
 
 ---
 
