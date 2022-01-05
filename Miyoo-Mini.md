@@ -473,8 +473,6 @@ Linux (none) 4.9.84 #573 SMP PREEMPT Sat Nov 20 16:56:19 CST 2021 armv7l GNU/Lin
 
 </details>
 
----
-
 <details><summary>U-Boot Env</summary>
 
 ```
