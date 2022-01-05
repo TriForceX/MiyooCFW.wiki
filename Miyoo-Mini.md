@@ -473,6 +473,39 @@ Linux (none) 4.9.84 #573 SMP PREEMPT Sat Nov 20 16:56:19 CST 2021 armv7l GNU/Lin
 
 </details>
 
+---
+
+<details><summary>U-Boot Env</summary>
+
+```
+SigmaStar # printenv 
+SdUpgradeImage=miyoo283_fw.img
+baudrate=115200
+bootargs=console=ttyS0,115200 root=/dev/mtdblock4 rootfstype=squashfs ro init=/linuxrc LX_MEM=0x7f00000 mma_heap=mma_heap_name0,miu=0,sz=0x1500000 mma_memblock_remove=1 highres=off mmap_r0
+bootcmd=gpio output 85 1; bootlogo 0 0 0 0 0; gpio output 4 1; mw 1f001cc0 11; gpio out 8 0; sf probe 0;sf read 0x22000000 ${sf_kernel_start} ${sf_kernel_size}; gpio out 8 1; bootm 0x22000
+bootdelay=0
+cpu_part_start=14270000
+dispout=K101_IM2BVL
+ethact=sstar_emac
+ethaddr=00:30:1b:ba:02:db
+filesize=be44
+miyoo_upgrade=gpio output 4 1; bootlogo 1 0 0 0 0;sdstar;
+miyoo_version=202111201656
+sdfw_version=202110071805
+sf_kernel_size=200000
+sf_kernel_start=60000
+sf_part_size=20000
+sf_part_start=270000
+stderr=serial
+stdin=serial
+stdout=serial
+usb_folder=images
+
+Environment size: 913/4092 bytes
+```
+
+</details>
+
 <details><summary>PCB Pictures</summary>
 
 ![miyoo-pcb-back](https://user-images.githubusercontent.com/16083854/146660924-415d9776-61ef-43d5-8137-b0476ad452a4.jpg)
