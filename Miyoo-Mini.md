@@ -5,6 +5,7 @@
 ## Specs
 - Sigmastar SSD202D Dual Core Cortex-A7 1.2GHz [(Data Sheet)](https://github.com/linux-chenxing/linux-chenxing.org/blob/master/infinity2/SSD202D_pb_S_v01.pdf)
 - 128MB DDR3 RAM
+- 16MB ROM (SPI)
 - 32GB TF Card storage (up to 128GB)
 - 2.8 inch IPS screen 640x480
 - Weight 110g
