@@ -17,11 +17,11 @@
 - Update Guide [(View)](https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-Mini#firmware-update-guide)
 - Miyoo Mini SDK [(Download)](https://github.com/MiyooMini)
 
-## Custom SD Packages
+## Custom Packages
 
 Download | Dev / Port by
 :------: | :------:
-[Better SD](https://github.com/nicosensei/miyoo-mini-better-sd-card/releases/latest) | [nicosensei](https://github.com/nicosensei/miyoo-mini-better-sd-card/)
+[Better SD Card](https://github.com/nicosensei/miyoo-mini-better-sd-card/releases/latest) | [nicosensei](https://github.com/nicosensei/miyoo-mini-better-sd-card/)
 
 ## Apps and Homebrew
 
