@@ -2,16 +2,6 @@
 <img src="https://user-images.githubusercontent.com/16083854/146627768-4fc5cb75-90d6-4b52-b490-50500cd72256.png" width="400">
 </div>
 
-## Specs
-- Sigmastar SSD202D Dual Core Cortex-A7 1.2GHz [(Data Sheet)](https://github.com/linux-chenxing/linux-chenxing.org/blob/master/infinity2/SSD202D_pb_S_v01.pdf)
-- 128MB DDR3 RAM
-- 16MB ROM (SPI)
-- 32GB TF Card storage (up to 128GB)
-- 2.8 inch IPS screen 640x480
-- Weight 110g
-- 3.7V 1900mAh 5V/1A Battery
-- USB-C Charge only
-
 ## Stock Firmware
 - Miyoo Official Updates [(ENG](https://lemiyoo-cn.translate.goog/upgrade/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US) | [CN)](https://lemiyoo.cn/upgrade)
 - Miyoo Firmware Updates Backup [(Download)](https://drive.google.com/drive/folders/192KkgJ6rTy5gpYRyPIK4D0_apm8bwVlm?usp=sharing)
@@ -82,6 +72,16 @@ Latest update direct from Miyoo: for the Miyoo Mini please read the instructions
 https://drive.google.com/drive/folders/1rg9yofijRQ_A5zgnd4awk-hPg65S53aI?usp=sharing
 
 </details>
+
+## Specs
+- Sigmastar SSD202D Dual Core Cortex-A7 1.2GHz [(Data Sheet)](https://github.com/linux-chenxing/linux-chenxing.org/blob/master/infinity2/SSD202D_pb_S_v01.pdf)
+- 128MB DDR3 RAM
+- 16MB ROM (SPI)
+- 32GB TF Card storage (up to 128GB)
+- 2.8 inch IPS screen 640x480
+- Weight 110g
+- 3.7V 1900mAh 5V/1A Battery
+- USB-C Charge only
 
 ## Developer Resources
 The next stuff is some developer logs and useful info. To access the required tools to build apps click [here](https://github.com/MiyooMini)
