@@ -1,6 +1,6 @@
 ## Miyoo Mini
 - [Overview](Miyoo-Mini)
-- Stock Firmware
+- [Stock Firmware](Miyoo-Mini#stock-firmware)
 - Custom SD Package
 - Developer Resources
 
