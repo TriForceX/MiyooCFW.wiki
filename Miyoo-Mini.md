@@ -23,7 +23,7 @@ Download | Dev / Port by
 [SDL Pal](https://github.com/MiyooMini/sdlpal/releases/latest) | [miyoo](https://github.com/MiyooMini)
 
 ## Firmware Update Guide
-<details><summary>Firmware Update Guide</summary><br>
+<details><summary>Show Guide</summary><br>
 
 Download latest update direct from Miyoo from official [website](https://lemiyoo.cn/upgrade) or from our [backups](https://drive.google.com/drive/folders/192KkgJ6rTy5gpYRyPIK4D0_apm8bwVlm?usp=sharing)
 
@@ -56,7 +56,25 @@ copy the firmware files to TF card immediately after upgrading the machine do no
 <details><summary>Change log</summary>
 
 ```
+2022-01-08
+----------
+1. Firmware modification Move the UI main program, language, sound effects, and skin to the TF card directory.
+2. Support custom theme support, and fix the display inversion problem when changing skins.
+3. When charging when the battery is low, the low battery icon overlaps the charging icon.
+4. Add UI main program, language, sound effect, skin and other directories, and support custom themes.
+   - The miyoo directory is placed in the root directory of the sd card, and the directory contains the main program and all resources.
+   - skin: theme image
+   - sound: background music/sound effects
+   - lang: Multilingual translation
+   - MainUI: main program
+5. Added LCD color adjustment options. After adjusting the color, all frame rates will be temporarily abnormal and need to be restarted.
+6. Fixed the problems of GB battery save, fullscreen/showfps option save, continuous instant save, etc.
+7. Modify the native menu key value, A confirms, B returns
+8. Fixed the fast-forward problem of RA acceleration setting. Audio fast-forwards mute when OSS is selected, and fast-forward has sound when SDL is selected
+9. Fix the display inversion of arcade (KONAMI base version) 
+
 2021-12-26
+----------
 1. Fix the crackling and other noises in the game.
 2. Fix the recent clearing of games and favorites
 3. Fixed the battery curve and added the low battery hint in the game
@@ -67,6 +85,14 @@ copy the firmware files to TF card immediately after upgrading the machine do no
 8. Fix RA simulator original menu selection golden finger is invalid without Chinese display
 9. Fix the vibration problem of PS simulator
 10.Fix RA PS kernel not full frame
+
+2021-12-11
+----------
+1. Fix the screen upside down
+2. Repair the screen overlay
+3. Repair sound effects
+4. Fix automatic shutdown
+5. Increase the collection function
 ```
 
 </details>
