@@ -75,9 +75,11 @@ https://drive.google.com/drive/folders/1rg9yofijRQ_A5zgnd4awk-hPg65S53aI?usp=sha
 </details>
 
 <details><summary>Change log</summary>
+
 ```
 WIP
 ```
+
 </details>
 
 ## Specs
