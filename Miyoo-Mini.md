@@ -81,6 +81,13 @@ copy the firmware files to TF card immediately after upgrading the machine do no
 8. Fixed the fast-forward problem of RA acceleration setting. Audio fast-forwards mute when OSS is selected, and fast-forward has sound when SDL is selected
 9. Fix the display inversion of arcade (KONAMI base version) 
 
+2021-12-29
+----------
+1. Fixed popping and noise in the game
+2. Fix the recent game and collection records appear empty
+3. Correct the battery curve and increase the low battery prompt in the game
+4. Add the function of directly deleting game files on the game list 
+
 2021-12-26
 ----------
 1. Fix the crackling and other noises in the game.
