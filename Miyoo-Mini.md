@@ -1,9 +1,11 @@
 <div align="center">
 <img src="https://user-images.githubusercontent.com/16083854/146627768-4fc5cb75-90d6-4b52-b490-50500cd72256.png" width="400">
+
+<b>Current Version</b> ![miyoo-version](https://img.shields.io/badge/20220108-v1.5-green.svg)<br>
+<b>Note:</b> Firmware is not open-source, so development for this console is limited
 </div>
 
 ## Stock Firmware
-- Current Version ![miyoo-version](https://img.shields.io/badge/20220108-v1.5-green.svg)
 - Miyoo Official Updates [(ENG](https://lemiyoo-cn.translate.goog/upgrade/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US) | [CN)](https://lemiyoo.cn/upgrade)
 - Miyoo Firmware Updates Backup [(Download)](https://drive.google.com/drive/folders/192KkgJ6rTy5gpYRyPIK4D0_apm8bwVlm?usp=sharing)
 - Update Guide [(View)](https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-Mini#firmware-update-guide)
