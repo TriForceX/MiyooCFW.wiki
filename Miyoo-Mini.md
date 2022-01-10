@@ -1,6 +1,6 @@
 <div align="center">
 <img src="https://user-images.githubusercontent.com/16083854/146627768-4fc5cb75-90d6-4b52-b490-50500cd72256.png" width="400"><br>
-<img src="https://img.shields.io/badge/Current%20Version-20220108-green.svg"><br>
+<img src="https://img.shields.io/badge/Current%20Version-2022--01--08-green.svg"><br>
 <b>Note:</b> Firmware is not open-source, the updates came directly from the manufacturer.<br>Other stuff like front-end, themes, emus and apps still can be modified by the community.
 </div>
 
