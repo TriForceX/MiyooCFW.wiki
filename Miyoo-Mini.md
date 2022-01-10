@@ -3,6 +3,7 @@
 </div>
 
 ## Stock Firmware
+- Current Version ![miyoo-version](https://img.shields.io/badge/20220108-v1.5-green.svg)
 - Miyoo Official Updates [(ENG](https://lemiyoo-cn.translate.goog/upgrade/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US) | [CN)](https://lemiyoo.cn/upgrade)
 - Miyoo Firmware Updates Backup [(Download)](https://drive.google.com/drive/folders/192KkgJ6rTy5gpYRyPIK4D0_apm8bwVlm?usp=sharing)
 - Update Guide [(View)](https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-Mini#firmware-update-guide)
