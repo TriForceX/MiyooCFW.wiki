@@ -64,7 +64,7 @@ copy the firmware files to TF card immediately after upgrading the machine do no
 <details><summary>Change log</summary>
 
 ```
-2022-01-08
+v1.5 - 2022-01-08
 ----------
 1. Firmware modification Move the UI main program, language, sound effects, and skin to the TF card directory.
 2. Support custom theme support, and fix the display inversion problem when changing skins.
@@ -81,14 +81,14 @@ copy the firmware files to TF card immediately after upgrading the machine do no
 8. Fixed the fast-forward problem of RA acceleration setting. Audio fast-forwards mute when OSS is selected, and fast-forward has sound when SDL is selected
 9. Fix the display inversion of arcade (KONAMI base version) 
 
-2021-12-29
+v1.4 - 2021-12-29
 ----------
 1. Fixed popping and noise in the game
 2. Fix the recent game and collection records appear empty
 3. Correct the battery curve and increase the low battery prompt in the game
 4. Add the function of directly deleting game files on the game list 
 
-2021-12-26
+v1.3 - 2021-12-26
 ----------
 1. Fix the crackling and other noises in the game.
 2. Fix the recent clearing of games and favorites
@@ -101,7 +101,7 @@ copy the firmware files to TF card immediately after upgrading the machine do no
 9. Fix the vibration problem of PS simulator
 10.Fix RA PS kernel not full frame
 
-2021-12-11
+v1.2 - 2021-12-11
 ----------
 1. Fix the screen upside down
 2. Repair the screen overlay
