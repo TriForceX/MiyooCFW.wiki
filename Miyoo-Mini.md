@@ -24,7 +24,7 @@ Download | Dev / Port by
 
 ## Others
 
-Download | Desc
+Download | Description
 :------: | :------:
 [Language Pack](https://github.com/MiyooMini/language-pack) | Community updates for firmware translation files 
 
