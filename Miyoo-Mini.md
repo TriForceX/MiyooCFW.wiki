@@ -25,10 +25,7 @@ Download | Dev / Port by
 ## Firmware Update Guide
 <details><summary>Firmware Update Guide</summary><br>
 
-Install Notes updated 28/12/2021 by Jutleys
-
-Download latest update direct from Miyoo below.
-https://drive.google.com/drive/folders/1rg9yofijRQ_A5zgnd4awk-hPg65S53aI?usp=sharing
+Download latest update direct from Miyoo from official [website](https://lemiyoo.cn/upgrade) or from our [backups](https://drive.google.com/drive/folders/192KkgJ6rTy5gpYRyPIK4D0_apm8bwVlm?usp=sharing)
 
 ***NOTE PLEASE READ FIRST*** 
 1. use a trustworthy SD card(sandisk, toshiba, etc.)
@@ -51,9 +48,15 @@ Step 3 Upgrading Do not power off during upgrade! You can't press the power butt
 Step 4 Please delete the Miyoo283_fw. Img firmware copied from the TF card after the upgrade!
 Step 5 Copy (first backup your card,you will loose your saved data)Copy APP, Emu, RApp, RetroArch from the wild card folder that you downloaded to the TF card and directly overwrite any files is ask to.```
 
+Additional Tips: Please use a power plug that is not more than 5V, do not upgrade through the computers usb charging, 
+copy the firmware files to TF card immediately after upgrading the machine do not start playing games, otherwise its easy to lose data AND END UP WITH A brick! :)
+
+</details>
+
+<details><summary>Change log</summary>
 
 ```
-Changelog. 20211226 Software updates
+2021-12-26
 1. Fix the crackling and other noises in the game.
 2. Fix the recent clearing of games and favorites
 3. Fixed the battery curve and added the low battery hint in the game
@@ -64,20 +67,6 @@ Changelog. 20211226 Software updates
 8. Fix RA simulator original menu selection golden finger is invalid without Chinese display
 9. Fix the vibration problem of PS simulator
 10.Fix RA PS kernel not full frame
-```
-
-Additional Tips: Please use a power plug that is not more than 5V, do not upgrade through the computers usb charging, 
-copy the firmware files to TF card immediately after upgrading the machine do not start playing games, otherwise its easy to lose data AND END UP WITH A brick! :)
-
-Latest update direct from Miyoo: for the Miyoo Mini please read the instructions below not the ones in the zip file they have been revised by me :slight_smile:
-https://drive.google.com/drive/folders/1rg9yofijRQ_A5zgnd4awk-hPg65S53aI?usp=sharing
-
-</details>
-
-<details><summary>Change log</summary>
-
-```
-WIP
 ```
 
 </details>
