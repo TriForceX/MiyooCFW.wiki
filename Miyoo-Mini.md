@@ -22,6 +22,12 @@ Download | Dev / Port by
 [SDL 2048](https://github.com/MiyooMini/sdl2048/releases/latest) | [miyoo](https://github.com/MiyooMini)
 [SDL Pal](https://github.com/MiyooMini/sdlpal/releases/latest) | [miyoo](https://github.com/MiyooMini)
 
+## Others
+
+Download | Desc
+:------: | :------:
+[Language Pack](https://github.com/MiyooMini/language-pack) | Community updates for firmware translation files 
+
 ## Firmware Update Guide
 <details><summary>Show Guide</summary><br>
 
