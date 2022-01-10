@@ -74,6 +74,12 @@ https://drive.google.com/drive/folders/1rg9yofijRQ_A5zgnd4awk-hPg65S53aI?usp=sha
 
 </details>
 
+<details><summary>Change log</summary>
+```
+WIP
+```
+</details>
+
 ## Specs
 - Sigmastar SSD202D Dual Core Cortex-A7 1.2GHz [(Data Sheet)](https://github.com/linux-chenxing/linux-chenxing.org/blob/master/infinity2/SSD202D_pb_S_v01.pdf)
 - 128MB DDR3 RAM
