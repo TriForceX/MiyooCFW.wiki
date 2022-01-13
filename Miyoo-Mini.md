@@ -16,7 +16,7 @@ Download | Dev / Port by
 :------: | :------:
 [Onion OS](https://github.com/jimgraygit/OnionOS/releases/latest) | [jimgraygit](https://github.com/jimgraygit/OnionOS)
 [Better SD Card](https://github.com/nicosensei/miyoo-mini-better-sd-card/releases/latest) | [nicosensei](https://github.com/nicosensei/miyoo-mini-better-sd-card)
-[Taki SD Card](https://github.com/Takiiiiiiii/Miyoo-Mini/releases/latest) | [Takiiiiiiii](https://github.com/Takiiiiiiii/Miyoo-Mini)
+[Taki SD Card](https://github.com/Takiiiiiiii/Miyoo-Mini) | [Takiiiiiiii](https://github.com/Takiiiiiiii/Miyoo-Mini)
 
 ## Apps and Homebrew
 
