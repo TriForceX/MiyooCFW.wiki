@@ -35,7 +35,7 @@ https://buildbot.libretro.com/nightly/dingux/miyoo-arm32/latest/
 ### Integrate with GMenu2X
 ROMs can be run by launching Retroarch or by running from GMenu2X, selecting the ROM and launching the RetroArch core as if it were a native emulator.
  
-To launch the Retroach cores from Gmenu2x you have to create a script and a link in gmenu2x
+To launch the Retroach cores from Gmenu2x you have to create a script and a link in gmenu2x to that script
 
 The structure of the script is
 
