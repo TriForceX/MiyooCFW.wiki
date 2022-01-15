@@ -17,11 +17,20 @@ The recommended configuration is:
 ### Recommended cores by systems
 
 * **mGBA** core is not recommended to use for GBA games, but GB and GBC games run fine on that core. For GBA better use core gpsp.
+
+Gambatte core is faster for GB and GBC titles and offers more options for pallete change.
+
 * **GenesisPlusGX** core is not recommended to use for MD games, but SMS and GG games run fine on that core. For MegaDrive better use Picodrive core
 
+Picodrive core is faster option for SMS games, especially if any of the video filters will be applied and if no emulated CPU overclocking is needed (for that use Genesis plus GX).
+
+* **Snes9x 2005** core has better performance with pal roms
 
 ### New cores
 You can use the nightly version for new updates that are not yet in the stable branch or for new cores that are coming out and are not included in the stable version. The cores are added in the .retroarch/cores folder
 
 They are in this link
 https://buildbot.libretro.com/nightly/dingux/miyoo-arm32/latest/
+
+### Integrate with gmenu
+WIP
