@@ -11,8 +11,14 @@ You can use this repository https://github.com/Abdess/retroarch_system
 The recommended configuration is:
 * Settings - User Interface - Show Advanced Settings: Enabled
 * Settings - Audio - Resampler - Audio Resampler: sync / Resampler Quality: Minimum / Output speed (Hz): 22000
-* Settings - Video - Video Threading: On
+* Settings - Video - Video Threading: Off
 * Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)
+
+### Recommended cores by systems
+
+* **mGBA** core is not recommended to use for GBA games, but GB and GBC games run fine on that core. For GBA better use core gpsp.
+* **GenesisPlusGX** core is not recommended to use for MD games, but SMS and GG games run fine on that core. For MegaDrive better use Picodrive core
+
 
 ### New cores
 You can use the nightly version for new updates that are not yet in the stable branch or for new cores that are coming out and are not included in the stable version. The cores are added in the .retroarch/cores folder
