@@ -9,10 +9,10 @@ You can use this repository https://github.com/Abdess/retroarch_system
 
 ### Configuration
 The recommended configuration is:
-* Settings - User Interface - Show Advanced Settings: Enabled
-* Settings - Audio - Resampler - Audio Resampler: sync / Resampler Quality: Minimum / Output speed (Hz): 22000
-* Settings - Video - Video Threading: Off
-* Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)
+* Main Menu - Settings - User Interface - Show Advanced Settings: Enabled
+* Main Menu - Settings - Audio - Resampler - Audio Resampler: sync / Resampler Quality: Minimum / Output speed (Hz): 22000
+* Main Menu - Settings - Video - Video Threading: Off
+* Main Menu - Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)
 
 ### Recommended cores by systems
 
@@ -32,5 +32,91 @@ You can use the nightly version for new updates that are not yet in the stable b
 They are in this link
 https://buildbot.libretro.com/nightly/dingux/miyoo-arm32/latest/
 
-### Integrate with gmenu
-WIP
+### Integrate with GMenu2X
+ROMs can be run by launching Retroarch or by running from GMenu2X, selecting the ROM and launching the RetroArch core as if it were a native emulator.
+ 
+To launch the Retroach cores from Gmenu2x you have to create a script and a link in gmenu2x
+
+The structure of the script is
+
+```
+retroarch_path -v -L core_path --config config_path [rom_to_load]
+```
+
+
+***
+
+For example, for the Game Boy Advanced system, the **gba_ra.sh** script is created with the content
+
+```
+#!/bin/sh
+/mnt/emus/retroarch/retroarch -v -L /mnt/.retroarch/cores/gpsp_libretro.so --config /mnt/.retroarch/config/gpsp_libretro.cfg "$1"
+```
+
+If you haven't created a configuration for core gpsp use global configuration, the script would be
+
+```
+#!/bin/sh
+/mnt/emus/retroarch/retroarch -v -L /mnt/.retroarch/cores/gpsp_libretro.so --config /mnt/.retroarch/retroarch.cfg "$1"
+```
+
+This script is saved in the emulators folder with the name gba_ra.sh, remember the path /mnt/emus/gba_ra.sh
+You can use whatever name you want but with the .sh extension and save it in whatever folder you want on the main partition, but remember the name and the folder.
+
+A new link is created in gmenu2x, in the main partition in the folder gmenu2x/sections/emulators/gba_ra with the content
+
+```
+title=GBA
+description=gba Retroarch
+exec=/mnt/emus/gba_ra.sh
+clock=702
+selectordir=/mnt/roms/GBA
+selectorscreens=/mnt/roms/gba/.preview
+```
+
+For more information on gmenu2x bindings
+[https://mtorromeo.github.io/gmenu2x/documentation/](https://mtorromeo.github.io/gmenu2x/documentation/)
+
+
+***
+
+If you want to use a core that does not need to indicate a rom to initialize it, such as Scummvm, these would be the files to create.
+
+```
+#!/bin/sh
+/mnt/emus/retroarch/retroarch -v -L /mnt/.retroarch/cores/scummvm_libretro.so --config /mnt/.retroarch/config/scummvm_libretro.cfg
+title=Scummvm
+description=Scummvm
+exec=/mnt/emus/scummvm_retroarch.sh
+clock=702
+```
+
+
+Scummvm can also be launched indicating a rom, if you want more information on how to do it you can read this page in Spanish
+[http://notes.eduardofilo.es/2020-08-15-rg350_scummvm_launchers.html](http://notes.eduardofilo.es/2020-08-15-rg350_scummvm_launchers.html)
+
+
+***
+
+If you want to use a core that always uses the same rom to initialize it, such as **NXEngine** with **Cave Story**, these would be the files to create.
+
+```
+#!/bin/sh
+/mnt/emus/retroarch/retroarch -v -L /mnt/.retroarch/cores/nxengine_libretro.so --config /mnt/.retroarch/retroarch.cfg /mnt/roms/cavestory/Doukutsu.exe
+```
+
+```
+title=Cave Story
+description=Cave Story
+exec=/mnt/emus/cavestory_ra.sh
+clock=702
+```
+
+For more information on how to integrate Retroarch in gmenu2x you can see this page in Spanish
+[http://notes.eduardofilo.es/2021-01-16-rg350_ra_installer.html](http://notes.eduardofilo.es/2021-01-16-rg350_ra_installer.html)
+
+***
+If you also add a key combination to close Retroarch, you can use not having the Retroarch cores without handling its interface.
+
+A key combination is assigned to close Retroarch on
+* Main Menu - Setting - Input - Hotkeys - Quit Controller Combo
