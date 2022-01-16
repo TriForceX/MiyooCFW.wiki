@@ -133,3 +133,10 @@ If you also add a key combination to close Retroarch, you can use not having the
 
 A key combination is assigned to close Retroarch on
 * Main Menu - Setting - Input - Hotkeys - Quit Controller Combo
+
+The only thing that you will not have the icon and the background (if the theme uses a background), you have to create the image of the icon and the background
+
+For example, for the Game Boy Advanced system.
+For the icon on the main partition in the folder gmenu2x/skins/{Theme_you_are_using}/icons/ create an image with the name gpsp_ra.png. The easiest is to duplicate the file gpsp_rumble.png and name it gba_ra.sh.
+
+For the background, not all themes use backgrounds. In the main partition in the folder gmenu2x/skins/{Theme_you_are_using}/backdrops/ create an image with the name gpsp_ra.png. The easiest is to duplicate the file gpsp_rumble.png and name it gba_ra.sh.
