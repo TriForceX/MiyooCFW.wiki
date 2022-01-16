@@ -14,6 +14,15 @@ The recommended configuration is:
 * Main Menu - Settings - Video - Video Threading: Off
 * Main Menu - Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)
 
+For **QuickNES** core add
+* Main Menu - Settings - Video - Image Interpolation - Nearest Neighbor
+* Main Menu - Settings - Video - Video Filter - Upscale_256X-320
+* Quick Menu - Options - Audio Mode - Linear
+
+
+To save the configuration of a core
+* Main Menu - Configuration File - Save New Configuration
+
 ### Recommended cores by systems
 
 * **mGBA** core is not recommended to use for GBA games, but GB and GBC games run fine on that core. For GBA better use core gpsp.
