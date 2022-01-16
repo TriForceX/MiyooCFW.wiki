@@ -61,7 +61,8 @@ If you haven't created a configuration for core gpsp use global configuration, t
 ```
 
 To save the configuration of a core
-Main Menu - Configuration File - Save New Configuration
+* Main Menu - Configuration File - Save New Configuration
+
 
 This script is saved in the emulators folder with the name gba_ra.sh, remember the path /mnt/emus/gba_ra.sh
 You can use whatever name you want but with the .sh extension and save it in whatever folder you want on the main partition, but remember the name and the folder.
