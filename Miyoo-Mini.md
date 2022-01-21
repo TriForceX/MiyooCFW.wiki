@@ -12,11 +12,11 @@
 
 ## Custom Packages
 
-Download | Dev / Port by
-:------: | :------:
-[Onion OS](https://github.com/jimgraygit/OnionOS/releases/latest) | [jimgraygit](https://github.com/jimgraygit/OnionOS)
-[Better SD Card](https://github.com/nicosensei/miyoo-mini-better-sd-card/releases/latest) | [nicosensei](https://github.com/nicosensei/miyoo-mini-better-sd-card)
-[Taki SD Card](https://github.com/Takiiiiiiii/Miyoo-Mini) | [Takiiiiiiii](https://github.com/Takiiiiiiii/Miyoo-Mini)
+Download | Guides | Dev / Port by
+:------: | :------: | :------:
+[Onion OS](https://github.com/jimgraygit/OnionOS/releases/latest) | [Wiki](https://github.com/jimgraygit/OnionOS/wiki) | [jimgraygit](https://github.com/jimgraygit/OnionOS)
+[Better SD Card](https://github.com/nicosensei/miyoo-mini-better-sd-card/releases/latest) | [Wiki](https://github.com/nicosensei/miyoo-mini-better-sd-card/wiki) | [nicosensei](https://github.com/nicosensei/miyoo-mini-better-sd-card)
+[Taki SD Card](https://github.com/Takiiiiiiii/Miyoo-Mini) | [Wiki](https://github.com/Takiiiiiiii/Miyoo-Mini/wiki) | [Takiiiiiiii](https://github.com/Takiiiiiiii/Miyoo-Mini)
 
 ## Apps and Homebrew
 
