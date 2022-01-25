@@ -19,9 +19,17 @@ For **QuickNES** core add
 * Main Menu - Settings - Video - Video Filter - Upscale_256X-320
 * Quick Menu - Options - Audio Mode - Linear
 
+For fullscreen scaling in **QuikNES** core, set:
+* Setting - Video - Scaling -Integar Scale: OFF / Keep Aspect: OFF / Crop Overscan: ON 
+* Quick Menu - Options - Aspect Ratio: 4:3 / Show Horizontal Overscan: ON/ Show Vertical Overscan: OFF
 
 To save the configuration of a core
 * Main Menu - Configuration File - Save New Configuration
+
+To save core's general settings to use with RetroArch app, while in-game:
+* Quick Menu -> Overrides -> Save Core Overrides-> .....
+
+All core options from Quick Menu->Options will be saved automatically upon closing content. 
 
 ### Recommended cores by systems
 
