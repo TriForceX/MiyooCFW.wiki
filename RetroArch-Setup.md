@@ -15,12 +15,13 @@ The recommended configuration is:
 * Main Menu - Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)
 
 For **QuickNES** core add
+* Main Menu - Settings - Video - Scaling - Integer Scale: on
 * Main Menu - Settings - Video - Image Interpolation - Nearest Neighbor
 * Main Menu - Settings - Video - Video Filter - Upscale_256X-320
 * Quick Menu - Options - Audio Mode - Linear
 
 For fullscreen scaling in **QuikNES** core, set:
-* Setting - Video - Scaling -Integar Scale: OFF / Keep Aspect: OFF / Crop Overscan: ON 
+* Main Menu - Setting - Video - Scaling -Integar Scale: OFF / Keep Aspect: OFF / Crop Overscan: ON 
 * Quick Menu - Options - Aspect Ratio: 4:3 / Show Horizontal Overscan: ON/ Show Vertical Overscan: OFF
 
 To save the configuration of a core
