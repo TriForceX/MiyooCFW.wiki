@@ -21,8 +21,8 @@ For **QuickNES** core add
 * Quick Menu - Options - Audio Mode - Linear
 
 For fullscreen scaling in **QuikNES** core, set:
-* Main Menu - Setting - Video - Scaling -Integar Scale: OFF / Keep Aspect: OFF / Crop Overscan: ON 
-* Quick Menu - Options - Aspect Ratio: 4:3 / Show Horizontal Overscan: ON/ Show Vertical Overscan: OFF
+* Main Menu - Setting - Video - Scaling -Integar Scale: OFF / Keep Aspect: OFF / Crop Overscan: OFF
+* Quick Menu - Options - Aspect Ratio: 4:3 / Show Horizontal Overscan: ON/ Show Vertical Overscan: ON
 
 To save the configuration of a core
 * Main Menu - Configuration File - Save New Configuration
