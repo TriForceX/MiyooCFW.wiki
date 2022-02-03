@@ -115,7 +115,7 @@ clock=702
 
 
 Scummvm can also be launched indicating a rom, if you want more information on how to do it you can read this page in Spanish
-[http://notes.eduardofilo.es/2020-08-15-rg350_scummvm_launchers.html](http://notes.eduardofilo.es/2020-08-15-rg350_scummvm_launchers.html)
+[http://apuntes.eduardofilo.es/2020-08-15-rg350_scummvm_launchers.html](http://apuntes.eduardofilo.es/2020-08-15-rg350_scummvm_launchers.html)
 
 
 ***
@@ -135,7 +135,7 @@ clock=702
 ```
 
 For more information on how to integrate Retroarch in gmenu2x you can see this page in Spanish
-[http://notes.eduardofilo.es/2021-01-16-rg350_ra_installer.html](http://notes.eduardofilo.es/2021-01-16-rg350_ra_installer.html)
+[http://apuntes.eduardofilo.es/2021-01-16-rg350_ra_installer.html](http://apuntes.eduardofilo.es/2021-01-16-rg350_ra_installer.html)
 
 ***
 If you also add a key combination to close Retroarch, you can use not having the Retroarch cores without handling its interface.
