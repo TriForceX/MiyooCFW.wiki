@@ -99,6 +99,7 @@ selectorscreens=/mnt/roms/gba/.preview
 For more information on gmenu2x bindings
 [https://mtorromeo.github.io/gmenu2x/documentation/](https://mtorromeo.github.io/gmenu2x/documentation/)
 
+For Windows system's users to properly write shell scripts for these devices, you need to have End Of Line conversion se to Unix (LF) in your editing program.
 
 ***
 
