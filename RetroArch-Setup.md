@@ -150,3 +150,45 @@ For example, for the Game Boy Advanced system.
 For the icon on the main partition in the folder gmenu2x/skins/{Theme_you_are_using}/icons/ create an image with the name gpsp_ra.png. The easiest is to duplicate the file gpsp_rumble.png and name it gba_ra.sh.
 
 For the background, not all themes use backgrounds. In the main partition in the folder gmenu2x/skins/{Theme_you_are_using}/backdrops/ create an image with the name gpsp_ra.png. The easiest is to duplicate the file gpsp_rumble.png and name it gba_ra.sh.
+
+### Launch Retroarch with the last game played
+
+If you want to start from the last played game whenever you open RetroArch, these would be the files to create.
+
+**start_retroarch**
+```
+#!/bin/sh
+function start_retroarch {
+  cd /mnt/emus/retroarch
+  if ! read -n 1 -t 1 -s; then
+    local history_path='/mnt/.retroarch/content_history.lpl'
+    if test -f "${history_path}"; then
+      local rom_path="$(head -n20 "${history_path}" | grep -Eo -m1 '/mnt/roms/[^"]+')"
+      local core_path="$(head -n20 "${history_path}" | grep -Eo -m1 '/mnt/.retroarch/cores/.+\.so')"
+      if test -f "${core_path}" -a -f "${rom_path}"; then
+        clear
+        echo -e "\n\n\n\n\n\n\n\n\n\n\n\n\n\n              \e[1;33m[ LOADING ]\e[0m"
+        ./retroarch --load-menu-on-error --libretro "${core_path}" "${rom_path}" > /dev/null 2>&1
+        return
+      fi
+    fi
+  fi
+  ./retroarch --menu > /dev/null 2>&1
+}
+```
+
+
+A new link is created in gmenu2x, in the main partition in the folder gmenu2x/sections/emulators/start_retroarch with the content
+```
+title=RA History
+description=Retroarch History
+exec=/mnt/emus/retroarch_history.sh
+clock=702
+```
+
+(function provided from [https://github.com/jahed/powkiddy-v90](https://github.com/jahed/powkiddy-v90))
+
+### Booting straight to RetroArch with quick resume 
+jahed wrote a guide on how to modify the boot script on MiyooCFW to launch straight to RetroArch and auto-load save states.
+
+[https://jahed.dev/2022/01/25/improving-powkiddy-v90-ux/](https://jahed.dev/2022/01/25/improving-powkiddy-v90-ux/)
