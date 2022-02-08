@@ -155,7 +155,7 @@ For the background, not all themes use backgrounds. In the main partition in the
 
 If you want to start from the last played game whenever you open RetroArch, these would be the files to create.
 
-**start_retroarch**
+**start_retroarch.sh**
 ```
 #!/bin/sh
 function start_retroarch {
@@ -175,10 +175,11 @@ function start_retroarch {
   fi
   ./retroarch --menu > /dev/null 2>&1
 }
+start_retroarch
 ```
 
 
-A new link is created in gmenu2x, in the main partition in the folder gmenu2x/sections/emulators/start_retroarch with the content
+A new link is created in gmenu2x, in the main partition in the folder gmenu2x/sections/emulators/start_retroarch.sh with the content
 ```
 title=RA History
 description=Retroarch History
