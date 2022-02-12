@@ -155,7 +155,7 @@ For the background, not all themes use backgrounds. In the main partition in the
 
 If you want to start from the last played game whenever you open RetroArch, these would be the files to create.
 
-**start_retroarch.sh**
+**retroarch_history.sh**
 ```
 #!/bin/sh
 function start_retroarch {
