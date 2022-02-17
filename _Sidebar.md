@@ -16,6 +16,7 @@
 **Applications**
 - [[Emulator Info]]
 - [[Homebrew Info]]
+- [[DosBox Setup]]
 - [[RetroArch Setup]]
 - GameBoy
   - [[GamBatte]]
