@@ -21,6 +21,8 @@ For Powkiddy Q20 Mini the CFW for PocketGo may work on it, but there are no guar
 
 _**Warning:**_ Make sure that you enter the correct disk number for your SD card, or you will be overwriting a different card/disk on your computer!! Double-check the number in Disk Utility, or run the `diskutil list` command in the Terminal, and look for your card and its assigned number by the size of the disk.
 
+Note: The disk# does **not** include the s# following it! The s# stands for sector (partition/volume) number in Mac OS. You need to write to the disk directly, not to a partition on the disk. If you write to a partition on the disk, you will need to re-flash, as the flashed SD card will not work/mount.
+
 Note: When you hit Return/Enter on the above write command, dd/Terminal will appear to do nothing. This is normal. Wait until dd finishes its work, and it will give you a summary of the successful write. This may take quite some time, so be patient. If you hold down CTRL and press T on your keyboard, it will show you how dd is working.
 
 **Steps to back up your whole SD card into a disk image file:**
