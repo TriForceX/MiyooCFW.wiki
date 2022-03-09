@@ -34,7 +34,9 @@ Download | Description
 [Language Pack](https://github.com/MiyooMini/language-pack) | Community updates for firmware translation files 
 
 ## Firmware Update Guide
-<details><summary>Show Guide</summary><br>
+![miyoo-mini-upgrade](https://user-images.githubusercontent.com/16083854/157445688-7f650b58-12ac-42e0-99cd-620a434f1058.jpg)
+
+<details><summary>Show Alternative Guide (Written)</summary><br>
 
 Download latest update direct from Miyoo from official [website](https://lemiyoo.cn/upgrade) or from our [backups](https://drive.google.com/drive/folders/192KkgJ6rTy5gpYRyPIK4D0_apm8bwVlm?usp=sharing)
 
