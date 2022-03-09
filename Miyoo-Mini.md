@@ -22,9 +22,10 @@ Download | Guides | Dev / Port by
 
 Download | Dev / Port by
 :------: | :------:
-[DinguxCommander](https://github.com/shauninman/DinguxCommander/tree/union-miyoomini) | [shauninman](https://github.com/shauninman)
-[SDL 2048](https://github.com/MiyooMini/sdl2048/releases/latest) | [miyoo](https://github.com/MiyooMini)
-[SDL Pal](https://github.com/MiyooMini/sdlpal/releases/latest) | [miyoo](https://github.com/MiyooMini)
+[GMU Music Player](https://github.com/TechDevangelist/gmu/releases/latest) | [TechDevangelist](https://github.com/TechDevangelist/gmu)
+[DinguxCommander](https://github.com/shauninman/DinguxCommander/tree/union-miyoomini) | [shauninman](https://github.com/shauninman/DinguxCommander)
+[SDL 2048](https://github.com/MiyooMini/sdl2048/releases/latest) | [miyoo](https://github.com/MiyooMini/sdl2048)
+[SDL Pal](https://github.com/MiyooMini/sdlpal/releases/latest) | [miyoo](https://github.com/MiyooMini/sdlpal)
 
 ## Others
 
