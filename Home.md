@@ -9,10 +9,14 @@
 	</tr>
 	<tr>
 		<td align="center">
-			<img src="https://user-images.githubusercontent.com/16083854/146627105-eba89507-d1f6-480b-9a4b-36e06b4c1a92.png">
+			<a href="https://github.com/TriForceX/MiyooCFW/wiki/Custom-Firmware-Setup">
+				<img src="https://user-images.githubusercontent.com/16083854/146627105-eba89507-d1f6-480b-9a4b-36e06b4c1a92.png">
+			</a>
 		</td>
 		<td align="center">
-			<img src="https://user-images.githubusercontent.com/16083854/146627025-265041b6-b63e-4156-9979-723ecd7cb2c1.png">
+			<a href="https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-Mini">
+				<img src="https://user-images.githubusercontent.com/16083854/146627025-265041b6-b63e-4156-9979-723ecd7cb2c1.png">
+			</a>
 		</td>
 	</tr>
 	<tr>
