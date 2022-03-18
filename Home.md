@@ -44,3 +44,4 @@
 ## Others
 - XYC Q8 (Pending...)
 - Sup M3 (Pending...)
+- FC3000 (Pending...)
