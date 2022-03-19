@@ -24,6 +24,11 @@ For fullscreen scaling in **QuikNES** core, set:
 * Main Menu - Setting - Video - Scaling -Integar Scale: OFF / Keep Aspect: OFF / Crop Overscan: OFF
 * Quick Menu - Options - Aspect Ratio: 4:3 / Show Horizontal Overscan: ON/ Show Vertical Overscan: ON
 
+Show Vertical Overscan: ON (for correct pixels scaling) ; OFF (for accurate aspect ratio) 
+with this setting ON most of games will look squashed and have black bar at the bottom
+on the other hand OFF will blurr some of pixelization
+
+
 To save the configuration of a core
 * Main Menu - Configuration File - Save New Configuration
 
