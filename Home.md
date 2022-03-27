@@ -38,8 +38,8 @@
 
 ## Miyoo 2nd Gen
 - Miyoo Mini
-- Miyoo Max / Pocket Go v2 (Not supported)
-- Pocket Go S30 (Not supported)
+- Miyoo Max / Pocket Go v2 (Supported by Rogue CFW)
+- Pocket Go S30 (Supported by Simple30 CFW, Ruka CFW)
 
 ## Others
 - XYC Q8 (Pending...)
