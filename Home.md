@@ -38,7 +38,7 @@
 
 ## Miyoo 2nd Gen
 - Miyoo Mini
-- Miyoo Max / Pocket Go v2 (Supported by Rogue CFW)
+- Miyoo Max / Pocket Go v2 (Supported by [Rogue CFW](https://github.com/Ninoh-FOX/POCKETGO2_ROGUE_CFW))
 - Pocket Go S30 (Supported by Simple30 CFW, Ruka CFW)
 
 ## Others
