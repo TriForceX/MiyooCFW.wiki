@@ -73,8 +73,8 @@ When successful, you'll be greeted with an old-type, Windows-like blue/system sc
 
 1. SD card of 8GB or more
 2. Lastest Community CFW v1.3.3 Image
-   - PocketGo / PowKiddy Q20 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=PocketGo_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/10OCtfmnWlH9Tm0oavRdDWwKF8lATII6M/view?usp=sharing))
-   - PowKiddy Q90-V90 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=PowKiddy_Q90_V90_Only_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/1OA7HOzYT0Q7xda5PwU99KkCO4HQTskPm/view?usp=sharing))
+   - PocketGo / PowKiddy Q20 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/pocketgo-cfw-v1.3.3.7z))
+   - PowKiddy Q90-V90 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/powkiddy-q90-v90-cfw-v1.3.3.7z))
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install Win32DiskImager [(Download)](https://win32diskimager.org)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -108,8 +108,8 @@ When successful, you'll be greeted with an old-type, Windows-like blue/system sc
 
 1. 8기가 이상의 SD카드
 2. 최신 Community CFW v1.3.3 이미지
-   - PocketGo / PowKiddy Q20 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=PocketGo_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/10OCtfmnWlH9Tm0oavRdDWwKF8lATII6M/view?usp=sharing))
-   - PowKiddy Q90-V90 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=PowKiddy_Q90_V90_Only_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/1OA7HOzYT0Q7xda5PwU99KkCO4HQTskPm/view?usp=sharing))
+   - PocketGo / PowKiddy Q20 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/pocketgo-cfw-v1.3.3.7z))
+   - PowKiddy Q90-V90 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/powkiddy-q90-v90-cfw-v1.3.3.7z))
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://win32diskimager.org)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
@@ -145,8 +145,8 @@ When successful, you'll be greeted with an old-type, Windows-like blue/system sc
 
 1. SD card of 8GB or more
 2. Lastest Community CFW v1.3.3 Image
-   - BittBoy rev3 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=Bittboy_v3_Only_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/1cXi2TMXqlJg0ncjrAx2XeAJFMjcu5HiO/view?usp=sharing))
-   - BittBoy rev3.5 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=Bittboy_v3.5_Only_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/17afuHhnDiYn9Lg4sQOsnhlkb5XCajLv3/view?usp=sharing))
+   - BittBoy rev3 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/bittboy-v3-cfw-v1.3.3.7z))
+   - BittBoy rev3.5 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/bittboy-v3.5-cfw-v1.3.3.7z))
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install win32diskimager [(Download)](https://win32diskimager.org)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -180,8 +180,8 @@ When successful, you'll be greeted with an old-type, Windows-like blue/system sc
 
 1. 8기가 이상의 SD카드
 2. 최신 Community CFW v1.3.3 이미지
-   - BittBoy rev3 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=Bittboy_v3_Only_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/1cXi2TMXqlJg0ncjrAx2XeAJFMjcu5HiO/view?usp=sharing))
-   - BittBoy rev3.5 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=Bittboy_v3.5_Only_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/17afuHhnDiYn9Lg4sQOsnhlkb5XCajLv3/view?usp=sharing))
+   - BittBoy rev3 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/bittboy-v3-cfw-v1.3.3.7z))
+   - BittBoy rev3.5 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/bittboy-v3.5-cfw-v1.3.3.7z))
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://win32diskimager.org)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
@@ -216,7 +216,7 @@ When successful, you'll be greeted with an old-type, Windows-like blue/system sc
 ## 1) Materials
 
 1. SD card of 8GB or more
-2. Lastest Community CFW v1.3.3 Image (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=Bittboy_v2_v2.5_Only_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/1KOnFfri-fLUXhhLbhOtyN0fLgpAWtNy-/view?usp=sharing))
+2. Lastest Community CFW v1.3.3 Image ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/bittboy-v2-v2.5-cfw-v1.3.3.7z))
 3. Install Partition Wizard [(Download)](https://www.partitionwizard.com/download.html)
 4. Install win32diskimager [(Download)](https://win32diskimager.org)
 5. Install 7zip [(Download)](https://www.7-zip.org/download.html)
@@ -249,7 +249,7 @@ When successful, you'll be greeted with an old-type, Windows-like blue/system sc
 ## 1) 준비물
 
 1. 8기가 이상의 SD카드
-2. 최신 Community CFW v1.3.3 이미지 (Download: [NextCloud](https://nc.home.nfriedly.com/s/zc3N9T7Q7828XiH/download?path=%2F&files=Bittboy_v2_v2.5_Only_CFW_v1.3.3_04-10-20.img.7z) | [GDrive](https://drive.google.com/file/d/1KOnFfri-fLUXhhLbhOtyN0fLgpAWtNy-/view?usp=sharing))
+2. 최신 Community CFW v1.3.3 이미지 ([Download](https://github.com/TriForceX/MiyooCFW/releases/download/1.3.3/bittboy-v2-v2.5-cfw-v1.3.3.7z))
 3. Partition Wizard [(다운로드)](https://www.partitionwizard.com/download.html)
 4. Win32diskimager [(다운로드)](https://win32diskimager.org)
 5. 7zip [(다운로드)](https://www.7-zip.org/download.html)
