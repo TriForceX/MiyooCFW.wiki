@@ -14,6 +14,9 @@ The recommended configuration is:
 * Main Menu - Settings - Video - Video Threading: Off
 * Main Menu - Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)
 
+For Frameskip options to work (eg. PCSX, gpSP, MAME, snes9x cores), set back audio rate to default 32kHz and choose alsa audio driver.
+Main Menu -> Settings -> Audio -> Output -> Audio: alsa
+
 For **QuickNES** core add
 * Main Menu - Settings - Video - Scaling - Integer Scale: on
 * Main Menu - Settings - Video - Image Interpolation - Nearest Neighbor
@@ -27,7 +30,6 @@ For fullscreen scaling in **QuikNES** core, set:
 Show Vertical Overscan: ON (for correct pixels scaling) ; OFF (for accurate aspect ratio) 
 with this setting ON most of games will look squashed and have black bar at the bottom
 on the other hand OFF will blurr some of pixelization
-
 
 To save the configuration of a core
 * Main Menu - Configuration File - Save New Configuration
