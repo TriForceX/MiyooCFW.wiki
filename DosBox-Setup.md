@@ -36,3 +36,5 @@ Reset           R                   RCTRL
 - Place the new game folder within '\roms\PC\DOS'
 - Edit '\roms\PC\DOS\LAUNCHBX\LAUNCHBX.TXT' to add the new game to the LaunchBox menu
   - See example file 'LAUNCHBX - Example.TXT' in the same location
+
+**You can see some other detailed info on [this thread](https://github.com/TriForceX/MiyooCFW/discussions/268)***
