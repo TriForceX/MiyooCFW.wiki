@@ -37,4 +37,4 @@ Reset           R                   RCTRL
 - Edit '\roms\PC\DOS\LAUNCHBX\LAUNCHBX.TXT' to add the new game to the LaunchBox menu
   - See example file 'LAUNCHBX - Example.TXT' in the same location
 
-**You can see some other detailed info on [this thread](https://github.com/TriForceX/MiyooCFW/discussions/268)**
+**You can find an alternative setup for DOSBox on Miyoo and see some further information on setting up MS-DOS software in [this thread](https://github.com/TriForceX/MiyooCFW/discussions/268).**
