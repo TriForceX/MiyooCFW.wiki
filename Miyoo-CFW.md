@@ -28,7 +28,7 @@ Brightness Down | R + &larr; | Reset + &larr;
 Volume Up | R + &uarr; | Reset + &uarr;
 Volume Down | R + &darr; | Reset + &darr;
 Screenshot | R + Start | Reset + Start 
-Quick Shutdown | Hold R + Select | Hold Reset + Select (Also + L or R)
+Quick Shutdown | R + Select | Reset + Select (Also + L or R)
 Simulated L1 | R + B |
 Simulated R1 | R + A |
 Simulated L2 | R + TB | Reset + L1
