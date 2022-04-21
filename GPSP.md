@@ -1,8 +1,6 @@
 # GPSP Game Boy Advance Emulator
 
-Game compatibility list by **Rich#9212**
-
-**Note:** This list may not be 100% accurate, some games may crash at certain point, if you have an update for this list tell us on our _Discord_ server [here](https://discord.gznetwork.com).
+**Note:** This list may not be 100% accurate, some games may crash at certain point, if you have an update for this list tell us on our _Discord_ server [here](https://discord.gznetwork.com) or in [this thread](https://github.com/TriForceX/MiyooCFW/issues/314).
 
 | Games                                                                  | Performance | Notes                                                                                                                                       |
 |------------------------------------------------------------------------|-------------|---------------------------------------------------------------------------------------------------------------------------------------------|
@@ -23,5 +21,4 @@ Game compatibility list by **Rich#9212**
 | Banjo-Kazooie - Grunty's Revenge                                      | Good        | Crashes after the title screen                                                                                                      |
 | Castlevania - Harmony of Dissonance                                   | Good        | Crashes in the final battle against Dracula                                                                                                     |
 | Batman Begins                                                         | Good        | Crashes just after the fire scene on the first level                                                                                                      |
-| Teen Titans                                                           | Good        | Has graphical rendering issues right at the start (in the intro and game menu)                                                                               
-| 
+| Teen Titans                                                           | Good        | Has graphical rendering issues right at the start (in the intro and game menu)
