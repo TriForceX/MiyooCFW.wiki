@@ -35,7 +35,7 @@ Download | Description
 [Language Pack](https://github.com/MiyooMini/language-pack) | Community updates for firmware translation files 
 
 ## Firmware Update Guide
-**Important Note:** Check the official site before update, sometimes there are extra steps or notes.
+**Important Note:** Check the official site before update, sometimes there are extra steps or additional notes.
 
 ![miyoo-mini-upgrade](https://user-images.githubusercontent.com/16083854/157445688-7f650b58-12ac-42e0-99cd-620a434f1058.jpg)
 
