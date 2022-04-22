@@ -35,6 +35,8 @@ Download | Description
 [Language Pack](https://github.com/MiyooMini/language-pack) | Community updates for firmware translation files 
 
 ## Firmware Update Guide
+**Important Note:** Check the official site before update, sometimes there are extra steps or notes.
+
 ![miyoo-mini-upgrade](https://user-images.githubusercontent.com/16083854/157445688-7f650b58-12ac-42e0-99cd-620a434f1058.jpg)
 
 <details><summary>Show Alternative Guide (Written)</summary><br>
@@ -70,6 +72,27 @@ copy the firmware files to TF card immediately after upgrading the machine do no
 <details><summary>Change log</summary>
 
 ```
+v1.6 - 2022-04-19
+1. Fix the ticking sound when entering and leaving the game
+2. Optimize the battery level icon and charging animation
+3. Repair idle mode wake-up freeze and key failure problems
+4. Fix TF error reporting problem
+5. Open UI font large display option or open font size customization
+6. Open theme and background music options
+7. Disable R2.L2 in non-game interface
+
+TF card emulator update:
+1. Fix the problem that more than 20 games in the collection are stuck
+2. After repairing the non-full screen game screen, the loaded ra menu screen appears
+3. Fix the automatic frame skipping image, the screen will be enlarged and the screen will flicker
+4. Correct the mask, screen display function
+5. Correct the custom ratio of ra kernel
+6. Fix the flashback when changing the filter
+7. Open ra32.ss file advanced options
+8. Add native ps simulator to add support for chd format
+9. Fix the problem of screen rotation in the kernel
+10. Change the game list and preview mode
+
 v1.5 - 2022-01-08
 ----------
 1. Firmware modification Move the UI main program, language, sound effects, and skin to the TF card directory.
