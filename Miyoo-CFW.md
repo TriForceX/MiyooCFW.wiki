@@ -48,10 +48,11 @@ If the console hotkeys for brightness doesn't work for some reason, you can try 
  
 ### Screen timeout/sleep mode
 This only applies while in the main menu:
-- Pressing the Reset button will put the device into sleep/suspend mode
-- The default screen timeout is 90 seconds, after this the screen will go black. Press 'R' (Reset) to wake it up
+- Pressing the R/Reset button will put the device into sleep/suspend mode
+  - Press R/Reset again to wake it up
+- The default screen timeout is 90 seconds, after this the screen will go black (the device will go to sleep)
 - The default power timeout is 10 minutes, after the console has been idle for 10 minutes it will perform a soft shutdown
-  - Once this has occurred, you must flick the power switch off and back on to wake the Bittboy
+  - Once this has occurred, you must flick the power switch off and back on to wake the device
 
 ### Alternative to access the "main" partition on Windows 7 or 8
 <a href="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"><img src="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"></a>
