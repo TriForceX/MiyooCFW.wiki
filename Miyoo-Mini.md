@@ -10,6 +10,16 @@
 - Update Guide [(View)](https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-Mini#firmware-update-guide)
 - Miyoo Mini SDK [(Download)](https://github.com/MiyooMini)
 
+## Console Specs
+- Sigmastar SSD202D Dual Core Cortex-A7 1.2GHz [(Data Sheet)](https://github.com/linux-chenxing/linux-chenxing.org/blob/master/infinity2/SSD202D_pb_S_v01.pdf)
+- 128MB DDR3 RAM
+- 16MB ROM (SPI)
+- 32GB TF Card storage (up to 128GB)
+- 2.8 inch IPS screen 640x480
+- Weight 110g
+- 3.7V 1900mAh 5V/1A Battery
+- USB-C Charge only
+
 ## Custom Packages
 
 Download | Guides | Dev / Port by
@@ -140,16 +150,6 @@ v1.2 - 2021-12-11
 ```
 
 </details>
-
-## Console Specs
-- Sigmastar SSD202D Dual Core Cortex-A7 1.2GHz [(Data Sheet)](https://github.com/linux-chenxing/linux-chenxing.org/blob/master/infinity2/SSD202D_pb_S_v01.pdf)
-- 128MB DDR3 RAM
-- 16MB ROM (SPI)
-- 32GB TF Card storage (up to 128GB)
-- 2.8 inch IPS screen 640x480
-- Weight 110g
-- 3.7V 1900mAh 5V/1A Battery
-- USB-C Charge only
 
 ## Developer Resources
 The next stuff is some developer logs and useful info. To access the required tools to build apps click [here](https://github.com/MiyooMini)
