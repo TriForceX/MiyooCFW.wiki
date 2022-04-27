@@ -1,6 +1,5 @@
 ## Miyoo Mini
 - [Overview](Miyoo-Mini)
-- [Stock Firmware](Miyoo-Mini#stock-firmware)
 - [Firmware Update Guide](Miyoo-Mini#firmware-update-guide)
 - [Custom Packages and Apps](Miyoo-Mini#custom-packages)
 - [Developer Resources](Miyoo-Mini#developer-resources)
