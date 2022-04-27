@@ -17,7 +17,7 @@
 - 32GB TF Card storage (up to 128GB)
 - 2.8 inch IPS screen 640x480
 - Weight 110g
-- 3.7V 1900mAh 5V/1A Battery
+- 3.7V 1900mAh (v1) 2000mAh(v2) 5V/1A Battery
 - USB-C Charge only
 
 ## Custom Packages
