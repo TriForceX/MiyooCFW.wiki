@@ -582,7 +582,17 @@ Environment size: 913/4092 bytes
 
 <details><summary>PCB Pictures</summary>
 
-![miyoo-pcb-back](https://user-images.githubusercontent.com/16083854/146660924-415d9776-61ef-43d5-8137-b0476ad452a4.jpg)
-![miyoo-pcb-front](https://user-images.githubusercontent.com/16083854/146660926-f6a587cd-46e7-4867-9f78-4203075395b2.jpg)
+Thanks to Rhith08#0737
+![miyoo-pcb](https://i.imgur.com/vhWpPWw.jpeg)
+![miyoo-pcb](https://i.imgur.com/8BugRdc.jpeg)
+![miyoo-pcb](https://i.imgur.com/UY9NTEp.jpeg)
+![miyoo-pcb](https://i.imgur.com/m0GSf4J.jpeg)
+![miyoo-pcb](https://i.imgur.com/onNoe3G.jpeg)
+![miyoo-pcb](https://i.imgur.com/dv2Kj8J.jpeg)
+![miyoo-pcb](https://i.imgur.com/f0dTpgt.jpeg)
+![miyoo-pcb](https://i.imgur.com/Gee9HwO.jpeg)
+![miyoo-pcb](https://i.imgur.com/VywmN3J.jpeg)
+![miyoo-pcb](https://i.imgur.com/RBiSDaz.jpeg)
+![miyoo-pcb](https://i.imgur.com/GoRMod2.jpeg)
 
 </details>
