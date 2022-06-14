@@ -1,8 +1,8 @@
-### Most of my MAME ROMs don't work in MAME4All:
+**Most of my MAME ROMs don't work in MAME4All:**
 
 MAME4All uses a much older version of MAME. The ROMs need to be from the **MAME 2000 / MAME 0.37b5** romset.
 
-### Missing sounds:
+**Missing sounds:**
 
 For anyone noticing that there are some sounds missing from some classic arcade games, it's because MAME can't produce those sounds via emulation, so it needs these sound file packages for the sound to work:
 
