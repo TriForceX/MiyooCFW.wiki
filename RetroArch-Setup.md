@@ -10,12 +10,18 @@ You can use this repository https://github.com/Abdess/retroarch_system
 ### Configuration
 The recommended configuration is:
 * Main Menu - Settings - User Interface - Show Advanced Settings: Enabled
+
+**with ``alsa`` audio  output (by default):**
+* Main Menu - Settings - Audio - Resampler - Audio Resampler: nearest / Resampler Quality: Minimum / Output speed (Hz): 32000
+
+**with ``sdl`` audio output:**
 * Main Menu - Settings - Audio - Resampler - Audio Resampler: sync / Resampler Quality: Minimum / Output speed (Hz): 22000
+
+**for video output:**
 * Main Menu - Settings - Video - Video Threading: Off
 * Main Menu - Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)
 
-For Frameskip options to work (eg. PCSX, gpSP, MAME, snes9x cores), set back audio rate to default 32kHz and choose alsa audio driver.
-Main Menu -> Settings -> Audio -> Output -> Audio: alsa
+For Frameskip options to work (eg. PCSX, gpSP, MAME, snes9x cores), you must use default ``alsa`` audio driver.
 
 For **QuickNES** core add
 * Main Menu - Settings - Video - Scaling - Integer Scale: on
@@ -30,6 +36,10 @@ For fullscreen scaling in **QuikNES** core, set:
 Show Vertical Overscan: ON (for correct pixels scaling) ; OFF (for accurate aspect ratio) 
 with this setting ON most of games will look squashed and have black bar at the bottom
 on the other hand OFF will blurr some of pixelization
+
+For **gpSP** core add
+* Main Menu - Settings - Video - Video Filter - Upscale_240x160-320x240.filt **(for bilinear effect)**
+* Main Menu - Settings - Video - Video Filter - Upscale_240x160-320x240-mix.filt **(for improved readability)**
 
 To save the configuration of a core
 * Main Menu - Configuration File - Save New Configuration
