@@ -14,7 +14,6 @@ The next list are some features _(pros/cons)_ of this emulator.
 - Can't preview Save/Load States
 - Can't preview Borders, Filters, Palettes
 - Stereo is supported but broken, out of sync
-- Voice Samples not supported, missing
 - No Bilinear Filtering
 - No Cheats
 - Simulated Ghosting can't be set per device
