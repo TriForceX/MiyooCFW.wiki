@@ -39,7 +39,7 @@ Now grab the content of that folder inside and put it in /opt/miyoo/.
 
 (Note that the contents of /opt are usually not writable by normal users, so you may need to become administrator/root.)
 
-The easiest way is doing this step is via the terminal:
+The easiest way of doing this step is via the terminal:
 
 ```
 sudo mv /opt/miyoo/toolchain/output/host/* /opt/miyoo/
