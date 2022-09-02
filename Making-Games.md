@@ -50,7 +50,7 @@ Create a folder for your project with your game's source code and create a makef
 Here's the one that crait used for the Midnight Wild game:
 
 ```
-CHAINPREFIX= /opt/bittboy-toolchain/
+CHAINPREFIX= /opt/miyoo/
 CROSS_COMPILE=$(CHAINPREFIX)/bin/arm-buildroot-linux-musleabi-
 
 CC = $(CROSS_COMPILE)gcc
