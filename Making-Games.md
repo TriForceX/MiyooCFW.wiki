@@ -37,7 +37,7 @@ Warning : this can take a long time ! (a few hours depending on your machine)
 Once compiling buildroot is done, go to the "output" folder and then inside of that, go to the "host" folder.
 Now grab the content of that folder inside and put it in /opt/miyoo/.
 
-(Note that /opt is usually not writable by normal users so you may need to become root.)
+(Note that the contents of /opt are usually not writable by normal users, so you may need to become administrator/root.)
 
 The easiest way is doing this via the terminal:
 
