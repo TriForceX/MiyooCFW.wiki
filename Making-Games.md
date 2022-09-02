@@ -35,9 +35,15 @@ Warning : this can take a long time ! (a few hours depending on your machine)
 ## Step 3
 
 Once compiling buildroot is done, go to the "output" folder and then inside of that, go to the "host" folder.
-Now grab the content of that folder inside and put it in /opt/bittboy-toolchain/.
+Now grab the content of that folder inside and put it in /opt/miyoo/.
 
 Note that /opt is usually not writable by normal users so you may need to become root, create the folder and copy it inside.
+
+The easiest way is doing this via the terminal:
+
+```
+sudo mv /opt/miyoo/toolchain/output/host/* /opt/miyoo/
+```
 
 ## Step 4
 Create a folder for your project with your game's source code and create a makefile for it.
