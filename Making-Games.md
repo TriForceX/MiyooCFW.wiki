@@ -46,7 +46,7 @@ sudo mv /opt/miyoo/toolchain/output/host/* /opt/miyoo/
 ```
 
 ## Step 4
-Create a folder for your project with your game's source code and create a makefile for it.
+Create a folder for your project with your game's source code and create a "Makefile" for it.
 Here's the one that crait used for the Midnight Wild game:
 
 ```
