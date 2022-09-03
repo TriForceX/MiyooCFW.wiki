@@ -14,10 +14,9 @@ I'm using Void linux on my machine myself so most linux distributions should wor
 The BittBoy uses a custom firmware based around buildroot and Linux.
 To compile programs for it, we'll need to get buildroot in order to cross-compile programs for the Bittboy/PocketGo.
 
-There are no up-to-date prebuilt binaries for the toolchain/SDK so is recommended to compile from source.
-<!-- Anyways if you want to download a pre-compiled working toolchain you can get it from [here](https://drive.google.com/file/d/1Zp6elbB3r4Hq7G7FKXNtBZMTz0H93RiY/view?usp=sharing). -->
+For downloadable pre-built packages/binaries of the toolchain/SDK [see here](https://github.com/MiyooCFW/toolchain/releases).
 
-If you want to make your own, be sure you have the following dependencies:
+If you wish to compile the toolchain/SDK from source, be sure you have the following dependencies:
 `bison`, `make`, `gcc`.
 You will also need at least 10GB of free space before you can proceed.
 Run the following commands in the terminal :
