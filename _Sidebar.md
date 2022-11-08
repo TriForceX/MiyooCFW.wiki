@@ -1,10 +1,4 @@
-## Miyoo Mini
-- [Overview](Miyoo-Mini)
-- [Firmware Update Guide](Miyoo-Mini#firmware-update-guide)
-- [Custom Packages and Apps](Miyoo-Mini#custom-packages)
-- [Developer Resources](Miyoo-Mini#developer-resources)
-
-## Miyoo CFW
+## Miyoo CFW (1st gen)
 - [Overview](Miyoo-CFW)
 - [[Custom Firmware Setup]]
 - [[Build Source]]
@@ -39,3 +33,9 @@
 - [[Ghost Key Fix]]
 - [[Shoulder Buttons]]
 - [[Improve Directional Pad]]
+
+## Miyoo Mini (2nd gen)
+- [Overview](Miyoo-Mini)
+- [Firmware Update Guide](Miyoo-Mini#firmware-update-guide)
+- [Custom Packages and Apps](Miyoo-Mini#custom-packages)
+- [Developer Resources](Miyoo-Mini#developer-resources)
