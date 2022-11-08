@@ -1,4 +1,4 @@
-## Miyoo CFW (1st gen)
+## Miyoo CFW (1st Gen)
 - [Overview](Miyoo-CFW)
 - [[Custom Firmware Setup]]
 - [[Build Source]]
@@ -34,7 +34,7 @@
 - [[Shoulder Buttons]]
 - [[Improve Directional Pad]]
 
-## Miyoo Mini (2nd gen)
+## Miyoo Mini (2nd Gen)
 - [Overview](Miyoo-Mini)
 - [Firmware Update Guide](Miyoo-Mini#firmware-update-guide)
 - [Custom Packages and Apps](Miyoo-Mini#custom-packages)
