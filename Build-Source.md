@@ -17,7 +17,7 @@
 - Boot from SPI Flash
   - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- licheepi_nano_spiflash_defconfig && make ARCH=arm
 - Boot from SDCard
-  - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- licheepi_nano_defconfig && make ARCH=arm
+  - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- miyoo_defconfig && make ARCH=arm
   
 ## Build Kernel (4bit sdcard - Hardware rev2 and later)
 - vim arch/arm/boot/dts/suniv-f1c500s-miyoo.dts +55
