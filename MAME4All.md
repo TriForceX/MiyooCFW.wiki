@@ -12,6 +12,6 @@ https://samples.mameworld.info/
 
 These ZIP files are complementary to the ROMs, and need to be placed in "emus/mame4all/samples/". After that the full audio for these games will work.
 
-**Bypassing legal/copyright message:**
+**Bypassing the legal/copyright message:**
 
 The first time you load a game, at the legal message, press Left and Right on the D-pad to confirm (to "type OK"). You only need to do this once.
