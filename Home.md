@@ -42,6 +42,6 @@
 - Pocket Go S30 (Supported by Simple30 CFW, Ruka CFW)
 
 ## Others
-- XYC Q8 (Pending...)
-- Sup M3 (Pending...)
+- XYC Q8 (On Development)
+- Sup M3 (On Development)
 - FC3000 (Pending...)
