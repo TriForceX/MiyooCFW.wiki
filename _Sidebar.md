@@ -37,5 +37,5 @@
 ## Miyoo Mini (2nd Gen)
 - [Overview](Miyoo-Mini)
 - [Firmware Update Guide](Miyoo-Mini#firmware-update-guide)
-- [Custom Packages and Apps](Miyoo-Mini#custom-packages)
+- [Custom OS and Apps](Miyoo-Mini#custom-os)
 - [Developer Resources](Miyoo-Mini#developer-resources)
