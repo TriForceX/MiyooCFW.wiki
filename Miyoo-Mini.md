@@ -20,11 +20,12 @@
 - 3.7V 1900mAh (v1) 2000mAh(v2) 5V/1A Battery
 - USB-C Charge only
 
-## Custom Packages
+## Custom OS
 
 Download | Guides | Dev / Port by
 :------: | :------: | :------:
 [Onion OS](https://github.com/OnionUI/Onion/releases/latest) | [Wiki](https://github.com/OnionUI/Onion/wiki) | [Onion Team](https://github.com/OnionUI)
+[Koriki](https://github.com/Rparadise-Team/Koriki) | [Wiki](https://github.com/Rparadise-Team/Koriki/wiki) | [Rparadise Team](https://github.com/Rparadise-Team)
 [Mini UI](https://github.com/shauninman/MiniUI/releases/latest) | [Readme](https://github.com/shauninman/MiniUI/tree/main/skeleton) | [shauninman](https://github.com/shauninman/MiniUI)
 [Taki SD Card](https://github.com/Takiiiiiiii/Miyoo-Mini) | [Wiki](https://github.com/Takiiiiiiii/Miyoo-Mini/wiki) | [Takiiiiiiii](https://github.com/Takiiiiiiii/Miyoo-Mini)
 [Better SD Card](https://github.com/nicosensei/miyoo-mini-better-sd-card/releases/latest) | [Wiki](https://github.com/nicosensei/miyoo-mini-better-sd-card/wiki) | [nicosensei](https://github.com/nicosensei/miyoo-mini-better-sd-card)
