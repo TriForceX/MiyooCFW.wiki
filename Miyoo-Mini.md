@@ -85,6 +85,7 @@ copy the firmware files to TF card immediately after upgrading the machine do no
 
 ```
 v1.6 - 2022-04-19
+----------
 1. Fix the ticking sound when entering and leaving the game
 2. Optimize the battery level icon and charging animation
 3. Repair idle mode wake-up freeze and key failure problems
