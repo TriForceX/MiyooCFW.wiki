@@ -1,4 +1,4 @@
-**Most of my MAME ROMs don't work in MAME4All:**
+**If MAME ROMs don't work in MAME4All**
 
 MAME4All uses a much older version of MAME. The ROMs need to be from the **MAME 2000 / MAME 0.37b5** romset.
 
