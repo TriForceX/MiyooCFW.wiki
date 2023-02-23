@@ -1,11 +1,11 @@
 <div align="center">
-	<img src="https://user-images.githubusercontent.com/16083854/146627334-6ecc3d84-b569-4365-b01d-efdae21f79d7.png">
-</div>
+
+![miyoo-cfw](https://user-images.githubusercontent.com/16083854/146627334-6ecc3d84-b569-4365-b01d-efdae21f79d7.png)
 
 ---
 
-<div align="center">
-	<img src="https://user-images.githubusercontent.com/16083854/221025376-b4442f4d-3316-4067-845d-9e258e016297.png">
+![miyoo-consoles](https://user-images.githubusercontent.com/16083854/221029395-26b04557-dccf-40bd-a059-b9928553ee4f.png)
+
 </div>
 
 ## Miyoo Consoles
