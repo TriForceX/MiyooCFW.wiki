@@ -33,6 +33,3 @@
 - [[Ghost Key Fix]]
 - [[Shoulder Buttons]]
 - [[Improve Directional Pad]]
-
-## Others
-- [Miyoo Mini](Miyoo-Mini)
