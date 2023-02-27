@@ -1,6 +1,24 @@
 # How to build your own games
 This is an small guide to start making games for Bittboy/PocketGo (not for beginners). Thanks to **crait** for this guide and **gameblabla** for his updates.
 
+## SDL 1.2 keys (MiyooCFW 2.0.0 & above)
+Physical button bindings for Miyoo 1'st gen consoles (Bittboy's in round brackets)
+
+Button | SDLKey 
+:-----: | :-----: 
+A (TA) | SDLK_LALT
+B (A) | SDLK_LCTRL
+X (TB) | SDLK_LSHIFT 
+Y (B)| SDLK_SPACE
+R1 | SDLK_BACKSPACE 
+L1 | SDLK_TAB
+L2 | SDLK_PAGEUP
+R2 | SDLK_PAGEDOWN
+L3 | SDLK_RALT
+R3 | SDLK_RSHIFT
+
+To check correctness of this table use [I/O tester](https://drive.google.com/file/d/1N_Q-DVemLcpiRKEhNXRbLNCLzEfXbQGK/view?usp=sharing) on your handheld.
+
 ## Step 1
 
 Since we're working with Linux-based devices, you're going to need to run a Linux distribution.
@@ -93,4 +111,4 @@ Build your software with "make" in the terminal and you should be good to go!
 
 Do you want to find a good example of some source code for the BittBoy? Check out pingflood's IOTester: https://github.com/pingflood/iotester
 
-If you want more support or questions join our **Discord** chat server [here](https://discord.me/retrogamehandhelds)
+If you want more support or questions join our **Discord** chat server [here](https://discord.gznetwork.com/)
