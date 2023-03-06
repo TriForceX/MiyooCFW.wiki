@@ -1,5 +1,7 @@
 <div align="center">
-<p><img src="https://user-images.githubusercontent.com/16083854/146627105-eba89507-d1f6-480b-9a4b-36e06b4c1a92.png"></p>
+
+![miyoo-consoles](https://user-images.githubusercontent.com/16083854/221029395-26b04557-dccf-40bd-a059-b9928553ee4f.png)
+
 </div>
 <table align="center"><tr><th>
 Miyoo Custom Firmware
