@@ -10,12 +10,18 @@ A (TA) | SDLK_LALT
 B (A) | SDLK_LCTRL
 X (TB) | SDLK_LSHIFT 
 Y (B)| SDLK_SPACE
-R1 | SDLK_BACKSPACE 
 L1 | SDLK_TAB
+R1 | SDLK_BACKSPACE 
 L2 | SDLK_PAGEUP
 R2 | SDLK_PAGEDOWN
 L3 | SDLK_RALT
 R3 | SDLK_RSHIFT
+RESET | SDLK_RCTRL
+START | SDLK_RETURN
+SELECT | SDLK_ESCAPE
+UP/DOWN | SDLK_UP/DOWN
+LEFT/RIGHT | SDLK_LEFT/RIGHT
+
 
 To check correctness of this table use [I/O tester](https://drive.google.com/file/d/1N_Q-DVemLcpiRKEhNXRbLNCLzEfXbQGK/view?usp=sharing) on your handheld.
 
