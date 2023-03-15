@@ -1,6 +1,6 @@
 # GPSP Game Boy Advance Emulator
 
-**Note:** This list may not be 100% accurate, some games may crash at certain point, if you have an update for this list tell us on our _Discord_ server [here](https://discord.gznetwork.com) or in [this thread](https://github.com/TriForceX/MiyooCFW/issues/314).
+**Note:** This list may not be 100% accurate, some games may crash at certain point, if you have an update for this list tell us on our _Discord_ server [here](https://discord.gznetwork.com) or in [this thread](https://github.com/TriForceX/MiyooCFW/discussions/482).
 
 | Games                                                                  | Performance | Notes                                                                                                                                       |
 |------------------------------------------------------------------------|-------------|---------------------------------------------------------------------------------------------------------------------------------------------|
