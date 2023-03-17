@@ -37,8 +37,8 @@ Simulated L1 | R + B |
 Simulated R1 | R + A |
 Simulated L2 | R + TB | Reset + L1 | Rfunction + L1 |  | VOL + L1 | HOME + L1
 Simulated R2 | R + TA | Reset + R1 | Rfunction + R1 |  | VOL + R1 | HOME + R1
-Simulated L3 | | | | Reset + L1 | VOL + Y | HOME + Y
-Simulated R3 | | | Rfunction + Lfunction | Reset + R1 | VOL + X  | HOME + X
+Simulated L3 | | Reset + Y | | Reset + L1 | VOL + Y | HOME + Y
+Simulated R3 | | Reset + X | Rfunction + Lfunction | Reset + R1 | VOL + X  | HOME + X
 
 **NOTES:**  
 - Lfunction is an extra left button on Q20 and "-" button on Q90 (acts as L3 key)
