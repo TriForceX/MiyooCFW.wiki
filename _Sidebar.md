@@ -1,5 +1,6 @@
 ## Miyoo CFW
 - [Overview](Miyoo-CFW)
+- [[Console Hotkeys]]
 - [[Custom Firmware Setup]]
 - [[Build Source]]
 - [[Making Games]]
