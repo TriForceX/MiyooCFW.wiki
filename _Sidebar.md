@@ -4,8 +4,8 @@
 - [[Custom Firmware Setup]]
 - [[Build Source]]
 - [[Making Games]]
-- [Bug Reporting](https://github.com/TriForceX/NewBittboyCFW/issues)
-- [Discussions Forums](https://github.com/TriForceX/NewBittboyCFW/discussions)
+- [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
+- [Discussions Forums](https://github.com/TriForceX/MiyooCFW/discussions)
 
 **Applications**
 - [[Emulator Info]]
