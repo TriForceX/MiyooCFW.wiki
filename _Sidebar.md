@@ -1,5 +1,5 @@
 ## Miyoo CFW
-- [Overview](Miyoo-CFW)
+- [Overview](https://github.com/TriForceX/MiyooCFW/wiki)
 - [[Console Hotkeys]]
 - [[Custom Firmware Setup]]
 - [[Build Source]]
