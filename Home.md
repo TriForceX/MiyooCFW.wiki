@@ -11,7 +11,7 @@
 </div>
 
 ## Compatible Consoles
-- New BittBoy (v1, v2, v2.5, v3, v3.5)
+- BittBoy (v1, v2, v2.5, v3, v3.5)
 - Pocket Go
 - PowKiddy Q90
 - PowKiddy V90
@@ -19,7 +19,7 @@
 - XYC Q8
 - Sup M3 (v1, v2)
 
-# Recommendations & Tips
+# Information
 
 ### SD Card
 Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in the package with the console, it can be corrupted easily without reason due its bad quality. We recommend to use the common brands, 2GB minimum and class 10 for faster install process.
