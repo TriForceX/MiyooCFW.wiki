@@ -29,6 +29,8 @@ Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in th
 ### Brightness workaround
 If the console hotkeys for brightness doesn't work for some reason, you can try to edit _(with a text editor)_ and increase the number in the `.backlight.conf` file placed on the **main** partition of your SD card.
 
+---
+
 ### Shutting down the console
 - Not shutting down safely can cause micro SD corruption
 - To safely shut down the console:
@@ -37,6 +39,8 @@ If the console hotkeys for brightness doesn't work for some reason, you can try 
   - Press A to shut down
   - Alternatively you can go to the settings section and use the "Shutdown" icon or use the *Quick Shutdown Hotkey*
   - When the screen turns black, flick the power switch
+
+---
  
 ### Screen timeout/sleep mode
 This only applies while in the main menu:
@@ -45,6 +49,8 @@ This only applies while in the main menu:
 - The default screen timeout is 90 seconds, after this the screen will go black (the device will go to sleep)
 - The default power timeout is 10 minutes, after the console has been idle for 10 minutes it will perform a soft shutdown
   - Once this has occurred, you must flick the power switch off and back on to wake the device
+
+---
 
 ### Alternative to access the "main" partition on Windows 7 or 8
 <a href="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"><img src="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"></a>
