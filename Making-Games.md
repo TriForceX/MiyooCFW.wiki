@@ -23,7 +23,7 @@ UP/DOWN | SDLK_UP/DOWN
 LEFT/RIGHT | SDLK_LEFT/RIGHT
 
 
-To check correctness of this table use [I/O tester](https://drive.google.com/file/d/1N_Q-DVemLcpiRKEhNXRbLNCLzEfXbQGK/view?usp=sharing) on your handheld.
+To check correctness of this table use [I/O tester](https://github.com/Apaczer/iotester/releases/latest) on your handheld.
 
 ## Step 1
 
