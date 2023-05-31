@@ -24,7 +24,7 @@ I was under the impression that Windows only mounted the very last partition whi
 
 2. DO NOT format the card when Windows asks. That will erase your firmware and you’ll have to go download and install it all over again.
 
-3. Download the archive: [switch-pwm-scripts.tgz](https://www.dropbox.com/s/rmq8uinakptpjin/Switch_PWM_Scripts.tgz?dl=1)
+3. Download the archive: [switch-pwm-scripts.tgz](https://drive.google.com/file/d/1w4gffJEUU0QIiTAg5rDvUfUsxO0dzdWJ/view?usp=drive_link)
 
 4. Extract the archive to a new folder (mine is named switch-pwm-scripts).
    ![extract-archive](https://user-images.githubusercontent.com/16083854/62438641-57b2a600-b716-11e9-93e5-7c3d1d034929.png)
