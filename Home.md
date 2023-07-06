@@ -15,9 +15,9 @@
 - Pocket Go
 - PowKiddy Q90
 - PowKiddy V90
-- Powkiddy Q20 Mini
-- XYC Q8
+- PowKiddy Q20 Mini
 - Sup M3 (v1, v2)
+- XYC Q8
 
 # General Information
 
