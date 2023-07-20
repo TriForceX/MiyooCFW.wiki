@@ -6,10 +6,10 @@ Physical button bindings for Miyoo 1'st gen consoles (Bittboy's in round bracket
 
 Button | SDLKey 
 :-----: | :-----: 
-A (TA) | SDLK_LALT
-B (A) | SDLK_LCTRL
-X (TB) | SDLK_LSHIFT 
-Y (B)| SDLK_SPACE
+A (A) | SDLK_LALT
+B (B) | SDLK_LCTRL
+X (TA) | SDLK_LSHIFT 
+Y (TB)| SDLK_SPACE
 L1 | SDLK_TAB
 R1 | SDLK_BACKSPACE 
 L2 | SDLK_PAGEUP
@@ -22,8 +22,16 @@ SELECT | SDLK_ESCAPE
 UP/DOWN | SDLK_UP/DOWN
 LEFT/RIGHT | SDLK_LEFT/RIGHT
 
-
 To check correctness of this table use [I/O tester](https://github.com/Apaczer/iotester/releases/latest) on your handheld.
+
+Below specific mapping of legacy 1.3.3 CFW for Bittboy consoles:
+
+Button | SDLKey 
+:-----: | :-----: 
+A | SDLK_LCTRL
+B | SDLK_SPACE
+TA | SDLK_LALT
+TB | SDLK_LSHIFT 
 
 ## Step 1
 
