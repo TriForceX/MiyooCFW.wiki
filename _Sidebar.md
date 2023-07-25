@@ -15,6 +15,7 @@
 - GameBoy
   - [[GamBatte]]
   - [[OhBoy]]
+- Gameboy Advance
   - [[GPSP]]
 - Arcade
   - [[MAME4All]]
@@ -26,9 +27,13 @@
 **Themes**
 - [[Fontixel]]
 - [[NewComicBook]]
-- [[CoverFlow]]
 
-**Modding**
+**Frontends**
+- [CoverFlow](https://github.com/peterthrees/Coverflow)
+- [SimpleMenu](https://github.com/fgl82/simplemenu)
+- [GMenu2X](https://github.com/MiyooCFW/gmenu2x)
+
+**Modding BittBoy**
 - [[Sound Noise Fix]]
 - [[Light Bleed Fix]]
 - [[Ghost Key Fix]]
