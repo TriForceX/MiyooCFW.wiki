@@ -16,7 +16,7 @@
   - [[GamBatte]]
   - [[OhBoy]]
 - Gameboy Advance
-  - [[GPSP]]
+  - [[gpSP]]
 - Arcade
   - [[MAME4All]]
   - [[GnGeo]]
@@ -25,8 +25,12 @@
   - [[PCSX-ReARMed]]
 
 **Themes**
-- [[Fontixel]]
-- [[NewComicBook]]
+- GMenu2X
+  - [[Fontixel]]
+  - [[NewComicBook]]
+  - [Retro Pixel BR](https://github.com/mrwasterbr/retropixelbr)
+- SimpleMenu
+  - [SimUI](https://github.com/dkodr/SimUI)
 
 **Frontends**
 - [CoverFlow](https://github.com/peterthrees/Coverflow)
