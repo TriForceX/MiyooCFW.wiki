@@ -16,10 +16,13 @@
 - PowKiddy Q90
 - PowKiddy V90
 - PowKiddy Q20 Mini
-- Sup M3 (v1, v2) **[*]**
-- XYC Q8  
+- Sup M3 (v1, v2) <sup>See notes</sup>
+- XYC Q8
 
-**[*]** WARNING:  Only devices with Allwinner ``F1C100S`` or ``F1C500S`` SOC are supported and even these can come with not fully compatible components (e.g. unfamiliar LCD display). There were reports of console revisions with "updated" SOC - ``F1E200``.
+## Untested Consoles
+- Powkiddy X7
+
+**Notes:**  Only devices with Allwinner ``F1C100S`` or ``F1C500S`` SOC are supported and even these can come with not fully compatible components (e.g. unfamiliar LCD display). There were reports of console revisions with "updated" SOC - ``F1E200``.
 # General Information
 
 ### SD Card
