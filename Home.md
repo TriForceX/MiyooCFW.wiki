@@ -22,7 +22,7 @@
 
 **Notes:**  Only devices with Allwinner ``F1C100S`` or ``F1C500S`` SOC are supported and even these can come with not fully compatible components (e.g. unfamiliar LCD display). There were reports of console revisions with "updated" SOC - ``F1E200``.
 
-Untested consoles are not confirmed to be supported, these consoles are under revision and may not be on the final compatibility list.
+The **not confirmed** consoles are not supported yet, these consoles are under revision and may not be on the final compatibility list.
 
 # General Information
 
