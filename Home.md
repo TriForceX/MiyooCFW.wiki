@@ -19,7 +19,7 @@
 - Sup M3 (v1, v2) **[*]**
 - XYC Q8  
 
-**[*]** WARNING:  Only devices with Allwinner ``F1C100S`` SOC are supported and even these can come with not fully compatible components (e.g. unfamiliar LCD display). There were reports of console revisions with "updated" SOC - ``F1E200``.
+**[*]** WARNING:  Only devices with Allwinner ``F1C100S`` or ``F1C500S`` SOC are supported and even these can come with not fully compatible components (e.g. unfamiliar LCD display). There were reports of console revisions with "updated" SOC - ``F1E200``.
 # General Information
 
 ### SD Card
