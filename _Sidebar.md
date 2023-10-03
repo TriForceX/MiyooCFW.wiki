@@ -38,8 +38,11 @@
 - [GMenu2X](https://github.com/MiyooCFW/gmenu2x)
 
 **Modding**
-- [[Sound Noise Fix]]
-- [[Light Bleed Fix]]
-- [[Ghost Key Fix]]
-- [[Shoulder Buttons]]
-- [[Improve Directional Pad]]
+- ALL
+  - [[Improve Directional Pad]]
+- PocketGo
+  - [[Sound Noise Fix]]
+  - [[Light Bleed Fix]]
+- BittBoy
+  - [[Ghost Key Fix]]
+  - [[Shoulder Buttons]]
