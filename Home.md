@@ -28,7 +28,7 @@ The **Not confirmed** consoles are not supported yet, these consoles are under r
 # General Information
 
 ### SD Card
-Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in the package with the console, it can be corrupted easily without reason due its bad quality. We recommend to use the common brands, 2GB minimum and class 10 for faster install process.
+Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in the package with the console or unbranded ones, it can be corrupted easily without reason due its bad quality. We recommend to use the common brands, 2GB minimum and class 10 for faster install process.
 
 ---
 
