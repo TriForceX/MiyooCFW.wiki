@@ -1,5 +1,3 @@
-# Using Docker to Compile Games
-
 ## Before You Begin
 
 This guide assumes you are using Ubuntu or one of its derivatives. Some commands might be different if you aren't.
