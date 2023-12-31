@@ -4,6 +4,7 @@
 - [[Custom Firmware Setup]]
 - [[Build Source]]
 - [[Making Games]]
+- [[Using Docker to Compile Games]]
 - [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
 - [Discussions Forums](https://github.com/TriForceX/MiyooCFW/discussions)
 
