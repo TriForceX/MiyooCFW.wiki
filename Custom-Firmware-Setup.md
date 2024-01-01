@@ -1,3 +1,5 @@
+# THIS GUIDE IS OUTDATED
+
 The next guides are to install custom firmware **1.3.3** and below, download links are provide inside. If you need to take some stuff from older CFW file you may use this metod [here](https://github.com/TriForceX/NewBittboyCFW/wiki/Custom-Firmware-Update).
 
 If you don't know your console version you can take a look on the **console revision differences** [here](https://github.com/TriForceX/MiyooCFW/blob/master/README.md#console-revisions-differences).
