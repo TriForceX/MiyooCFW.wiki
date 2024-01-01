@@ -1,4 +1,9 @@
-# OpenDingux for Miyoo/Bittboy/PocketGo Handheld
+# This guide may be outdated!
+Since [Version 2.0.0 Beta](https://github.com/TriForceX/MiyooCFW/releases/tag/2.0.0-beta) was pre-released the following guide will change or be updated and the current one may be only for the old version 1.3.3. Be careful!
+
+---
+
+**OpenDingux for Miyoo/Bittboy/PocketGo Handheld**
   
 ## Introduction
 - This guide was made by **Steward** and describes how to build all of source codes that include uboot, kernel and emulators
