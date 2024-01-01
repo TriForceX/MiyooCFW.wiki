@@ -1,3 +1,7 @@
+## Important note
+
+**You can find an alternative setup for DOSBox on Miyoo and see some further information on setting up MS-DOS software in [this thread](https://github.com/TriForceX/MiyooCFW/discussions/268).**
+
 - DOSBox boots to the menu system 'LaunchBox for MS-DOS SE 2.0'
 - To play the included game (Shareware Commander Keen Episode 1 "Marooned on Mars") Press 'start'
 
@@ -36,5 +40,3 @@ Reset           R                   RCTRL
 - Place the new game folder within '\roms\PC\DOS'
 - Edit '\roms\PC\DOS\LAUNCHBX\LAUNCHBX.TXT' to add the new game to the LaunchBox menu
   - See example file 'LAUNCHBX - Example.TXT' in the same location
-
-**You can find an alternative setup for DOSBox on Miyoo and see some further information on setting up MS-DOS software in [this thread](https://github.com/TriForceX/MiyooCFW/discussions/268).**
