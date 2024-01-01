@@ -6,7 +6,7 @@
 - [[Making Games]]
 - [[Using Docker to Compile Games]]
 - [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
-- [Discussions Forums](https://github.com/TriForceX/MiyooCFW/discussions)
+- [Discussions Topics](https://github.com/TriForceX/MiyooCFW/discussions)
 
 **Applications**
 - [[Emulator Info]]
