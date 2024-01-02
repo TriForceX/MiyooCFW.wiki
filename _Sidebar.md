@@ -41,6 +41,8 @@
 **Modding**
 - ALL
   - [[Improve Directional Pad]]
+- V90
+  - [USB-C Fix](https://www.nfriedly.com/techblog/2021-10-10-v90-usb-c)
 - PocketGo
   - [[Sound Noise Fix]]
   - [[Light Bleed Fix]]
