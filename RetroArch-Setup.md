@@ -4,7 +4,10 @@ Since [Version 2.0.0 Beta](https://github.com/TriForceX/MiyooCFW/releases/tag/2.
 ---
 
 
-### Dowload files
+### Download files
+
+NOTE: RetroArch is now included in 2.0.0 beta so you can skip the download/unzip steps!
+
 Download the RetroArch.7z file from the Retroarch website https://www.retroarch.com/?page=platforms go down to the Miyoo section (Pocket Go, PowKiddy Q90 / V90, New BittBoy) to download the latest stable version
 
 Unzip the retroarch folder from the Retroach.7z file on the main partition. With this you can now use the Retroarch from the emulators section.
