@@ -6,14 +6,12 @@ Since [Version 2.0.0 Beta](https://github.com/TriForceX/MiyooCFW/releases/tag/2.
 
 ### Download files
 
-NOTE: RetroArch is now included in 2.0.0 beta so you can skip the download/unzip steps!
+NOTE: RetroArch is now included in 2.0.0 beta so you can skip the download/unzip steps (1 ad 2)!
 
-Download the RetroArch.7z file from the Retroarch website https://www.retroarch.com/?page=platforms go down to the Miyoo section (Pocket Go, PowKiddy Q90 / V90, New BittBoy) to download the latest stable version
-
-Unzip the retroarch folder from the Retroach.7z file on the main partition. With this you can now use the Retroarch from the emulators section.
+1. Download the RetroArch.7z file from the Retroarch website https://www.retroarch.com/?page=platforms go down to the Miyoo section (Pocket Go, PowKiddy Q90 / V90, New BittBoy) to download the latest stable version
+2. Unzip the retroarch folder from the Retroach.7z file on the main partition. With this you can now use the Retroarch from the emulators section.
 The only thing missing is the icon and background of the theme being used.
-
-Some kernels need bios, which go in the .retroarch/system folder.
+3. Some kernels need bios, which go in the .retroarch/system folder.
 You can use this repository https://github.com/Abdess/retroarch_system
 
 ### Configuration
