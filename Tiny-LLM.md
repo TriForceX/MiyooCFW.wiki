@@ -10,9 +10,9 @@ Then you need to download the external toolchain or compile it.
 For beginners I advise you to use the following link: https://github.com/MiyooCFW/toolchain/releases
 
 And download the already compiled tar.gz and decompress it in the `/opt/miyoo` folder with a `tar -xvf`
-Once the toolchain has been extracted, you need to download the git `llama2.c` using the following command:
+Once the toolchain has been extracted, you need to download the git `llama2.c` using the following command in the `/opt` folder:
 ```
-git clone https://github.com/karpathy/llama2.c.git in the /opt folder
+git clone https://github.com/karpathy/llama2.c.git
 ```
 If you've succeeded, you now have a llama2.c folder in the /opt folder.
 Now you need to compile the run.c file using the external toolchain.\
