@@ -9,7 +9,7 @@ Then you need to download the external toolchain or compile it.
 
 For beginners I advise you to use the following link: https://github.com/MiyooCFW/toolchain/releases
 
-and download the already compiled tar.gz and decompress it in the `/opt/miyoo` folder with a `tar -xvf`
+And download the already compiled tar.gz and decompress it in the `/opt/miyoo` folder with a `tar -xvf`
 Once the toolchain has been extracted, you need to download the git `llama2.c` using the following command:
 ```
 git clone https://github.com/karpathy/llama2.c.git in the /opt folder
@@ -29,7 +29,7 @@ If you get this error:
 error: unknown type name 'int8_t'; did you mean 'intptr_t'?
 ```
 
-you need to add this line to the `run.c` file in llama2.c folder
+You need to add this line to the `run.c` file in llama2.c folder
 ```
 include <stdint.h>
 ```
@@ -41,9 +41,11 @@ Final step to do is download one of the test models found on this page in the mo
 
 https://github.com/karpathy/llama2.c
 
-start by testing with the 260K which is mediocre in result but has good performance to see if everything is fine.
+Start by testing with the 260K which is mediocre in result but has good performance to see if everything is fine.
 You need to add the models to the `llama2.c` folder in the console and run the script.
 Here are some images of the two smallest models.
+
+![image](https://github.com/TriForceX/MiyooCFW/assets/16083854/4af35538-f330-49dc-94c6-4b0685994f53)
 
 Sources:
 - https://github.com/karpathy/llama2.c?tab=readme-ov-file thanks to Andrej Karpathy for that
