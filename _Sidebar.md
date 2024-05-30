@@ -38,6 +38,9 @@
 - [SimpleMenu](https://github.com/fgl82/simplemenu)
 - [GMenu2X](https://github.com/MiyooCFW/gmenu2x)
 
+**Projects**
+- Tiny LLM
+
 **Modding**
 - ALL
   - [[Improve Directional Pad]]
