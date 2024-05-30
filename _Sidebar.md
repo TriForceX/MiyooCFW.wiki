@@ -39,7 +39,7 @@
 - [GMenu2X](https://github.com/MiyooCFW/gmenu2x)
 
 **Projects**
-- Tiny LLM
+- [[Tiny LLM]]
 
 **Modding**
 - ALL
