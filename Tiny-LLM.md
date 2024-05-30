@@ -50,4 +50,4 @@ Here are some images of the two smallest models.
 Sources:
 - https://github.com/karpathy/llama2.c?tab=readme-ov-file thanks to Andrej Karpathy for that
 - https://github.com/MiyooCFW thanks to Apaczer and all contributors
-- https://www.reddit.com/r/LocalLLaMA/comments/1cpy0w0/tinystories_llm_in_cheap_lowmem_4_computer_from/ for the idea 
+- https://www.reddit.com/r/LocalLLaMA/comments/1cpy0w0/tinystories_llm_in_cheap_lowmem_4_computer_from for the idea 
