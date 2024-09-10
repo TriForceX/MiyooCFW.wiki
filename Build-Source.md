@@ -3,6 +3,35 @@ Since [Version 2.0.0 Beta](https://github.com/TriForceX/MiyooCFW/releases/tag/2.
 
 ---
 
+# version 2.0.0
+
+## Clone buildroot repo:
+`git clone git@github.com:MiyooCFW/buildroot.git`
+
+## Build image uclibc and SDK
+
+`cd buildroot
+make miyoo_uclibc_defconfig
+make 
+`
+
+
+## Build image musl and SDK
+
+`cd buildroot
+make miyoo_musl_defconfig
+make 
+`
+
+Img and SDK will be in the output directory
+
+
+
+
+
+
+# version 1.3.3
+
 ## OpenDingux for Miyoo/Bittboy/PocketGo Handheld
 
 - This guide was made by **Steward** and describes how to build all of source codes that include uboot, kernel and emulators
