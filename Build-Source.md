@@ -28,9 +28,9 @@ Img and SDK will be in the output directory
 
 
 
+---
 
-
-# version 1.3.3
+# version 1.3.3 - deprecated
 
 ## OpenDingux for Miyoo/Bittboy/PocketGo Handheld
 
