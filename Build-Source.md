@@ -12,7 +12,7 @@ Since [Version 2.0.0 Beta](https://github.com/TriForceX/MiyooCFW/releases/tag/2.
 
 ```cd buildroot
 make miyoo_uclibc_defconfig
-make 
+make sdk
 ```
 
 
@@ -20,7 +20,7 @@ make
 
 ```cd buildroot
 make miyoo_musl_defconfig
-make 
+make sdk
 ```
 
 Img and SDK will be in the output directory
