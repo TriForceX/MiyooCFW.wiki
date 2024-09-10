@@ -3,7 +3,7 @@
 - [[Console Hotkeys]]
 - [[Custom Firmware Setup]]
 - [[Build Source]]
-- [[Making Games-DEPRECATED]]
+- [[Making-Games-‐DEPRECATED]]
 - [[Using Docker to Compile Games]]
 - [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
 - [Discussions Topics](https://github.com/TriForceX/MiyooCFW/discussions)
