@@ -1,12 +1,18 @@
 
 # version 2.0.0
 
+###precondition ubuntu 22.04
+```
+sudo apt install -y wget unzip build-essential git bc swig libncurses-dev libpython3-dev libssl-dev cpio rsync subversion python3 mercurial imagemagick btrfs-progs
+```
+
 ### Clone buildroot repo:
 ```git clone git@github.com:MiyooCFW/buildroot.git```
 
 ### Build image uclibc and SDK
 
-```cd buildroot
+```
+cd buildroot
 make miyoo_uclibc_defconfig
 make sdk
 ```
@@ -14,7 +20,8 @@ make sdk
 
 ### Build image musl and SDK
 
-```cd buildroot
+```
+cd buildroot
 make miyoo_musl_defconfig
 make sdk
 ```
