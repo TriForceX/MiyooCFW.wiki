@@ -10,10 +10,12 @@ This guide assumes you are using Ubuntu or one of its derivatives. Some commands
 
 - Download the MiyooCFW Toolchain:
 
-    `sudo docker pull miyoocfw/toolchain-shared-uclibc`
-    `sudo docker pull miyoocfw/toolchain-shared-musl`
-    `sudo docker pull miyoocfw/toolchain-static-uclibc`
-    `sudo docker pull miyoocfw/toolchain-static-musl`
+```
+     sudo docker pull miyoocfw/toolchain-shared-uclibc
+     sudo docker pull miyoocfw/toolchain-shared-musl
+     sudo docker pull miyoocfw/toolchain-static-uclibc
+     sudo docker pull miyoocfw/toolchain-static-musl
+```
 
 ## Compiling games using docker with MiyooCFW Toolchain:
 ```
