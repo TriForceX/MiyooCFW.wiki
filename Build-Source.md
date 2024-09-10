@@ -7,7 +7,7 @@ sudo apt install -y wget unzip build-essential git bc swig libncurses-dev libpyt
 ```
 
 ### Clone buildroot repo:
-```git clone git@github.com:MiyooCFW/buildroot.git```
+```git clone https://github.com/MiyooCFW/buildroot.git```
 
 ### Build image uclibc and SDK
 
