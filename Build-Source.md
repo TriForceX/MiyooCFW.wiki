@@ -5,10 +5,10 @@ Since [Version 2.0.0 Beta](https://github.com/TriForceX/MiyooCFW/releases/tag/2.
 
 # version 2.0.0
 
-## Clone buildroot repo:
+### Clone buildroot repo:
 `git clone git@github.com:MiyooCFW/buildroot.git`
 
-## Build image uclibc and SDK
+### Build image uclibc and SDK
 
 `cd buildroot
 make miyoo_uclibc_defconfig
@@ -16,7 +16,7 @@ make
 `
 
 
-## Build image musl and SDK
+### Build image musl and SDK
 
 `cd buildroot
 make miyoo_musl_defconfig
