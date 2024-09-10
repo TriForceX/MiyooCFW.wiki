@@ -26,8 +26,9 @@ make miyoo_musl_defconfig
 make sdk
 ```
 
-Img and SDK will be in the output directory
+Img and SDK will be in the output directory e.g.
 ```
+miyoo-cfw-2.0.0-67298a0_uclibc-BETAv2.img
 arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz
 ```
 
