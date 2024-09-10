@@ -27,7 +27,13 @@ make sdk
 ```
 
 Img and SDK will be in the output directory
+```
+arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz
+```
 
+Unpack `arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz` to `/opt/miyoo` and run `relocate-sdk.sh`
+
+Your SDK is ready to use
 
 
 
