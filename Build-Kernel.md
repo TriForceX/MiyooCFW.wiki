@@ -1,17 +1,6 @@
-## Setting Up Docker
-
-- Install Docker:
-
-    `sudo apt install docker.io`
-
-- Clone kernel repo:
-
-```
-git clone https://github.com/MiyooCFW/kernel.git
-```
-
 ## Build kernel using docker with MiyooCFW Toolchain:
 ```
+git clone https://github.com/MiyooCFW/kernel.git
 cd kernel
 docker run --volume ./:/src/ -it miyoocfw/toolchain-shared-uclibc:latest
 cd /src
