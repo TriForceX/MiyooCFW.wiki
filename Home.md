@@ -67,7 +67,8 @@ This only applies while in the main menu:
 2. USB Host - Allows to connect external device (keyboard, mouse, gamepad) to the handheld
    Usage:
     - You need such cable to supply power from the charger to the external device since handheld doesn't provide it
-![image](https://github.com/user-attachments/assets/7c04e30f-57fc-4c35-bb69-cdbcb6974b54)
+![366388842-7c04e30f-57fc-4c35-bb69-cdbcb6974b54 (1)](https://github.com/user-attachments/assets/2c5a2589-1692-4d3a-8fe9-e6c75a0f5733)
+
     - Connect the external device to the handheld with external power
 3. USB MTP - Allows to transfer files
 4. USB Network - Enable network on the handheld
