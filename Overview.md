@@ -6,7 +6,6 @@
 
 ---
 
-![miyoo-consoles](https://user-images.githubusercontent.com/16083854/221029395-26b04557-dccf-40bd-a059-b9928553ee4f.png)
 
 </div>
 
