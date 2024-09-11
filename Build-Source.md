@@ -45,6 +45,7 @@ make miyoo_static_musl_defconfig
 make sdk
 ```
 > **_NOTE:_**  If you have a multicore CPU, you can increase build speed with: make -j ${YOUR_CPU_COUNT}
+
 > **_NOTE:_**  You can build only one type of source, after each build you need to clean workspace by using `make clean`
 
 ---
