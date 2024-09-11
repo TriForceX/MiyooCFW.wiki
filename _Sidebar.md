@@ -14,7 +14,7 @@
 - [[Build Source-DEPRECATED]]
 - [[Custom Firmware Setup]]
 
-**Applications**
+## Applications
 - [[Emulator Info]]
 - [[Homebrew Info]]
 - [[DosBox Setup]]
