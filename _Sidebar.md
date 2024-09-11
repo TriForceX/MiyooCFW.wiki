@@ -5,6 +5,7 @@
 - [[Build Source]]
 - [[Making-Games-‐DEPRECATED]]
 - [[Using Docker to Compile Games]]
+- [[Remote debugging]]
 - [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
 - [Discussions Topics](https://github.com/TriForceX/MiyooCFW/discussions)
 
