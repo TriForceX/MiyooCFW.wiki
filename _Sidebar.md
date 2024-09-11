@@ -3,6 +3,7 @@
 - [[Console Hotkeys]]
 - [[Custom Firmware Setup]]
 - [[Build Source]]
+- [[Get the prebuilt toolchain from GH actions]]
 - [[Making-Games-‐DEPRECATED]]
 - [[Using Docker to Compile Games]]
 - [[Remote debugging]]
