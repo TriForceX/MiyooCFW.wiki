@@ -1,4 +1,4 @@
-## Miyoo CFW
+## Miyoo CFW 2.0.0
 - [Overview](https://github.com/TriForceX/MiyooCFW/wiki)
 - [[Console Hotkeys]]
 - [[Build Source]]
@@ -7,9 +7,11 @@
 - [[Remote debugging]]
 - [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
 - [Discussions Topics](https://github.com/TriForceX/MiyooCFW/discussions)
-- [[Making-Games-‐DEPRECATED]]
-- [[Custom Firmware Setup]]
 
+## Miyoo CFW 1.3.3
+- [[Making-Games-‐DEPRECATED]]
+- [[Build Source-‐DEPRECATED]]
+- [[Custom Firmware Setup]]
 
 **Applications**
 - [[Emulator Info]]
