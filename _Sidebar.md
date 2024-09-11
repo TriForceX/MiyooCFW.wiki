@@ -1,7 +1,7 @@
 ## Miyoo CFW 2.0.0
 - [Overview](https://github.com/TriForceX/MiyooCFW/wiki)
 - [[Console Hotkeys]]
-- [[Build Source]]
+- [[Build Image and SDK]]
 - [[Build Kernel]]
 - [[Build uBoot]]
 - [[Get the prebuilt toolchain from GH actions]]
