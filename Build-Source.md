@@ -4,7 +4,10 @@ sudo apt install -y wget unzip build-essential git bc swig libncurses-dev libpyt
 ```
 ---
 ### Clone buildroot repo:
-```git clone https://github.com/MiyooCFW/buildroot.git```
+```
+git clone https://github.com/MiyooCFW/buildroot.git
+cd buildroot
+```
 
 
 ---
@@ -17,7 +20,6 @@ sudo apt install -y wget unzip build-essential git bc swig libncurses-dev libpyt
 ---
 ### Build image uclibc and SDK
 ```
-cd buildroot
 make miyoo_uclibc_defconfig
 make sdk
 ```
@@ -25,7 +27,6 @@ make sdk
 ### Build image musl and SDK
 
 ```
-cd buildroot
 make miyoo_musl_defconfig
 make sdk
 ```
@@ -33,7 +34,6 @@ make sdk
 ### Build static uClibc SDK
 
 ```
-cd buildroot
 make miyoo_static_uclibc_defconfig
 make sdk
 ```
@@ -41,11 +41,11 @@ make sdk
 ### Build static musl SDK
 
 ```
-cd buildroot
 make miyoo_static_musl_defconfig
 make sdk
 ```
 > **_NOTE:_**  If you have a multicore CPU, you can increase build speed with: make -j ${YOUR_CPU_COUNT}
+> **_NOTE:_**  You can build only one type of source, after each build you need to clean workspace by using `make clean`
 
 ---
 ### Install image
