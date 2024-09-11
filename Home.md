@@ -79,11 +79,10 @@ Enable network on the handheld
 
     - IP address of handheld: 192.168.137.1
     - After enabling this mode you can start FTP server app and SSH server app
-4. USB Serial console - Enable serial console (COM port)
+### USB Serial console 
+Enable serial console (COM port)
 
-
-
-
+---
 
 ### Alternative to access the "main" BTRFS partition on Windows 
 [BTRFS driver for windows](https://github.com/maharmstone/btrfs)
