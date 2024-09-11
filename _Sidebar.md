@@ -1,14 +1,15 @@
 ## Miyoo CFW
 - [Overview](https://github.com/TriForceX/MiyooCFW/wiki)
 - [[Console Hotkeys]]
-- [[Custom Firmware Setup]]
 - [[Build Source]]
 - [[Get the prebuilt toolchain from GH actions]]
-- [[Making-Games-‐DEPRECATED]]
 - [[Using Docker to Compile Games]]
 - [[Remote debugging]]
 - [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
 - [Discussions Topics](https://github.com/TriForceX/MiyooCFW/discussions)
+- [[Making-Games-‐DEPRECATED]]
+- [[Custom Firmware Setup]]
+
 
 **Applications**
 - [[Emulator Info]]
