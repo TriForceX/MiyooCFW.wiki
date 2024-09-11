@@ -78,7 +78,7 @@ Allows to transfer files
 Enable network on the handheld
 
     - IP address of handheld: 192.168.137.1
-    - After enabling this mode you can start FTP server app and SSH server app
+    - After enabling this mode you can start FTP server app or SSH server app
 ### USB Serial console 
 Enable serial console (COM port)
 
