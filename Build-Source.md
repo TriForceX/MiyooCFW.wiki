@@ -6,8 +6,16 @@ sudo apt install -y wget unzip build-essential git bc swig libncurses-dev libpyt
 ### Clone buildroot repo:
 ```git clone https://github.com/MiyooCFW/buildroot.git```
 
-### Build image uclibc and SDK
 
+
+### You can build four types of source
+1. Shared uClibc Image and SDK
+2. Shared musl Image and SDK
+3. Static uClibc SDK only
+4. Static musl SDK only
+
+
+### Build image uclibc and SDK
 ```
 cd buildroot
 make miyoo_uclibc_defconfig
@@ -39,9 +47,17 @@ make miyoo_static_musl_defconfig
 make sdk
 ```
 
-Img and SDK will be in the `output` directory e.g.
+### Install image
+
+Img  will be in the `output` directory e.g.
 ```
 miyoo-cfw-2.0.0-67298a0_uclibc-BETAv2.img
+```
+
+### Install SDK
+
+SDK will be in the `output` directory
+```
 arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz
 ```
 
