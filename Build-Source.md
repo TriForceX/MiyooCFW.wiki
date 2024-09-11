@@ -16,6 +16,7 @@ cd buildroot
 2. Shared musl Image and SDK
 3. Static uClibc SDK only
 4. Static musl SDK only
+> **_NOTE:_**  You can build only one type of source, after each build you need to clean workspace by using `make clean`
 
 ---
 ### Build image uclibc and SDK
@@ -46,7 +47,6 @@ make sdk
 ```
 > **_NOTE:_**  If you have a multicore CPU, you can increase build speed with: make -j ${YOUR_CPU_COUNT}
 
-> **_NOTE:_**  You can build only one type of source, after each build you need to clean workspace by using `make clean`
 
 ---
 ### Install image
