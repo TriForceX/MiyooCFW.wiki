@@ -23,6 +23,22 @@ make miyoo_musl_defconfig
 make sdk
 ```
 
+### Build static uClibc SDK
+
+```
+cd buildroot
+make miyoo_static_uclibc_defconfig
+make sdk
+```
+
+### Build static musl SDK
+
+```
+cd buildroot
+make miyoo_static_musl_defconfig
+make sdk
+```
+
 Img and SDK will be in the `output` directory e.g.
 ```
 miyoo-cfw-2.0.0-67298a0_uclibc-BETAv2.img
