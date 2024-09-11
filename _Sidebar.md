@@ -4,7 +4,7 @@
 - [[Build Image and SDK]]
 - [[Build Kernel]]
 - [[Build uBoot]]
-- [[Get the prebuilt toolchain from GH actions]]
+- [[Get the prebuilt SDK from GH actions]]
 - [[Using Docker to Compile Games]]
 - [[Remote debugging]]
 - [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
