@@ -14,6 +14,7 @@ sudo apt install -y wget unzip build-essential git bc swig libncurses-dev libpyt
 3. Static uClibc SDK only
 4. Static musl SDK only
 
+> **_NOTE:_**  If you have a multicore CPU, you can increase build speed with: make -j ${YOUR_CPU_COUNT}
 
 ### Build image uclibc and SDK
 ```
