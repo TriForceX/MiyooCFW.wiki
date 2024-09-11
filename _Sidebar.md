@@ -9,8 +9,8 @@
 - [Discussions Topics](https://github.com/TriForceX/MiyooCFW/discussions)
 
 ## Miyoo CFW 1.3.3
-- [[Making-Games-‐DEPRECATED]]
-- [[Build Source-‐DEPRECATED]]
+- [[Making-Games-DEPRECATED]]
+- [[Build Source-DEPRECATED]]
 - [[Custom Firmware Setup]]
 
 **Applications**
