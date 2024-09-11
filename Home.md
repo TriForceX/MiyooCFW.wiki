@@ -84,5 +84,5 @@ Enable serial console (COM port)
 
 ---
 
-### Alternative to access the "main" BTRFS partition on Windows 
+### Alternative to access the "main" BTRFS partition on Windows (SD card)
 [BTRFS driver for windows](https://github.com/maharmstone/btrfs)
