@@ -58,18 +58,22 @@ This only applies while in the main menu:
 
 ## Supported USB modes
 
-1. USB HID - Turn your handheld into USB gamepad for PC/Android
+### USB HID
+Turn your handheld into USB gamepad for PC/Android
     - Connect handheld to PC via USB
     - Run this USB HID app
     - Now you should be able to control PC/phone via handheld buttons
     - Press RESET button to leave USB HID mode
-2. USB Host - Allows to connect external device (keyboard, mouse, gamepad) to the handheld
+### USB Host
+Allows to connect external device (keyboard, mouse, gamepad) to the handheld
     - You need such cable to supply power from the charger to the external device since handheld doesn't provide it
 ![366388842-7c04e30f-57fc-4c35-bb69-cdbcb6974b54 (1)](https://github.com/user-attachments/assets/2c5a2589-1692-4d3a-8fe9-e6c75a0f5733)
 
     - Connect the external device to the handheld with external power
-3. USB MTP - Allows to transfer files
-4. USB Network - Enable network on the handheld
+### USB MTP 
+Allows to transfer files
+### USB Network 
+Enable network on the handheld
     - IP address of handheld: 192.168.137.1
     - After enabling this mode you can start FTP server app and SSH server app
 4. USB Serial console - Enable serial console (COM port)
