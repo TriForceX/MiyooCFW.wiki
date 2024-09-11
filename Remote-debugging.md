@@ -2,7 +2,7 @@
 ## How to run remote debugging on miyoo device using VS code and gdbserver
 
 1. Install the [Native Debug](https://github.com/WebFreak001/code-debug) extension for VS Code
-2. Add below launch configuration
+2. Add below launch configuration to Run configurations in VS Code
 ```
 {
     "version": "0.2.0",
@@ -26,5 +26,6 @@
 gdbserver 192.168.137.1:9999 ./<application>
 ```
 4. Start debugging in VS code
+
 ![image](https://github.com/user-attachments/assets/f86e0869-414f-46b2-836f-7c1dc13e8ba7)
 
