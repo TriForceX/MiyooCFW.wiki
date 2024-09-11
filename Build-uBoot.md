@@ -1,17 +1,8 @@
-## Setting Up Docker
 
-- Install Docker:
-
-    `sudo apt install docker.io`
-
-- Clone uBoot repo:
+## build uBoot using docker with MiyooCFW Toolchain:
 
 ```
 git clone https://github.com/MiyooCFW/uboot.git
-```
-
-## build uBoot using docker with MiyooCFW Toolchain:
-```
 cd uboot
 docker run --volume ./:/src/ -it miyoocfw/toolchain-shared-uclibc:latest
 cd /src
