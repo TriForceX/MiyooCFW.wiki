@@ -25,9 +25,6 @@
 
 The **Not confirmed** consoles are not supported yet, these consoles are under revision and may not be on the final compatibility list.
 
-# Below guide may be outdated!
-Since [Version 2.0.0 Beta](https://github.com/TriForceX/MiyooCFW/releases/tag/2.0.0-beta) was pre-released the following guide will change or be updated and the current one may be only for the old version 1.3.3. Be careful!
-
 ---
 
 # General Information
@@ -37,18 +34,14 @@ Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in th
 
 ---
 
-### Brightness workaround
-If the console hotkeys for brightness doesn't work for some reason, you can try to edit _(with a text editor)_ and increase the number in the `.backlight.conf` file placed on the **main** partition of your SD card.
-
----
 
 ### Shutting down the console
-- Not shutting down safely can cause micro SD corruption
+- Version 2.0.0 uses the BTRFS file system to prevent data corruption during an unsafe shutdown. This system automatically writes data every 5 seconds, so if you save a game and immediately turn off the console, the save may be lost. Therefore, it is safe to wait at least 5 seconds before shutting down the system or to perform a proper shutdown procedure.
 - To safely shut down the console:
   - Exit from the emulator or game you are playing to return to the main menu (gmenu)
   - Hold the Start button to open the Power Menu
   - Press A to shut down
-  - Alternatively you can go to the settings section and use the "Shutdown" icon or use the *Quick Shutdown Hotkey*
+  - Alternatively, you can go to the settings section and use the "Shutdown" icon or use the *Quick Shutdown Hotkey*
   - When the screen turns black, flick the power switch
 
 ---
@@ -63,5 +56,28 @@ This only applies while in the main menu:
 
 ---
 
-### Alternative to access the "main" partition on Windows 7 or 8
-<a href="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"><img src="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"></a>
+## Supported USB modes
+
+1. USB HID - Turn your handheld into USB gamepad for PC/Android
+   Usage:
+    - Connect handheld to PC via USB
+    - Run this USB HID app
+    - Now you should be able to control PC/phone via handheld buttons
+    - Press RESET button to leave USB HID mode
+2. USB Host - Allows to connect external device (keyboard, mouse, gamepad) to the handheld
+   Usage:
+    - You need such cable to supply power from the charger to the external device since handheld doesn't provide it
+![image](https://github.com/user-attachments/assets/7c04e30f-57fc-4c35-bb69-cdbcb6974b54)
+    - Connect the external device to the handheld with external power
+3. USB MTP - Allows to transfer files
+4. USB Network - Enable network on the handheld
+    - IP address of handheld: 192.168.137.1
+    - After enabling this mode you can start FTP server app and SSH server app
+4. USB Serial console - Enable serial console (COM port)
+
+
+
+
+
+### Alternative to access the "main" BTRFS partition on Windows 
+[[<a href="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"><img src="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"></a>](https://github.com/maharmstone/btrfs)](https://github.com/maharmstone/btrfs)
