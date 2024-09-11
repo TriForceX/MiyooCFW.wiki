@@ -33,6 +33,13 @@ arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz
 ```
 
 Unpack `arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz` to `/opt/miyoo` and run `relocate-sdk.sh`
+```
+gzip -d arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz
+tar xvf arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar
+mv arm-miyoo-linux-uclibcgnueabi_sdk-buildroot miyoo
+sudo cp -a miyoo /opt/
+/opt/miyoo/relocate-sdk.sh
+```
 
 Your SDK is ready to use
 
