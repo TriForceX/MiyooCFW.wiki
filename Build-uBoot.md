@@ -4,7 +4,7 @@
 
     `sudo apt install docker.io`
 
-- Clone kernel repo:
+- Clone uBoot repo:
 
 ```
 git clone https://github.com/MiyooCFW/uboot.git
