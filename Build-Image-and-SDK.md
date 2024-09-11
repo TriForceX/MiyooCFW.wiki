@@ -21,27 +21,27 @@ cd buildroot
 > **_NOTE:_**  Difference between static and shared: [Static library](https://en.wikipedia.org/wiki/Static_library) [Shared_library](https://en.wikipedia.org/wiki/Shared_library)
 
 ---
-### Build image uclibc and SDK
+### Build image uclibc and SDK shared 
 ```
 make miyoo_uclibc_defconfig
 make sdk
 ```
 
-### Build image musl and SDK
+### Build image musl and SDK shared 
 
 ```
 make miyoo_musl_defconfig
 make sdk
 ```
 
-### Build static uClibc SDK
+### Build uClibc SDK static 
 
 ```
 make miyoo_static_uclibc_defconfig
 make sdk
 ```
 
-### Build static musl SDK
+### Build musl SDK static 
 
 ```
 make miyoo_static_musl_defconfig
