@@ -80,4 +80,4 @@ This only applies while in the main menu:
 
 
 ### Alternative to access the "main" BTRFS partition on Windows 
-[[<a href="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"><img src="https://user-images.githubusercontent.com/16083854/61264146-7d710e80-a759-11e9-99e4-de446c032818.jpg"></a>](https://github.com/maharmstone/btrfs)](https://github.com/maharmstone/btrfs)
+[BTRFS driver for windows](https://github.com/maharmstone/btrfs)
