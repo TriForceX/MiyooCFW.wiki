@@ -3,7 +3,7 @@
 sudo apt install -y wget unzip build-essential git bc swig libncurses-dev libpython3-dev libssl-dev cpio rsync subversion python3 mercurial imagemagick btrfs-progs
 ```
 ---
-### Clone buildroot repo:
+### Clone buildroot repo
 ```
 git clone https://github.com/MiyooCFW/buildroot.git
 cd buildroot
