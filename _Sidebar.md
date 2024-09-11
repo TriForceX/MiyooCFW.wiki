@@ -2,6 +2,8 @@
 - [Overview](https://github.com/TriForceX/MiyooCFW/wiki)
 - [[Console Hotkeys]]
 - [[Build Source]]
+- [[Build Kernel]]
+- [[Build uBoot]]
 - [[Get the prebuilt toolchain from GH actions]]
 - [[Using Docker to Compile Games]]
 - [[Remote debugging]]
