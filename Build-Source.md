@@ -2,27 +2,25 @@
 ```
 sudo apt install -y wget unzip build-essential git bc swig libncurses-dev libpython3-dev libssl-dev cpio rsync subversion python3 mercurial imagemagick btrfs-progs
 ```
-
+---
 ### Clone buildroot repo:
 ```git clone https://github.com/MiyooCFW/buildroot.git```
 
 
-
+---
 ### You can build four types of source
 1. Shared uClibc Image and SDK
 2. Shared musl Image and SDK
 3. Static uClibc SDK only
 4. Static musl SDK only
 
-> **_NOTE:_**  If you have a multicore CPU, you can increase build speed with: make -j ${YOUR_CPU_COUNT}
-
+---
 ### Build image uclibc and SDK
 ```
 cd buildroot
 make miyoo_uclibc_defconfig
 make sdk
 ```
-
 
 ### Build image musl and SDK
 
@@ -47,7 +45,9 @@ cd buildroot
 make miyoo_static_musl_defconfig
 make sdk
 ```
+> **_NOTE:_**  If you have a multicore CPU, you can increase build speed with: make -j ${YOUR_CPU_COUNT}
 
+---
 ### Install image
 
 Img  will be in the `output` directory e.g.
@@ -55,6 +55,7 @@ Img  will be in the `output` directory e.g.
 miyoo-cfw-2.0.0-67298a0_uclibc-BETAv2.img
 ```
 
+---
 ### Install SDK
 
 SDK will be in the `output` directory
