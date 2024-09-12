@@ -103,7 +103,7 @@ Allows to connect external device (keyboard, mouse, gamepad) to the handheld
 
     - Connect the external device to the handheld with external power
 
-> **_NOTE:_**  This mode also allows connection to the network using Android USB tethering
+> **_NOTE:_**  Host mode also allows connection to the network using Android USB tethering
 
 
 ### USB MTP 
