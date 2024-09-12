@@ -30,9 +30,7 @@ To check correctness of this table use [I/O tester](https://github.com/Apaczer/i
 Since we're working with Linux-based devices, you're going to need to run a Linux distribution.
 So, if you're on Windows, you'll need to install a Virtual Machine, Cygwin, WSL or something like that.
 
-crait uses Virtualbox along with Xubuntu 18.04 but you can also use mostly any linux distribution as long as it's not too old and that GCC, make and bison are available on it. 
-
-I'm using Void linux on my machine myself so most linux distributions should work.
+Recommended Linux distribution is Ubuntu 22.04
 
 ## Step 2 
 The Miyoo uses a custom firmware based around buildroot and Linux.
