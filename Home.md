@@ -50,7 +50,7 @@ Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in th
 This only applies while in the main menu:
 - Pressing the R/Reset button will put the device into sleep/suspend mode
   - Press R/Reset again to wake it up
-- The default screen timeout is 90 seconds, after this the screen will go black (the device will go to sleep)
+- The default screen timeout is 30 seconds, after this the screen will go black (the device will go to sleep)
 - The default power timeout is 10 minutes, after the console has been idle for 10 minutes it will perform a soft shutdown
   - Once this has occurred, you must flick the power switch off and back on to wake the device
 
