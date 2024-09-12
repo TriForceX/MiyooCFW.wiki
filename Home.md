@@ -72,7 +72,9 @@ Miyoo supports installing IPK packages for apps, emulators, and games. To instal
 ---
 
 ### Autostart
-To enable the Autostart feature, go to GMenu2X settings and set Autostart to `ON`. Next, choose the app you want to autostart. When you quit the app, the handheld will shut down. After rebooting, the selected app will autostart. To disable Autostart, quickly press the `Y` button when the GMenu2X hint box appears on the screen.
+
+To enable the Autostart feature, go to GMenu2X settings and set Autostart to `ON`. Next, choose the app you want to autostart. When you quit the app, the handheld will shut down. After rebooting, the selected app will autostart. 
+> **_NOTE:_**  To disable Autostart, quickly press the `Y` button when the GMenu2X hint box appears on the screen.
 
 ---
 
