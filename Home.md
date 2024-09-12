@@ -102,15 +102,20 @@ Allows to connect external device (keyboard, mouse, gamepad) to the handheld
 ![366388842-7c04e30f-57fc-4c35-bb69-cdbcb6974b54 (1)](https://github.com/user-attachments/assets/2c5a2589-1692-4d3a-8fe9-e6c75a0f5733)
 
     - Connect the external device to the handheld with external power
+
+> **_NOTE:_**  This mode also allows connection to the network using Android USB tethering
+
+
 ### USB MTP 
-Allows to transfer files
+Allows to transfer files between a handheld and a PC using a USB connection
+
 ### USB Network 
 Enable network on the handheld
 
     - IP address of handheld: 192.168.137.1
     - After enabling this mode you can start FTP server app or SSH server app
 ### USB Serial console 
-Enable serial console (COM port)
+Allows connection to a handheld terminal using a serial port (COM port)
 
 ---
 
