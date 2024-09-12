@@ -37,19 +37,19 @@ Is <b>highly</b> recommended to <b><u>NOT</u></b> use the SD card included in th
 
 ### Shutting down the console
 - Version 2.0.0 uses the BTRFS file system to prevent data corruption during an unsafe shutdown. This system automatically writes data every 5 seconds, so if you save a game and immediately turn off the console, the save may be lost. Therefore, it is safe to wait at least 5 seconds before shutting down the system or to perform a proper shutdown procedure.
-- To safely shut down the console:
+- To safely shut down the console from GMenu2X:
   - Exit from the emulator or game you are playing to return to the main menu (gmenu)
-  - Hold the Start button to open the Power Menu
+  - Press the R/Reset(HOME) button to open the Power Menu
   - Press A to shut down
   - Alternatively, you can go to the settings section and use the "Shutdown" icon or use the *Quick Shutdown Hotkey*
   - When the screen turns black, flick the power switch
 
 ---
  
-### Screen timeout/sleep mode
-This only applies while in the main menu:
-- Pressing the R/Reset button will put the device into sleep/suspend mode
-  - Press R/Reset again to wake it up
+### Screen timeout/sleep mode (GMenu2X)
+This only applies while in the menu:
+- Holding the Start button button will put the device into sleep/suspend mode
+  - Press R/Reset(HOME) or Start again to wake it up
 - The default screen timeout is 30 seconds, after this the screen will go black (the device will go to sleep)
 - Power timeout is disabled by default
 
