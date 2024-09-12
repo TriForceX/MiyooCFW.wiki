@@ -13,7 +13,7 @@ You need to have [SDK](https://github.com/TriForceX/MiyooCFW/wiki/Get-the-prebui
 ```
 export PATH=$PATH:/opt/miyoo/bin
 export ARCH=arm
-export CROSS_COMPILE=arm-miyoo-linux-uclibcgnueabi-
+export CROSS_COMPILE=arm-linux-
 ```
 - build kernel
 
