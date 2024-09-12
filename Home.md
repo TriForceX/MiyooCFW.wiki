@@ -54,8 +54,17 @@ This only applies while in the main menu:
 - Power timeout is disabled by default
 
 ---
+### Screen tearing fix
 
-## IPK Support
+The screen tearing fix is disabled by default for compatibility reasons. You can enable the screen tearing fix feature in GMenu2X in two ways:
+1. Globally:
+  - Go to GMenu2X settings and set the TEfix method to 1, 2, or 3
+2. Per app:
+  - For a specific app, press "Select," choose "Edit," and set the TEfix method to 1, 2, or 3
+
+> **_NOTE:_**  Choose the best TEfix method for your particular handheld's LCD panel. Some methods may not work correctly for you. Additionally, there may be a small FPS drop when TEfix is enabled
+
+### IPK Support
 
 Miyoo supports installing IPK packages for apps, emulators, and games. To install an IPK, simply copy the IPK file (e.g., [drpocketsnes.ipk](https://github.com/Apaczer/DrPocketSNES/releases/download/7.2.3/drpocketsnes.ipk)) to the main partition. Then, run the GMenu2X explorer, select the IPK file, and install it.
 
