@@ -20,6 +20,10 @@ cd buildroot
 
 > **_NOTE:_**  Difference between static and shared: [Static library](https://en.wikipedia.org/wiki/Static_library) [Shared_library](https://en.wikipedia.org/wiki/Shared_library)
 
+> **_NOTE:_**  You will also need at least 10GB of free space before you can proceed
+
+> **_NOTE:_**  This can take a long time!
+
 ---
 ### Build uClibc image and SDK shared 
 ```
