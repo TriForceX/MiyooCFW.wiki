@@ -123,12 +123,12 @@ Enable serial console (COM port)
 On the `main` partition, there is a file `options.cfg` that can be used to configure the following additional settings:
 
 
-* MODULES_CUSTOM=0 - set 1 if you want to load custom modules defined in file `modules.custom.sh` on `boot` partition
-* FAT_CHECK=1  - set 0 to disable fsck `boot` partition
-* BOOT_LOGO=1 - set 0 to disable boot logo
-* FLIP=0 - Set to 1 to rotate the screen by 180 degrees
-* INVERT=0 - Set to 1 to invert colors on the screen
-* TVMODE=0 - Set to 1 to use PAL mode for TV output, otherwise use NTSC 
-* HOTKEY_CUSTOM=1 - Set 1 to enable custom hotkey bindings [see here](https://github.com/MiyooCFW/daemon?tab=readme-ov-file#config)
+* `MODULES_CUSTOM=0` - set 1 if you want to load custom modules defined in file `modules.custom.sh` on `boot` partition
+* `FAT_CHECK=1`  - set 0 to disable fsck `boot` partition
+* `BOOT_LOGO=1` - set 0 to disable boot logo
+* `FLIP=0` - Set to 1 to rotate the screen by 180 degrees
+* `INVERT=0` - Set to 1 to invert colors on the screen
+* `TVMODE=0` - Set to 1 to use PAL mode for TV output, otherwise use NTSC 
+* `HOTKEY_CUSTOM=1` - Set 1 to enable custom hotkey bindings [see here](https://github.com/MiyooCFW/daemon?tab=readme-ov-file#config)
 
 
