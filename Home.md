@@ -129,6 +129,6 @@ BOOT_LOGO=1 - set 0 to disable boot logo
 FLIP=0 - Set to 1 to rotate the screen by 180 degrees
 INVERT=0 - Set to 1 to invert colors on the screen
 TVMODE=0 - Set to 1 to use PAL mode for TV output, otherwise use NTSC 
-HOTKEY_CUSTOM=1
+HOTKEY_CUSTOM=1 - Set 1 to enable custom hotkey bindings [see here](https://github.com/MiyooCFW/daemon?tab=readme-ov-file#config)
 ```
 
