@@ -126,8 +126,8 @@ On the `main` partition, there is a file `options.cfg` that can be used to confi
 MODULES_CUSTOM=0 - set 1 if you want to load custom modules defined in file `modules.custom.sh` on `boot` partition
 FAT_CHECK=1  - set 0 to disable fsck `boot` partition
 BOOT_LOGO=1 - set 0 to disable boot logo
-FLIP= (put 0 or 1 to overwrite) - Set to 0 or 1 to rotate the screen by 180 degrees
-INVERT= (put 0 or 1 to overwrite) - Set to 0 or 1 to invert colors on the screen
+FLIP=0 - Set to 1 to rotate the screen by 180 degrees
+INVERT=0 - Set to 1 to invert colors on the screen
 TVMODE=0 - set 1 to start handheld in TV-out mode
 HOTKEY_CUSTOM=1
 ```
