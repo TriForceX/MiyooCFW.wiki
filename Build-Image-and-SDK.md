@@ -21,13 +21,13 @@ cd buildroot
 > **_NOTE:_**  Difference between static and shared: [Static library](https://en.wikipedia.org/wiki/Static_library) [Shared_library](https://en.wikipedia.org/wiki/Shared_library)
 
 ---
-### Build image uclibc and SDK shared 
+### Build uClibc image and SDK shared 
 ```
 make miyoo_uclibc_defconfig
 make sdk
 ```
 
-### Build image musl and SDK shared 
+### Build musl image and SDK shared 
 
 ```
 make miyoo_musl_defconfig
@@ -66,7 +66,7 @@ SDK will be in the `output` directory
 arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz
 ```
 
-Unpack `arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz` to `/opt/miyoo` and run `relocate-sdk.sh`
+Unpack `arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz` to `/opt/miyoo`, additionally you can run `relocate-sdk.sh` in custom SDK path
 ```
 gzip -d arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar.gz
 tar xvf arm-miyoo-linux-uclibcgnueabi_sdk-buildroot.tar
