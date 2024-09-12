@@ -105,6 +105,10 @@ Allows to connect external device (keyboard, mouse, gamepad) to the handheld
 
 > **_NOTE:_**  Host mode also allows connection to the network using Android USB tethering
 
+    - Connect Android phone  and enable USB tethering
+    - Start DHCP client app
+    - Check the assigned IP in the show IP addr app
+
 
 ### USB MTP 
 Allows to transfer files between a handheld and a PC using a USB connection
