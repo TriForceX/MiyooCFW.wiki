@@ -78,7 +78,7 @@ To enable the Autostart feature, go to GMenu2X settings and set Autostart to `ON
 
 ---
 
-## TV-out mode
+### TV-out mode
 
 To enable TV-out, run "TVout ON/OFF" from the Apps section. The handheld will reboot and start working in TV-out mode
 
