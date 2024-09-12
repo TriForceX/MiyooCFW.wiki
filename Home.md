@@ -128,7 +128,7 @@ FAT_CHECK=1  - set 0 to disable fsck `boot` partition
 BOOT_LOGO=1 - set 0 to disable boot logo
 FLIP=0 - Set to 1 to rotate the screen by 180 degrees
 INVERT=0 - Set to 1 to invert colors on the screen
-TVMODE=0 - set 1 to start handheld in TV-out mode
+TVMODE=0 - Set to 1 to use PAL mode for TV output, otherwise use NTSC 
 HOTKEY_CUSTOM=1
 ```
 
