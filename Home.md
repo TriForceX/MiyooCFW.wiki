@@ -64,9 +64,13 @@ The screen tearing fix is disabled by default for compatibility reasons. You can
 
 > **_NOTE:_**  Choose the best TEfix method for your particular handheld's LCD panel. Some methods may not work correctly for you. Additionally, there may be a small FPS drop when TEfix is enabled
 
+---
 ### IPK Support
 
 Miyoo supports installing IPK packages for apps, emulators, and games. To install an IPK, simply copy the IPK file (e.g., [drpocketsnes.ipk](https://github.com/Apaczer/DrPocketSNES/releases/download/7.2.3/drpocketsnes.ipk)) to the main partition. Then, run the GMenu2X explorer, select the IPK file, and install it.
+---
+### Autostart
+To enable the Autostart feature, go to GMenu2X settings and set Autostart to `ON`. Next, choose the app you want to autostart. When you quit the app, the handheld will shut down. After rebooting, the selected app will autostart. To disable Autostart, quickly press the `Y` button when the GMenu2X hint box appears on the screen.
 
 ---
 ## Supported USB modes
