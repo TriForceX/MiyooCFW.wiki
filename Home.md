@@ -72,6 +72,12 @@ Miyoo supports installing IPK packages for apps, emulators, and games. To instal
 ---
 ### Autostart
 To enable the Autostart feature, go to GMenu2X settings and set Autostart to `ON`. Next, choose the app you want to autostart. When you quit the app, the handheld will shut down. After rebooting, the selected app will autostart. To disable Autostart, quickly press the `Y` button when the GMenu2X hint box appears on the screen.
+---
+## TV-out mode
+
+Miyoo supports TV-out mode. To enable TV-out, run "TVout ON/OFF" from the Apps section. The handheld will reboot and start working in TV-out mode
+
+> **_NOTE:_**  To quickly exit TV-out mode, hold the select button after fully booting into GMenu2x
 
 ---
 ## Supported USB modes
