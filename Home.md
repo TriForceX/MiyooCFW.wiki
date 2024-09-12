@@ -78,7 +78,7 @@ To enable the Autostart feature, go to GMenu2X settings and set Autostart to `ON
 
 ## TV-out mode
 
-Miyoo supports TV-out mode. To enable TV-out, run "TVout ON/OFF" from the Apps section. The handheld will reboot and start working in TV-out mode
+To enable TV-out, run "TVout ON/OFF" from the Apps section. The handheld will reboot and start working in TV-out mode
 
 > **_NOTE:_**  To quickly exit TV-out mode, hold the select button after fully booting into GMenu2x
 
