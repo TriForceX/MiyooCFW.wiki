@@ -46,7 +46,7 @@ Here's the one that crait used for the Midnight Wild game:
 
 ```
 CHAINPREFIX= /opt/miyoo/
-CROSS_COMPILE=$(CHAINPREFIX)/bin/arm-linux-gcc-
+CROSS_COMPILE=$(CHAINPREFIX)/bin/arm-linux-
 
 CC = $(CROSS_COMPILE)gcc
 CXX = $(CROSS_COMPILE)g++
