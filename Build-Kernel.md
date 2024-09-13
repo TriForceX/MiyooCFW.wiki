@@ -7,7 +7,7 @@ cd kernel
 ---
 ## Build kernel locally:
 
-You need to have [SDK](https://github.com/TriForceX/MiyooCFW/wiki/Get-the-prebuilt-toolchain-from-GH-actions) installed in `/opt/miyoo` directory
+You need to have [SDK](https://github.com/TriForceX/MiyooCFW/wiki/Get-the-prebuilt-SDK-from-GH-actions) installed in `/opt/miyoo` directory
 
 - set environment variables inline with SDK location:
 ```
