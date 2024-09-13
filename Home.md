@@ -118,7 +118,7 @@ Allows to transfer files between a handheld and a PC using a USB connection
 Enable network on the handheld
 
     - IP address of handheld: 192.168.137.1
-    - After enabling this mode you can start FTP server app or SSH server app
+    - After enabling this mode you can start FTP server app or SSH server app or play multiplayer (netplay) in Retroarch
 ### USB Serial console 
 Allows connection to a handheld terminal using a serial port (COM port)
 
