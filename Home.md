@@ -98,8 +98,9 @@ Turn your handheld into USB gamepad for PC/Android
 ### USB Host
 Allows to connect external device (keyboard, mouse, gamepad) to the handheld
 
-    - You need such cable to supply power from the charger to the external device since handheld doesn't provide it
-![366388842-7c04e30f-57fc-4c35-bb69-cdbcb6974b54 (1)](https://github.com/user-attachments/assets/2c5a2589-1692-4d3a-8fe9-e6c75a0f5733)
+    - You need the USB OTG "Y" cable (male type C, see pic) to supply power from the charger to the external device since handheld doesn't provide it, as well for the USB bus to be active.
+
+![type_c_cable](https://github.com/user-attachments/assets/4f90b0bd-3e1b-44ef-87d7-9719cdd5df8b)
 
     - Connect the external device to the handheld with external power
 
