@@ -15,63 +15,63 @@ The only thing missing is the icon and background of the theme being used.
 You can use this repository https://github.com/Abdess/retroarch_system
 
 ### Configuration
-The recommended configuration is:
-* Main Menu - Settings - User Interface - Show Advanced Settings: Enabled
+The recommended configuration is:  
+- Main Menu - Settings - User Interface - Show Advanced Settings: Enabled
 
-**with ``alsa`` audio  output (by default):**
-* Main Menu - Settings - Audio - Resampler - Audio Resampler: nearest / Resampler Quality: Minimum / Output speed (Hz): 32000
+**with ``alsa`` audio  output (by default):**  
+- Main Menu - Settings - Audio - Resampler - Audio Resampler: nearest / Resampler Quality: Minimum / Output speed (Hz): 32000
 
-**with ``sdl`` audio output:**
-* Main Menu - Settings - Audio - Resampler - Audio Resampler: sync / Resampler Quality: Minimum / Output speed (Hz): 22000
+**with ``sdl`` audio output:**  
+- Main Menu - Settings - Audio - Resampler - Audio Resampler: sync / Resampler Quality: Minimum / Output speed (Hz): 22000
 
-**for video output:**
-* Main Menu - Settings - Video - Video Threading: Off
-* Main Menu - Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)
+**for video output:**  
+- Main Menu - Settings - Video - Video Threading: Off  
+- Main Menu - Settings - Video - Synchronization - Vertical Synchronization: On / VSync Swap: 1 / Frame Delay: 0 / Sync to Exact ...: On (for Scummvm turn Off)  
 
 For Frameskip options to work (eg. PCSX, gpSP, MAME, snes9x cores), you must use default ``alsa`` audio driver.
 
-For **QuickNES** core add
-* Main Menu - Settings - Video - Scaling - Integer Scale: on
-* Main Menu - Settings - Video - Image Interpolation - Nearest Neighbor
-* Main Menu - Settings - Video - Video Filter - Upscale_256X-320
-* Quick Menu - Options - Audio Mode - Linear
+For **QuickNES** core add  
+- Main Menu - Settings - Video - Scaling - Integer Scale: on  
+- Main Menu - Settings - Video - Image Interpolation - Nearest Neighbor  
+- Main Menu - Settings - Video - Video Filter - Upscale_256X-320  
+- Quick Menu - Options - Audio Mode - Linear  
 
-For fullscreen scaling in **QuikNES** core, set:
-* Main Menu - Setting - Video - Scaling -Integar Scale: OFF / Keep Aspect: OFF / Crop Overscan: OFF
-* Quick Menu - Options - Aspect Ratio: 4:3 / Show Horizontal Overscan: ON/ Show Vertical Overscan: ON
+For fullscreen scaling in **QuikNES** core, set:  
+- Main Menu - Setting - Video - Scaling -Integar Scale: OFF / Keep Aspect: OFF / Crop Overscan: OFF  
+- Quick Menu - Options - Aspect Ratio: 4:3 / Show Horizontal Overscan: ON/ Show Vertical Overscan: ON  
 
 Show Vertical Overscan: ON (for correct pixels scaling) ; OFF (for accurate aspect ratio) 
 with this setting ON most of games will look squashed and have black bar at the bottom
 on the other hand OFF will blurr some of pixelization
 
-For **gpSP** core add
-* Main Menu - Settings - Video - Video Filter - Upscale_240x160-320x240.filt **(for bilinear effect)**
-* Main Menu - Settings - Video - Video Filter - Upscale_240x160-320x240-mix.filt **(for improved readability)**
+For **gpSP** core add  
+- Main Menu - Settings - Video - Video Filter - Upscale_240x160-320x240.filt **(for bilinear effect)**  
+- Main Menu - Settings - Video - Video Filter - Upscale_240x160-320x240-mix.filt **(for improved readability)**
 
-To save the configuration of a core
-* Main Menu - Configuration File - Save New Configuration
+To save the configuration of a core  
+- Main Menu - Configuration File - Save New Configuration
 
-To save core's general settings to use with RetroArch app, while in-game:
-* Quick Menu -> Overrides -> Save Core Overrides-> .....
+To save core's general settings to use with RetroArch app, while in-game:  
+- Quick Menu -> Overrides -> Save Core Overrides-> .....
 
 All core options from Quick Menu->Options will be saved automatically upon closing content. 
 
 ### Recommended cores by systems
 
-* **mGBA** core is not recommended to use for GBA games, but GB and GBC games run fine on that core. For GBA better use core gpsp.
+- **mGBA** core is not recommended to use for GBA games, but GB and GBC games run fine on that core. For GBA better use core gpsp.
 
 Gambatte core is faster for GB and GBC titles and offers more options for pallete change.
 
-* **GenesisPlusGX** core is not recommended to use for MD games, but SMS and GG games run fine on that core. For MegaDrive better use Picodrive core
+- **GenesisPlusGX** core is not recommended to use for MD games, but SMS and GG games run fine on that core. For MegaDrive better use Picodrive core
 
 Picodrive core is faster option for SMS games, especially if any of the video filters will be applied and if no emulated CPU overclocking is needed (for that use Genesis plus GX).
 
-* **Snes9x 2005** core has better performance with pal roms
+- **Snes9x 2005** core has better performance with pal roms
 
 ### New cores
 You can use the nightly version for new updates that are not yet in the stable branch or for new cores that are coming out and are not included in the stable version. The cores are added in the .retroarch/cores folder
 
-They are in this link
+They are at this link:  
 https://buildbot.libretro.com/nightly/dingux/miyoo-arm32/latest/
 
 ### Integrate with GMenu2X
@@ -203,7 +203,7 @@ start_retroarch
 ```
 
 
-A new link is created in gmenu2x, in the main partition in the folder gmenu2x/sections/emulators/start_retroarch.sh with the content
+A new link should be created in gmenu2x, in the main partition in the folder gmenu2x/sections/emulators/start_retroarch.sh with the content
 ```
 title=RA History
 description=Retroarch History
@@ -211,9 +211,7 @@ exec=/mnt/emus/retroarch_history.sh
 clock=702
 ```
 
-(function provided from [https://github.com/jahed/powkiddy-v90](https://github.com/jahed/powkiddy-v90))
+**The above script is already provided with MiyooCFW 2.0.0**
 
-### Booting straight to RetroArch with quick resume 
-jahed wrote a guide on how to modify the boot script on MiyooCFW to launch straight to RetroArch and auto-load save states.
+(function provided from https://github.com/jahed/powkiddy-v90)
 
-[https://jahed.dev/2022/01/25/improving-powkiddy-v90-ux/](https://jahed.dev/2022/01/25/improving-powkiddy-v90-ux/)
