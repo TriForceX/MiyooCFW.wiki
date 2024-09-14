@@ -6,21 +6,19 @@ Since [Version 2.0.0 Beta](https://github.com/TriForceX/MiyooCFW/releases/tag/2.
 ## How to build your own games
 This is an small guide to start making games for Bittboy/PocketGo (not for beginners). Thanks to **crait** for this guide and **gameblabla** for his updates.
 
-## SDL 1.2 keys (MiyooCFW 2.0.0 & above)
+## SDL 1.2 keys (MiyooCFW 1.3.3)
 Physical button bindings for Miyoo 1'st gen consoles (Bittboy's in round brackets)
 
 Button | SDLKey 
 :-----: | :-----: 
-A (A) | SDLK_LALT
-B (B) | SDLK_LCTRL
-X (TA) | SDLK_LSHIFT 
-Y (TB)| SDLK_SPACE
+A (TA) | SDLK_LALT
+B (A) | SDLK_LCTRL
+X (TB) | SDLK_LSHIFT 
+Y (B)| SDLK_SPACE
 L1 | SDLK_TAB
 R1 | SDLK_BACKSPACE 
 L2 | SDLK_PAGEUP
 R2 | SDLK_PAGEDOWN
-L3 | SDLK_RALT
-R3 | SDLK_RSHIFT
 RESET | SDLK_RCTRL
 START | SDLK_RETURN
 SELECT | SDLK_ESCAPE
@@ -28,15 +26,6 @@ UP/DOWN | SDLK_UP/DOWN
 LEFT/RIGHT | SDLK_LEFT/RIGHT
 
 To check correctness of this table use [I/O tester](https://github.com/Apaczer/iotester/releases/latest) on your handheld.
-
-Below specific mapping of legacy 1.3.3 CFW for Bittboy consoles:
-
-Button | SDLKey 
-:-----: | :-----: 
-A | SDLK_LCTRL
-B | SDLK_SPACE
-TA | SDLK_LALT
-TB | SDLK_LSHIFT 
 
 ## Step 1
 
@@ -48,10 +37,14 @@ crait uses Virtualbox along with Xubuntu 18.04 but you can also use mostly any l
 I'm using Void linux on my machine myself so most linux distributions should work.
 
 ## Step 2 
+
 The BittBoy uses a custom firmware based around buildroot and Linux.
 To compile programs for it, we'll need to get buildroot in order to cross-compile programs for the Bittboy/PocketGo.
 
+
+
 For downloadable pre-built packages/binaries of the toolchain/SDK [see here](https://github.com/MiyooCFW/toolchain/releases).
+
 
 If you wish to compile the toolchain/SDK from source, be sure you have the following dependencies:
 `bison`, `make`, `gcc`.
@@ -62,6 +55,7 @@ Run the following commands in the terminal :
 sudo mkdir /opt/miyoo
 cd /opt/miyoo
 sudo git clone https://github.com/MiyooCFW/toolchain.git
+
 cd toolchain
 sudo make sdk
 ```
@@ -82,6 +76,7 @@ sudo mv /opt/miyoo/toolchain/output/host/* /opt/miyoo/
 ```
 
 ## Step 4
+
 Create a folder for your project with your game's source code and create a "Makefile" for it.
 Here's the one that crait used for the Midnight Wild game:
 
@@ -123,6 +118,7 @@ all: $(OBJS)
 clean:
 	rm -f $(OBJS) $(OUTPUTNAME)
 ```
+
 
 ## Step 5
 
