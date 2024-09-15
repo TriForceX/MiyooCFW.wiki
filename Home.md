@@ -57,10 +57,15 @@ This only applies while in the menu:
 ### Screen tearing fix
 
 The screen tearing fix is disabled by default for compatibility reasons. You can enable the screen tearing fix feature in GMenu2X in two ways:
-1. Globally:
+- Globally:
   - Go to GMenu2X settings and set the TEfix method to 1, 2, or 3
-2. Per app:
+- Per app:
   - For a specific app, press "Select," choose "Edit," and set the TEfix method to 1, 2, or 3
+
+TEfix=0 - off  
+TEfix=1 - for newer LCD panels  
+TEfix=2 - for older LCD panels (use when overclocking CPU)  
+TEfix=3 - for older LCD panels (use when underclocking CPU)  
 
 > **_NOTE:_**  Choose the best TEfix method for your particular handheld's LCD panel. Some methods may not work correctly for you. Additionally, there may be a small FPS drop when TEfix is enabled
 
