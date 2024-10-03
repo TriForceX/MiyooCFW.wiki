@@ -8,6 +8,7 @@
 - [[Making Games]]
 - [[Using Docker to Compile Games]]
 - [[Remote debugging]]
+- [[USB Networking]]
 - [Bug Reporting](https://github.com/TriForceX/MiyooCFW/issues)
 - [Discussions Topics](https://github.com/TriForceX/MiyooCFW/discussions)
 
