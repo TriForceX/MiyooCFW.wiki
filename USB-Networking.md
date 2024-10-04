@@ -7,7 +7,7 @@
    * IP address: 192.168.137.1
    * Port: 22
    * user: root
-   * nopassword
+   * password: root
 
 
 ***
